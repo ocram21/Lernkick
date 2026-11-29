@@ -56,7 +56,7 @@ export async function storedAttempts(page:Page):Promise<number> {
 }
 
 async function visibleSolution(page:Page,available:string[]){
- const prompt=await page.locator('.question h1').innerText();
+ const prompt=await page.locator('.question h1').evaluate(el=>{const clone=el.cloneNode(true) as HTMLElement;for(const fraction of clone.querySelectorAll('[role=math]'))fraction.replaceWith((fraction.getAttribute('aria-label')??'').replace(' geteilt durch ','/'));return clone.textContent!.replace(/\s+/g,' ').trim();});
   const current=await page.evaluate(()=>new Promise<any>(resolve=>{const r=indexedDB.open('lernkick',1);r.onsuccess=()=>{const g=r.result.transaction('user').objectStore('user').get('data');g.onsuccess=()=>{resolve({rounds:Object.values(g.result.rounds).map((r:any)=>r.current),vocabulary:g.result.activities.vocabulary});r.result.close();};};}));
-  const task=current.rounds.find((q:any)=>q.prompt===prompt);if(task)return task.options[task.correct];const id=current.vocabulary.session?.ids[current.vocabulary.session.index],question=id?catalog.find(value=>value.id===id):undefined;if(question)return question.options[question.correct];const activity=id?[...grammarTasks,...proverbTasks,...spellingTasks].find(value=>value.id===id):undefined;if(activity)return activity.options[0];return solution(prompt,available);
+  const task=current.rounds.find((q:any)=>q.prompt===prompt);if(task)return task.options[task.correct];const id=current.vocabulary.session?.ids[current.vocabulary.session.index],question=id?catalog.find(value=>value.id===id):undefined;if(question&&question.prompt===prompt)return question.options[question.correct];const activity=id?[...grammarTasks,...proverbTasks,...spellingTasks].find(value=>value.id===id):undefined;if(activity&&activity.prompt===prompt)return activity.options[0];return solution(prompt,available);
 }

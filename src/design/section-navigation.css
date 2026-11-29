@@ -71,3 +71,6 @@
 .training-help-points p{margin:6px 0;font-size:14px;line-height:1.3}
 @media(max-height:650px){.training-help-points p{margin:5px 0;font-size:13px;line-height:1.25}}
 .home-screen .training-heading-actions .training-help{align-self:flex-start}
+/* Shared audit fix: visible icon size stays compact; hit areas remain comfortable. */
+.app-shell:is(.home-screen,.box-screen,.tafelwerk-screen,.settings-screen) :is(.training-help,.box-help,.settings-help,.tafelwerk-topic-return){min-width:44px;min-height:44px}
+.home-screen .global-difficulty .practice-switch{min-height:44px}

@@ -359,3 +359,10 @@ progress{appearance:none;-webkit-appearance:none;border:0;border-radius:3px;over
 
 /* Hilfe bleibt auch bei kurzen Geometrieansichten erreichbar. */
 @media(max-height:650px){.geometry-round .learning-tools{margin:0}.geometry-round .question{padding:0}.geometry-round .question h1{margin:2px 0}.geometry-round .answers{margin:2px 0;padding:2px}.geometry-round .geometry-figure svg{height:86px}}
+
+/* PWA audit: preserve readable controls when zoom or browser chrome reduces height. */
+@media(max-height:450px){.home-screen .home-console .calculator-key{height:auto;min-height:80px}.app-shell.home-screen{height:auto;min-height:100dvh;padding-bottom:90px}.home-screen .calculator-grid{grid-auto-rows:minmax(80px,auto)}}
+.app-shell .training-help,.app-shell .box-help,.app-shell .settings-help,.app-shell .tafelwerk-topic-return{min-width:44px;min-height:44px}
+.app-shell .practice-switch{min-height:44px}
+.tafelwerk-subject-grid small{font-size:11px}
+@media(max-height:450px){:root .app-shell.home-screen .home-console .calculator-key{height:auto;min-height:80px}}

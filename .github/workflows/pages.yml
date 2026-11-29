@@ -39,6 +39,14 @@ jobs:
             echo "BASE_PATH=/$REPOSITORY/" >> "$GITHUB_ENV"
           fi
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Critical PWA browser checks
+        run: npx playwright test tests/access.spec.ts tests/updates.spec.ts tests/audit-improvements.spec.ts tests/pwa-reliability.spec.ts tests/journey.spec.ts --workers=2
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-test-results
+          path: test-results
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

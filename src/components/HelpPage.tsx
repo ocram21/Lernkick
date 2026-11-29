@@ -20,6 +20,7 @@ export const helpSections=[
   'Nur ein vollständig vergangener Tag ohne erfasste Übezeit senkt den bestehenden Routine-Wert um 10 %, zum Beispiel von 80 % auf 72 %. Pausen, Hintergrund und lange Untätigkeit zählen nicht.']},
  {title:'Bosskampf und Statistik',details:true,paragraphs:[
   'Zwei vollständig abgeschlossene Runden in einem Fach laden dessen Roboter. Sobald ein Fach geladen ist, kannst du Bosskampf einschalten und dieses Fach wählen. Du hast drei Minuten für zehn Aufgaben; acht richtige Antworten gewinnen. Ein beendeter Kampf verbraucht diese Ladung. Beim Abbrechen bleibt sie erhalten.',
+  'Auf den Fachkacheln: Die große Zahl zählt Runden, die Zahlen mit Doppelpunkt bedeuten Boss-Siege : Niederlagen. Der Roboter zählt die Ladung bis zwei. Die Games-Zahlen 1, 2 und 3 stehen für die drei Spiele und deren Siege.',
   'Die große Zahl auf einer Fachkachel zählt abgeschlossene Runden seit Beginn der Erfassung. Daneben stehen gewonnene und verlorene Bosskämpfe. Der Roboter zeigt die Ladung von null bis zwei.',
   'Tippe auf Score oder Routine für die Monatsstatistik. Wähle einen Monat und einen Bereich. Die Tagesbalken zeigen deine erfassten Übungsminuten. Sie stammen aus vollständig abgeschlossenen Runden und beendeten Bosskämpfen. Unvollständige Runden, Pausen, Hintergrund und lange Untätigkeit zählen dort nicht. Frühere Zeiten werden nicht geschätzt.']},
  {title:'Einstellungen und Sicherung',paragraphs:[
@@ -34,6 +35,7 @@ const trainingNotes=[
  {title:'Weitere Spiele',text:'Galgenraten, Deutschlandquiz und Dual N-Back sind direkt wählbar.'},
  {title:'Score und Routine',text:'Score zählt Punkte. Routine misst Zeit, nicht Können: Jede erfasste Übezeit zählt sofort. 30 Minuten ergeben etwa 14,3 Prozentpunkte. Nur Tage ohne Übezeit: 10 % weniger Routine.'},
  {title:'Bosskampf',text:'Nach zwei vollständigen Runden je Fach: Glühbirne einschalten und Fach wählen. Drei Minuten, zehn Aufgaben; acht richtige gewinnen. Abbruch erhält die Ladung.'},
+ {title:'Kachelzahlen',text:'Fach: große Zahl = Runden; Doppelpunkt = Boss-Siege : Niederlagen; Roboter = Ladung bis zwei. Games: Siege in Spiel 1, 2 und 3.'},
  {title:'Statistik',text:'Score oder Routine antippen: erfasste Übungszeit und Bosskämpfe nach Monat und Bereich ansehen.'}
 ];
 export function HelpContent({scope}:{scope:'training'|'settings'}){

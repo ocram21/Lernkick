@@ -60,7 +60,29 @@ export async function saveData(data: UserData) {
     expectedSnapshot = snapshot(next);
     loaded = true;
 }
-export async function backupBeforeImport() { const database = await db(), tx = database.transaction('user', 'readwrite'); const value = await tx.store.get('data'); if (value !== undefined)
-    await tx.store.put(value, `backup.import.${Date.now()}`); await tx.done; }
-export function readBackup(text: string): UserData { if (text.length > 5000000)
-    throw new Error('Die Datei ist zu groß (maximal 5 MB).'); return migrateData(JSON.parse(text)); }
+export const backupLimit = 50_000_000;
+export async function backupBeforeImport() {
+ const database=await db(),tx=database.transaction('user','readwrite'),value=await tx.store.get('data');
+ if(value!==undefined)await tx.store.put(value,`backup.import.${Date.now()}`);
+ const keys=(await tx.store.getAllKeys()).filter(k=>String(k).startsWith('backup.import.')).sort();
+ for(const key of keys.slice(0,-3))await tx.store.delete(key);
+ await tx.done;
+}
+export async function readRecoveryBackup() {
+ const database=await db(),keys=(await database.getAllKeys('user')).filter(k=>String(k).startsWith('backup.')).sort();
+ const key=keys.filter(k=>String(k).startsWith('backup.import.')).at(-1)??keys.at(-1);
+ if(!key)throw new Error('Noch keine Vorher-Sicherung vorhanden.');
+ return database.get('user',key);
+}
+export async function readRawData(){const database=await db();return database.get('user','data');}
+export async function restoreData(data:UserData){
+ const next=dataSchema.parse(data);await backupBeforeImport();
+ const database=await db(),tx=database.transaction('user','readwrite');
+ await tx.store.put(next,'data');await tx.store.put(next.journey,'journey.current');
+ await tx.store.put({profileId:next.journey?.profileId,puzzle:next.puzzle},'arcade.current');
+ await tx.done;expectedSnapshot=snapshot(next);loaded=true;
+}
+export function readBackup(text:string):UserData{
+ if(new TextEncoder().encode(text).byteLength>backupLimit)throw new Error('Die Datei ist zu groß (maximal 50 MB).');
+ return migrateData(JSON.parse(text));
+}

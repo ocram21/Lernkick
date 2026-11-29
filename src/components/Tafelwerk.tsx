@@ -69,7 +69,7 @@ export function Tafelwerk({initialLessonId}:{initialLessonId?:string}={}){
   }
  }}>
   <div className="tafelwerk-intro"><span className="section-marker box-section-marker" aria-label="Bereich: Tafelwerk"><BookOpen size={23}/></span>{(lesson||germanLesson)&&<button className="tafelwerk-topic-return" onClick={showLessons}><ChevronLeft size={16}/>Themen</button>}<button className="box-help" aria-label="Tafelwerk-Hilfe" title="So nutzt du das Tafelwerk" onClick={()=>setHelp(true)}><Info size={20}/></button></div>
-   <div className="box-subjects tafelwerk-subject-grid" aria-label="Fach wählen">{subjects.map(({name,short})=><button className="calculator-key subject-key" key={name} data-subject={name} aria-label={name} title={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} aria-pressed={subject===name} onClick={()=>selectSubject(name)}><span className="key-name">{short}</span></button>)}</div>
+   <div className="box-subjects tafelwerk-subject-grid" aria-label="Fach wählen">{subjects.map(({name,short})=><button className="calculator-key subject-key" key={name} data-subject={name} aria-label={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} title={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} aria-pressed={subject===name} onClick={()=>selectSubject(name)}><span className="key-name">{short}</span>{name!=='Mathematik'&&name!=='Deutsch'&&<small>Folgt</small>}</button>)}</div>
 
   {subject&&subject!=='Mathematik'&&subject!=='Deutsch'&&<>
    <div className="tafelwerk-heading"><h1>{subject}</h1></div>

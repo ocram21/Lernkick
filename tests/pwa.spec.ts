@@ -7,7 +7,7 @@ import { test, expect } from './appTest';
 for (const subject of ['Mathematik','Deutsch','Sozialkunde','Biologie','Geographie']) test(`${subject}: vollständige Runde, Speicherung, offline`,async({page,context})=>{
   await page.goto('/');
   await expect(page.locator('.calculator-grid')).toBeVisible();
-  await page.getByRole('button',{name:new RegExp(subject+', Level ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+  await page.getByRole('button',{name:new RegExp(subject+', ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
   for(let i=0;i<10;i++) { await expect(page.getByText(`${subject==='Deutsch'?'Aufgabe':'Frage'} ${i+1} von 10`,{exact:true})).toBeVisible(); await answerCorrect(page); await expect(page.locator('.feedback')).toBeVisible(); await page.getByRole('button',{name:i===9?'Runde abschließen':subject==='Deutsch'?'Nächste Aufgabe':'Nächste Frage'}).click(); }
   await expect(page.getByRole('heading',{name:subject==='Deutsch'?'Runde geschafft.':/Durchlauf bestanden\.|Weiter üben\./})).toBeVisible();
   await page.getByRole('button',{name:'Ausgang',exact:true}).click();
@@ -19,7 +19,7 @@ for (const subject of ['Mathematik','Deutsch','Sozialkunde','Biologie','Geograph
   await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);await page.reload();
   await expect(page.locator('.calculator-grid')).toBeVisible();
-  await page.getByRole('button',{name:new RegExp(subject+', Level ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+  await page.getByRole('button',{name:new RegExp(subject+', ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
   await expect(page.getByText(subject==='Deutsch'?'Aufgabe 1 von 10':'Frage 1 von 10',{exact:true})).toBeVisible();
 });
 test('eigene Karten im Lernkasten erstellen und nach Neustart behalten',async({page})=>{await page.goto('/');await page.getByRole('button',{name:'Lernkasten',exact:true}).click();await page.getByRole('button',{name:'Karten hinzufügen',exact:true}).click();await page.getByRole('combobox',{name:'Unterrubrik',exact:true}).selectOption('fractions');await page.getByRole('textbox',{name:'Frage',exact:true}).fill('Was ist ein Viertel von 20?');await page.getByRole('textbox',{name:'Antwort',exact:true}).fill('5');await page.getByRole('button',{name:'Speichern',exact:true}).click();await expect(page.getByRole('dialog').getByRole('status')).toContainText('Karte gespeichert');await page.getByRole('button',{name:'Abbrechen',exact:true}).click();await page.reload();await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await expect(page.getByRole('button',{name:'Karten verwalten',exact:true})).toHaveCount(0);await page.getByRole('button',{name:'Lernkasten',exact:true}).click();await page.getByRole('button',{name:'Lernen beginnen',exact:true}).click();await expect(page.locator('.box-card')).toBeVisible();const cards=await page.evaluate(()=>new Promise<any>(resolve=>{const r=indexedDB.open('lernkick',1);r.onsuccess=()=>{const g=r.result.transaction('user').objectStore('user').get('data');g.onsuccess=()=>resolve(g.result.cards);};}));expect(cards).toHaveLength(1);expect(cards[0].back).toBe('5');});
@@ -31,7 +31,7 @@ for (const viewport of [{width:375,height:667},{width:320,height:568},{width:844
     await expect(page.locator('.calculator-grid')).toBeVisible();
     await expect(page.getByText(/Demo/i)).toHaveCount(0);
     for (const subject of ['Mathematik','Deutsch']) {
-      await page.getByRole('button',{name:new RegExp(subject+', Level ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+      await page.getByRole('button',{name:new RegExp(subject+', ')}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
       for (let i=0;i<10;i++) {
         const helpClose=page.getByRole('button',{name:'Hilfe schließen',exact:true});if(await helpClose.isVisible())await helpClose.click();
         await answerCorrect(page);
