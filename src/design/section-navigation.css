@@ -74,3 +74,27 @@
 /* Shared audit fix: visible icon size stays compact; hit areas remain comfortable. */
 .app-shell:is(.home-screen,.box-screen,.tafelwerk-screen,.settings-screen) :is(.training-help,.box-help,.settings-help,.tafelwerk-topic-return){min-width:44px;min-height:44px}
 .home-screen .global-difficulty .practice-switch{min-height:44px}
+
+/* Compact learning-box start and explicit side-by-side self-rating. */
+:root .app-shell .box-selecting .box-actions{margin:8px 0;align-items:stretch}
+:root .app-shell .box-selecting .box-actions .box-begin{aspect-ratio:3/2;height:auto;min-height:64px;padding:8px;font-size:18px}
+:root .app-shell .box-card .box-rating{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+:root .app-shell .box-card .box-rating button{min-height:64px;padding:12px 8px;font-weight:700;white-space:normal;line-height:1.2}
+:root .app-shell .box-card .box-rate-unknown{background:color-mix(in srgb,var(--calc-red) 75%,var(--calc-number));color:var(--calc-ink);border-color:var(--calc-red)}
+:root .app-shell .box-card .box-rate-known{background:var(--board-success);color:var(--calc-ink);border-color:var(--board-success)}
+.game-hub .game-switcher{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;flex-shrink:0}
+.game-hub .game-switcher button{min-width:0;padding:7px 3px;font-size:clamp(11px,3vw,14px);display:flex;flex-direction:column;align-items:center;gap:4px}
+.sokoban{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;overflow:auto}
+.sokoban-toolbar{display:flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0}.sokoban-toolbar select{max-width:180px;min-height:44px;background:var(--panel);color:var(--ink);font:inherit}
+.sokoban-stage{flex:1;min-height:100px;display:grid;place-items:center;touch-action:none;user-select:none}
+.sokoban-board{display:grid;gap:1px;touch-action:none}.soko-cell{display:grid;place-items:center;width:var(--soko-tile);height:var(--soko-tile);position:relative;border-radius:2px}.soko-floor{background:var(--calc-housing)}.soko-wall{background:var(--calc-petrol);border:1px solid var(--calc-ink)}.soko-goal::before{content:'';position:absolute;inset:25%;border:2px dashed var(--calc-orange);border-radius:50%}.soko-crate{position:absolute;inset:9%;background:var(--calc-orange);border:2px solid var(--calc-number);display:grid;place-items:center;color:var(--calc-number)}.soko-crate svg{width:85%;height:85%}.soko-crate.done{background:var(--board-success);color:var(--calc-ink)}.soko-player{position:absolute;inset:10%;width:80%;height:80%;color:var(--calc-ink);fill:var(--calc-violet)}
+.sokoban-controls{display:flex;gap:16px;align-items:center;justify-content:center;flex-shrink:0}.sokoban-pad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,48px);gap:5px}.sokoban-pad button{padding:0;min-height:48px;display:grid;place-items:center}.sokoban-pad button:first-child{grid-column:2}.sokoban-pad button:nth-child(2){grid-column:1;grid-row:2}.sokoban-pad button:nth-child(3){grid-column:2;grid-row:2}.sokoban-pad button:nth-child(4){grid-column:3;grid-row:2}.sokoban-actions{display:grid;gap:5px}.sokoban-actions button{min-height:48px;font-size:13px;padding:6px}.sokoban p{margin:0;font-size:13px}.sokoban-credit{font-size:11px;line-height:1.3}.sokoban-credit summary{cursor:pointer;min-height:24px}
+@media(max-height:450px) and (min-width:600px){.sokoban{display:grid;grid-template-columns:1fr 230px;grid-template-rows:auto 1fr auto}.sokoban-toolbar,.sokoban>p{grid-column:1/-1}.sokoban-stage{grid-column:1;grid-row:2/4}.sokoban-controls{grid-column:2;grid-row:2}.sokoban-credit{grid-column:2}}
+
+:root .app-shell .box-options:has(>.box-card){overflow:hidden;display:flex;flex-direction:column}
+:root .app-shell .box-options>.box-card{display:flex;flex-direction:column;flex:1;min-height:0;max-height:100%;margin:0}
+.box-card-content{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-bottom:12px}
+:root .app-shell .box-card .box-rating{flex-shrink:0;margin-top:10px}
+.home-console .game-counts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:3px}
+.box-selecting .box-options>p[role=status]{font-size:13px;line-height:1.2;margin:4px 0}
+@media(max-height:650px){:root .app-shell .box-selecting .box-actions{height:72px;grid-template-rows:72px;flex-shrink:0}:root .app-shell .box-selecting .box-actions .box-begin{height:72px;aspect-ratio:auto}}

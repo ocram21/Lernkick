@@ -106,7 +106,7 @@ export default function App() {
     setPracticePaused(false);visibleCard.current=null;visibleRound.current=null;setRoundState(null);setStudySession(null);setGame(null);setMathSetup(false);setComplexSetup(null);setView(target);window.scrollTo(0,0);
   }
   const exitRef=useRef(requestExit);exitRef.current=requestExit;
-  useEffect(()=>{if(!history.state?.lernkick)history.replaceState({...history.state,lernkick:true},'');const back=()=>{if(!history.state?.learningBox)exitRef.current('home');};window.addEventListener('popstate',back);return()=>window.removeEventListener('popstate',back);},[]);
+  useEffect(()=>{if(!history.state?.lernkick)history.replaceState({...history.state,lernkick:true},'');const back=()=>{if(!history.state?.learningBox&&history.state?.section!=='box')exitRef.current('home');};window.addEventListener('popstate',back);return()=>window.removeEventListener('popstate',back);},[]);
   useEffect(()=>{if(view!=='home'&&!history.state?.section)history.pushState({...history.state,section:view},'');},[view]);
   useEffect(()=>{if(round&&!round.done){const heading=document.querySelector<HTMLElement>('.question h1,.equation-lines h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}}},[round?.id,round?.current.id]);
   const [message, setMessage] = useState('');
