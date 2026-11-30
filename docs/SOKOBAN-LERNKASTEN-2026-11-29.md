@@ -10,3 +10,9 @@
 - Offlinepaket enthält alle Level und die gesamte Spielimplementierung. Keine externen Laufzeitdateien oder neuen Abhängigkeiten.
 
 Prüfung: Produktionsbuild und 307 Unit-Tests bestanden. 35 relevante Browserfälle zu Games, Lernkasten, gespeicherten Runden, Sicherungen und Updates geprüft; die letzte Platzkorrektur wurde gezielt mit den sechs neuen Lernkasten-/Sokoban-Fällen wiederholt. Die Touchprüfung verwendet tatsächlich synthetisierte Touchereignisse in Chromium, kein physisches Handy. Standard- und Pink-Ansichten sowie 320 × 568, 375 × 667, 390 × 844 und Querformat sind berücksichtigt. Die Quellenanzeige bleibt offline lesbar; nur der externe GitHub-Link benötigt Internet.
+
+## Anpassung vom 30.11.2026
+
+Die Quellenangabe ist auf den gewünschten kurzen Text reduziert. Die freie Levelwahl ist ersetzt durch eine feste Reihenfolge: kein Zurück-/Vorblättern, „Nächstes Level“ ausschließlich nach einem Sieg und kein Sprung von Level 30 zurück zu Level 1. Alte Erfolge bleiben bestehen. Ein früher frei ausgewählter späterer Spielstand wird separat erhalten und bei Erreichen dieses Levels wieder aufgenommen; gestartet wird bei der ersten noch offenen Stufe. Rückgängig und Neustart betreffen weiterhin ausschließlich das aktuelle Level.
+
+Validierung: Produktionsbuild, 18 gezielte Unit-Tests sowie sieben Browserprüfungen einschließlich Speicherung, Offline-Start, Touchsteuerung und Übernahme alter Spielstände.
