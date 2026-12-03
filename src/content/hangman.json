@@ -1198,5 +1198,845 @@
     "word": "Schlussbemerkung",
     "hint": "Ein Text endet mit einem abschließenden Gedanken.",
     "extra": "Sie kann das wichtigste Ergebnis festhalten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.001",
+    "level": "normal",
+    "word": "Fahrkarte",
+    "hint": "Damit weist du nach, dass du Bus oder Bahn benutzen darfst.",
+    "extra": "Du kaufst sie vor der Fahrt oder per App."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.002",
+    "level": "normal",
+    "word": "Haltestelle",
+    "hint": "An diesem Ort warten Menschen auf Bus oder Straßenbahn.",
+    "extra": "Dort hängt häufig ein Fahrplan."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.003",
+    "level": "normal",
+    "word": "Fahrplan",
+    "hint": "Diese Übersicht zeigt, wann öffentliche Verkehrsmittel fahren.",
+    "extra": "Du findest darin Abfahrtszeiten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.004",
+    "level": "normal",
+    "word": "Kreuzung",
+    "hint": "Hier treffen mehrere Straßen aufeinander.",
+    "extra": "Oft regelt eine Ampel den Verkehr."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.005",
+    "level": "normal",
+    "word": "Gehweg",
+    "hint": "Dieser Teil einer Straße ist für Menschen zu Fuß gedacht.",
+    "extra": "Er liegt meist neben der Fahrbahn."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.006",
+    "level": "normal",
+    "word": "Fahrradhelm",
+    "hint": "Dieser Gegenstand schützt beim Radfahren den Kopf.",
+    "extra": "Er sollte gut sitzen und geschlossen sein."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.007",
+    "level": "normal",
+    "word": "Reißverschluss",
+    "hint": "Mit diesem Verschluss verbindest du zwei Reihen kleiner Zähne.",
+    "extra": "Du findest ihn an Jacken und Taschen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.008",
+    "level": "normal",
+    "word": "Wäscheklammer",
+    "hint": "Damit befestigst du nasse Kleidung an einer Leine.",
+    "extra": "Eine kleine Feder hält sie zusammen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.009",
+    "level": "normal",
+    "word": "Schneebesen",
+    "hint": "Mit diesem Küchengerät kannst du Zutaten schnell verrühren.",
+    "extra": "Es besteht aus mehreren gebogenen Drähten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.010",
+    "level": "normal",
+    "word": "Schneidebrett",
+    "hint": "Auf dieser Unterlage zerkleinerst du Lebensmittel.",
+    "extra": "Es schützt den Tisch vor dem Messer."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.011",
+    "level": "normal",
+    "word": "Messbecher",
+    "hint": "Dieses Gefäß hilft beim Abmessen von Flüssigkeiten.",
+    "extra": "An der Seite stehen Mengenangaben."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.012",
+    "level": "normal",
+    "word": "Backblech",
+    "hint": "Auf dieser flachen Metallplatte werden etwa Kekse im Ofen gebacken.",
+    "extra": "Du kannst Backpapier darauflegen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.013",
+    "level": "normal",
+    "word": "Kühlschrank",
+    "hint": "Dieses Haushaltsgerät hält Lebensmittel bei niedriger Temperatur frisch.",
+    "extra": "Die Tür sollte nicht lange offen stehen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.014",
+    "level": "normal",
+    "word": "Pfandbon",
+    "hint": "Diesen Zettel erhältst du nach der Rückgabe leerer Getränkebehälter.",
+    "extra": "An der Kasse wird der Betrag angerechnet."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.015",
+    "level": "normal",
+    "word": "Kassenbon",
+    "hint": "Auf diesem Beleg stehen gekaufte Waren und ihre Preise.",
+    "extra": "Er zeigt auch die Gesamtsumme."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.016",
+    "level": "normal",
+    "word": "Einkaufsliste",
+    "hint": "Mit dieser Notiz vergisst du im Geschäft weniger Dinge.",
+    "extra": "Du kannst Produkte nach dem Einpacken abhaken."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.017",
+    "level": "normal",
+    "word": "Rucksack",
+    "hint": "Diese Tasche trägst du mit zwei Gurten auf dem Rücken.",
+    "extra": "Die Hände bleiben beim Tragen frei."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.018",
+    "level": "normal",
+    "word": "Regenschirm",
+    "hint": "Diesen Gegenstand spannst du auf, um bei Niederschlag trocken zu bleiben.",
+    "extra": "Er hat einen Griff und ein zusammenklappbares Dach."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.019",
+    "level": "normal",
+    "word": "Sonnenbrille",
+    "hint": "Dieser Gegenstand mit dunklen Gläsern wird vor den Augen getragen.",
+    "extra": "Er dämpft helles Licht."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.020",
+    "level": "normal",
+    "word": "Handschuh",
+    "hint": "Dieses Kleidungsstück schützt eine Hand vor Kälte oder Schmutz.",
+    "extra": "Es gibt Varianten mit einzelnen Fingern."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.021",
+    "level": "normal",
+    "word": "Schraubendreher",
+    "hint": "Mit diesem Werkzeug drehst du bestimmte Befestigungsteile hinein oder heraus.",
+    "extra": "Seine Spitze muss zum Kopf des Befestigungsteils passen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.022",
+    "level": "normal",
+    "word": "Zollstock",
+    "hint": "Dieses zusammenklappbare Werkzeug hilft beim Messen von Längen.",
+    "extra": "Ausgeklappt ist es häufig zwei Meter lang."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.023",
+    "level": "normal",
+    "word": "Wasserwaage",
+    "hint": "Dieses Werkzeug zeigt, ob etwas gerade ausgerichtet ist.",
+    "extra": "Eine kleine Luftblase hilft beim Ablesen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.024",
+    "level": "normal",
+    "word": "Bohrmaschine",
+    "hint": "Dieses elektrische Werkzeug macht runde Löcher in Materialien.",
+    "extra": "An der Vorderseite wird ein passender Einsatz befestigt."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.025",
+    "level": "normal",
+    "word": "Schutzbrille",
+    "hint": "Dieser Gegenstand schützt die Augen bei bestimmten Arbeiten.",
+    "extra": "Er wird zum Beispiel bei fliegenden Spänen getragen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.026",
+    "level": "normal",
+    "word": "Werkzeugkiste",
+    "hint": "In diesem Behälter bewahrst du Geräte für Reparaturen auf.",
+    "extra": "Sie hat oft einen Tragegriff."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.027",
+    "level": "normal",
+    "word": "Dienstplan",
+    "hint": "Diese Übersicht zeigt, wer zu welchen Zeiten arbeitet.",
+    "extra": "Darin können auch freie Tage stehen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.028",
+    "level": "normal",
+    "word": "Feierabend",
+    "hint": "So nennt man das Ende der täglichen Arbeitszeit.",
+    "extra": "Danach beginnt die freie Zeit des Tages."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.029",
+    "level": "normal",
+    "word": "Bewerbung",
+    "hint": "Damit stellst du dich für einen Ausbildungsplatz oder eine Arbeitsstelle vor.",
+    "extra": "Oft gehören ein Anschreiben und ein Lebenslauf dazu."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.030",
+    "level": "normal",
+    "word": "Lebenslauf",
+    "hint": "Dieses Dokument zeigt wichtige Stationen deiner Schule und Arbeit.",
+    "extra": "Die Angaben sind meistens nach Zeiten geordnet."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.031",
+    "level": "normal",
+    "word": "Praktikum",
+    "hint": "Dabei lernst du für eine begrenzte Zeit einen Beruf im Betrieb kennen.",
+    "extra": "Du sammelst erste Erfahrungen bei echten Aufgaben."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.032",
+    "level": "normal",
+    "word": "Ausbildung",
+    "hint": "Dabei lernst du die Kenntnisse und Fertigkeiten für einen Beruf.",
+    "extra": "Sie findet oft im Betrieb und in der Berufsschule statt."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.033",
+    "level": "normal",
+    "word": "Lagerhalle",
+    "hint": "In diesem großen Gebäude werden Waren aufbewahrt.",
+    "extra": "Dort können hohe Regale und Transportfahrzeuge stehen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.034",
+    "level": "normal",
+    "word": "Lieferung",
+    "hint": "So nennt man Waren, die zu einem Empfänger gebracht werden.",
+    "extra": "Dabei sollte man Menge und Zustand prüfen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.035",
+    "level": "normal",
+    "word": "Verpackung",
+    "hint": "Diese Hülle schützt eine Ware beim Transport oder im Laden.",
+    "extra": "Sie kann aus Papier, Glas oder Kunststoff bestehen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.036",
+    "level": "normal",
+    "word": "Rohstoff",
+    "hint": "Dieses Ausgangsmaterial wird zur Herstellung von Produkten verwendet.",
+    "extra": "Holz ist ein Beispiel dafür."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.037",
+    "level": "normal",
+    "word": "Abfall",
+    "hint": "So nennt man Dinge, die nicht mehr gebraucht und entsorgt werden.",
+    "extra": "Manche Bestandteile können wiederverwertet werden."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.038",
+    "level": "normal",
+    "word": "Kompost",
+    "hint": "Hier werden geeignete organische Reste zu nährstoffreichem Material abgebaut.",
+    "extra": "Im Garten können Pflanzenreste hineinkommen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.039",
+    "level": "normal",
+    "word": "Keimling",
+    "hint": "So heißt eine sehr junge Pflanze kurz nach dem Austreiben.",
+    "extra": "Er wächst aus einem Samen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.040",
+    "level": "normal",
+    "word": "Baumkrone",
+    "hint": "Dieser obere Teil eines Gehölzes besteht aus Ästen, Zweigen und Blättern.",
+    "extra": "Er spendet im Sommer oft Schatten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.041",
+    "level": "normal",
+    "word": "Laub",
+    "hint": "So nennt man die Blätter von Bäumen und Sträuchern gemeinsam.",
+    "extra": "Im Herbst fällt viel davon zu Boden."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.042",
+    "level": "normal",
+    "word": "Lebensraum",
+    "hint": "Dieses Gebiet bietet einer Tier- oder Pflanzenart die nötigen Bedingungen.",
+    "extra": "Ein Teich ist ein Beispiel dafür."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.043",
+    "level": "normal",
+    "word": "Nahrungskette",
+    "hint": "Diese Abfolge zeigt, welches Lebewesen von welchem gefressen wird.",
+    "extra": "Sie kann mit einer Pflanze beginnen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.044",
+    "level": "normal",
+    "word": "Jahreszeit",
+    "hint": "Davon gibt es bei uns Frühling, Sommer, Herbst und Winter.",
+    "extra": "Sie beeinflusst Wetter und Natur."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.045",
+    "level": "normal",
+    "word": "Himmelsrichtung",
+    "hint": "Damit beschreibst du etwa Norden, Süden, Osten oder Westen.",
+    "extra": "Ein Kompass hilft bei der Bestimmung."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.046",
+    "level": "normal",
+    "word": "Landkarte",
+    "hint": "Diese verkleinerte Darstellung zeigt Orte und Landschaften von oben.",
+    "extra": "Zeichen und Farben werden in einer Legende erklärt."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.047",
+    "level": "normal",
+    "word": "Nachbarschaft",
+    "hint": "So nennt man die Menschen oder das Gebiet in der Nähe der eigenen Wohnung.",
+    "extra": "Gegenseitige Hilfe kann das Zusammenleben erleichtern."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.048",
+    "level": "normal",
+    "word": "Freundschaft",
+    "hint": "Diese persönliche Beziehung beruht oft auf Vertrauen und gemeinsamen Erlebnissen.",
+    "extra": "Man unterstützt sich auch in schwierigen Zeiten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.049",
+    "level": "normal",
+    "word": "Ehrenamt",
+    "hint": "Diese Tätigkeit übernimmst du freiwillig für andere, meist ohne Bezahlung.",
+    "extra": "Du kannst dich zum Beispiel in einem Verein engagieren."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.050",
+    "level": "normal",
+    "word": "Wahlurne",
+    "hint": "In diesen Behälter werden bei einer Abstimmung die Stimmzettel gelegt.",
+    "extra": "Sie wird später zur Auszählung geöffnet."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.051",
+    "level": "normal",
+    "word": "Stimmzettel",
+    "hint": "Auf diesem Blatt kennzeichnest du bei einer Wahl deine Entscheidung.",
+    "extra": "Danach wird es in einen dafür vorgesehenen Behälter gesteckt."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.052",
+    "level": "normal",
+    "word": "Mehrheit",
+    "hint": "Diese Gruppe ist bei einer Abstimmung größer als die andere oder die anderen zusammen.",
+    "extra": "Es geht um den größeren Anteil der Stimmen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.053",
+    "level": "normal",
+    "word": "Minderheit",
+    "hint": "Diese Gruppe bildet den kleineren Teil einer Gesamtheit.",
+    "extra": "Auch ihre Rechte müssen geschützt werden."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.054",
+    "level": "normal",
+    "word": "Vorurteil",
+    "hint": "Diese Meinung über Menschen entsteht, ohne sie ausreichend zu kennen.",
+    "extra": "Sie kann zu ungerechter Behandlung führen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.055",
+    "level": "normal",
+    "word": "Respekt",
+    "hint": "So nennt man die Achtung vor anderen Menschen und ihren Grenzen.",
+    "extra": "Dazu gehört, andere ausreden zu lassen."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.056",
+    "level": "normal",
+    "word": "Teamarbeit",
+    "hint": "Dabei lösen mehrere Menschen gemeinsam eine Aufgabe.",
+    "extra": "Klare Absprachen helfen allen Beteiligten."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.057",
+    "level": "normal",
+    "word": "Pünktlichkeit",
+    "hint": "Diese Eigenschaft bedeutet, vereinbarte Zeiten einzuhalten.",
+    "extra": "Bei Verspätung sollte man rechtzeitig Bescheid geben."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.058",
+    "level": "normal",
+    "word": "Geheimnis",
+    "hint": "Diese Information soll nicht jeder erfahren.",
+    "extra": "Sie wird nur bestimmten Menschen anvertraut."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.059",
+    "level": "normal",
+    "word": "Passwort",
+    "hint": "Diese geheime Zeichenfolge schützt einen digitalen Zugang.",
+    "extra": "Du solltest sie nicht an andere weitergeben."
+  },
+  {
+    "id": "hangman.normal.expansion.20261203.060",
+    "level": "normal",
+    "word": "Bildschirm",
+    "hint": "Auf dieser Fläche siehst du Bilder und Texte eines Computers.",
+    "extra": "Es gibt ihn auch als berührungsempfindliche Variante."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.001",
+    "level": "hard",
+    "word": "Ausbildungsvertrag",
+    "hint": "Diese schriftliche Vereinbarung regelt das berufliche Lernen zwischen Betrieb und lernender Person.",
+    "extra": "Darin stehen etwa Beginn, Dauer und Vergütung."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.002",
+    "level": "hard",
+    "word": "Arbeitsschutz",
+    "hint": "Diese Maßnahmen sollen Beschäftigte vor Gefahren bei ihrer Tätigkeit bewahren.",
+    "extra": "Dazu gehören passende Ausrüstung und sichere Abläufe."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.003",
+    "level": "hard",
+    "word": "Betriebsanweisung",
+    "hint": "Dieses Dokument erklärt den sicheren Umgang mit bestimmten Geräten oder Stoffen im Unternehmen.",
+    "extra": "Es beschreibt auch Verhalten bei Störungen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.004",
+    "level": "hard",
+    "word": "Schweigepflicht",
+    "hint": "Diese Verpflichtung untersagt die Weitergabe bestimmter vertraulicher Informationen.",
+    "extra": "Sie gilt etwa in vielen medizinischen Berufen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.005",
+    "level": "hard",
+    "word": "Tarifvertrag",
+    "hint": "Diese Vereinbarung zwischen Gewerkschaft und Arbeitgeberseite regelt Arbeitsbedingungen.",
+    "extra": "Darin können Löhne und Arbeitszeiten festgelegt sein."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.006",
+    "level": "hard",
+    "word": "Probezeit",
+    "hint": "In dieser ersten Phase eines Arbeitsverhältnisses lernen sich beide Seiten kennen.",
+    "extra": "Für eine Kündigung können besondere Fristen gelten."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.007",
+    "level": "hard",
+    "word": "Wareneingang",
+    "hint": "In diesem Bereich werden angelieferte Produkte angenommen und kontrolliert.",
+    "extra": "Menge, Zustand und Begleitpapiere sind wichtig."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.008",
+    "level": "hard",
+    "word": "Bestandsaufnahme",
+    "hint": "Dabei wird erfasst, was zu einem bestimmten Zeitpunkt vorhanden ist.",
+    "extra": "Im Lager werden zum Beispiel Mengen gezählt."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.009",
+    "level": "hard",
+    "word": "Qualitätskontrolle",
+    "hint": "Dabei wird geprüft, ob ein Produkt festgelegte Anforderungen erfüllt.",
+    "extra": "Fehler sollen möglichst früh erkannt werden."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.010",
+    "level": "hard",
+    "word": "Kostenvoranschlag",
+    "hint": "Dieses Dokument nennt vorab die voraussichtlichen Ausgaben für eine Leistung.",
+    "extra": "Du erhältst es zum Beispiel vor einer Reparatur."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.011",
+    "level": "hard",
+    "word": "Zahlungsfrist",
+    "hint": "Dieser Zeitraum legt fest, bis wann eine Rechnung beglichen werden soll.",
+    "extra": "Das Datum steht meist auf dem Beleg."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.012",
+    "level": "hard",
+    "word": "Ratenzahlung",
+    "hint": "Dabei wird eine Gesamtsumme in mehreren Teilbeträgen beglichen.",
+    "extra": "Die Beträge werden zu vereinbarten Terminen fällig."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.013",
+    "level": "hard",
+    "word": "Verbraucherschutz",
+    "hint": "Diese Regeln und Maßnahmen sollen Käufer vor Benachteiligung und Gefahren bewahren.",
+    "extra": "Verständliche Produktinformationen gehören dazu."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.014",
+    "level": "hard",
+    "word": "Datenschutz",
+    "hint": "Diese Regeln sollen persönliche Informationen vor unzulässiger Nutzung bewahren.",
+    "extra": "Es geht zum Beispiel um Namen und Adressen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.015",
+    "level": "hard",
+    "word": "Urheberrecht",
+    "hint": "Dieses Recht schützt persönliche geistige Schöpfungen wie Texte oder Musik.",
+    "extra": "Eine Quellenangabe allein erlaubt nicht jede Weiterverwendung."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.016",
+    "level": "hard",
+    "word": "Quellenangabe",
+    "hint": "Mit diesem Hinweis nennst du, woher verwendete Informationen stammen.",
+    "extra": "Sie hilft anderen beim Nachprüfen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.017",
+    "level": "hard",
+    "word": "Falschmeldung",
+    "hint": "Diese Nachricht enthält unrichtige Informationen.",
+    "extra": "Sie kann absichtlich verbreitet werden oder durch einen Irrtum entstehen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.018",
+    "level": "hard",
+    "word": "Meinungsfreiheit",
+    "hint": "Dieses Grundrecht schützt das Äußern eigener Ansichten.",
+    "extra": "Es bedeutet nicht, dass jede Äußerung ohne rechtliche Grenzen erlaubt ist."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.019",
+    "level": "hard",
+    "word": "Versammlungsfreiheit",
+    "hint": "Dieses Grundrecht schützt das gemeinsame öffentliche Zusammenkommen zu einem Zweck.",
+    "extra": "Eine friedliche Demonstration ist ein Beispiel."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.020",
+    "level": "hard",
+    "word": "Gleichberechtigung",
+    "hint": "Dieser Grundsatz verlangt gleiche Rechte für Menschen.",
+    "extra": "Das Geschlecht darf kein Grund für weniger Rechte sein."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.021",
+    "level": "hard",
+    "word": "Gewissensfreiheit",
+    "hint": "Dieses Grundrecht schützt persönliche Entscheidungen darüber, was jemand für richtig oder falsch hält.",
+    "extra": "Es betrifft die eigene innere Überzeugung."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.022",
+    "level": "hard",
+    "word": "Solidarität",
+    "hint": "So nennt man das gegenseitige Einstehen und Unterstützen in einer Gemeinschaft.",
+    "extra": "Stärkere können Schwächeren helfen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.023",
+    "level": "hard",
+    "word": "Zivilcourage",
+    "hint": "Dabei setzt sich jemand trotz möglicher Nachteile mutig für andere ein.",
+    "extra": "Man kann etwa bei Ausgrenzung Hilfe holen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.024",
+    "level": "hard",
+    "word": "Diskriminierung",
+    "hint": "Damit ist die Benachteiligung von Menschen wegen bestimmter Merkmale gemeint.",
+    "extra": "Sie kann zum Beispiel an Herkunft oder Behinderung anknüpfen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.025",
+    "level": "hard",
+    "word": "Chancengleichheit",
+    "hint": "Dieser Grundsatz fordert vergleichbare Möglichkeiten, sich zu entwickeln und teilzunehmen.",
+    "extra": "Benachteiligungen sollen möglichst abgebaut werden."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.026",
+    "level": "hard",
+    "word": "Barrierefreiheit",
+    "hint": "Dabei sind Angebote möglichst ohne Hindernisse für Menschen mit unterschiedlichen Fähigkeiten nutzbar.",
+    "extra": "Stufenlose Zugänge und verständliche Texte helfen dabei."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.027",
+    "level": "hard",
+    "word": "Mitbestimmung",
+    "hint": "Dabei dürfen Betroffene an Entscheidungen beteiligt sein.",
+    "extra": "Im Betrieb gibt es dafür bestimmte Vertretungen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.028",
+    "level": "hard",
+    "word": "Kommunalwahl",
+    "hint": "Bei dieser Abstimmung werden politische Vertretungen auf örtlicher Ebene gewählt.",
+    "extra": "Sie betrifft zum Beispiel den Stadtrat."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.029",
+    "level": "hard",
+    "word": "Wahlbeteiligung",
+    "hint": "Diese Zahl beschreibt den Anteil der Wahlberechtigten, die tatsächlich abstimmen.",
+    "extra": "Sie wird gewöhnlich als Prozentwert angegeben."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.030",
+    "level": "hard",
+    "word": "Haushaltsplan",
+    "hint": "Diese Übersicht stellt geplante Einnahmen und Ausgaben gegenüber.",
+    "extra": "Auch eine Gemeinde erstellt so eine Planung."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.031",
+    "level": "hard",
+    "word": "Bevölkerungsdichte",
+    "hint": "Diese Größe beschreibt, wie viele Menschen durchschnittlich auf einer bestimmten Fläche leben.",
+    "extra": "Häufig wird sie pro Quadratkilometer angegeben."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.032",
+    "level": "hard",
+    "word": "Infrastruktur",
+    "hint": "Damit sind grundlegende Einrichtungen und Netze einer Region gemeint.",
+    "extra": "Straßen, Wasserleitungen und Schulen gehören dazu."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.033",
+    "level": "hard",
+    "word": "Ballungsraum",
+    "hint": "In diesem Gebiet liegen viele Menschen, Gebäude und Arbeitsplätze dicht beieinander.",
+    "extra": "Mehrere Städte können zusammen so ein Gebiet bilden."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.034",
+    "level": "hard",
+    "word": "Binnengewässer",
+    "hint": "Dieses Wassergebiet liegt im Landesinneren.",
+    "extra": "Ein See oder Fluss gehört dazu."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.035",
+    "level": "hard",
+    "word": "Wasserscheide",
+    "hint": "Diese Grenze trennt Gebiete, deren Wasser in unterschiedliche Flusssysteme fließt.",
+    "extra": "Sie verläuft häufig über höheres Gelände."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.036",
+    "level": "hard",
+    "word": "Grundwasser",
+    "hint": "Dieses Wasser befindet sich unter der Erdoberfläche in Poren und Spalten.",
+    "extra": "Es ist eine wichtige Quelle für Trinkwasser."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.037",
+    "level": "hard",
+    "word": "Verdunstung",
+    "hint": "Dabei geht eine Flüssigkeit von ihrer Oberfläche aus in einen gasförmigen Zustand über.",
+    "extra": "Nasse Wäsche kann dadurch trocknen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.038",
+    "level": "hard",
+    "word": "Kondensation",
+    "hint": "Dabei wird ein gasförmiger Stoff wieder flüssig.",
+    "extra": "An einer kalten Scheibe können so Tropfen entstehen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.039",
+    "level": "hard",
+    "word": "Niederschlag",
+    "hint": "So nennt man Wasser, das aus der Atmosphäre auf die Erdoberfläche gelangt.",
+    "extra": "Regen, Schnee und Hagel gehören dazu."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.040",
+    "level": "hard",
+    "word": "Witterung",
+    "hint": "Damit ist der typische Wetterablauf über mehrere Tage oder Wochen gemeint.",
+    "extra": "Ein längerer warmer und trockener Abschnitt ist ein Beispiel."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.041",
+    "level": "hard",
+    "word": "Klimawandel",
+    "hint": "Damit ist eine langfristige Veränderung der durchschnittlichen Wetterverhältnisse gemeint.",
+    "extra": "Einzelne heiße Tage allein reichen als Nachweis nicht aus."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.042",
+    "level": "hard",
+    "word": "Artenvielfalt",
+    "hint": "Dieser Begriff beschreibt den Reichtum unterschiedlicher Tier-, Pflanzen- und anderer Lebensformen in einem Gebiet.",
+    "extra": "Viele verschiedene Organismen können in einem Wald vorkommen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.043",
+    "level": "hard",
+    "word": "Fotosynthese",
+    "hint": "Dabei stellen Pflanzen mithilfe von Licht aus Wasser und Kohlenstoffdioxid energiereiche Stoffe her.",
+    "extra": "Bei diesem Vorgang wird auch Sauerstoff frei."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.044",
+    "level": "hard",
+    "word": "Zellmembran",
+    "hint": "Diese dünne Begrenzung umgibt eine Zelle und kontrolliert den Stoffaustausch.",
+    "extra": "Sie ist nicht dasselbe wie die feste Wand einer Pflanzenzelle."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.045",
+    "level": "hard",
+    "word": "Nährstoffkreislauf",
+    "hint": "Dabei werden lebenswichtige Stoffe in einem Ökosystem immer wieder weitergegeben und erneut genutzt.",
+    "extra": "Zersetzer machen Stoffe aus abgestorbenen Lebewesen wieder verfügbar."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.046",
+    "level": "hard",
+    "word": "Fortpflanzung",
+    "hint": "Durch diesen Vorgang entstehen neue Lebewesen einer Art.",
+    "extra": "Er ermöglicht den Fortbestand einer Art."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.047",
+    "level": "hard",
+    "word": "Anpassungsfähigkeit",
+    "hint": "Diese Eigenschaft hilft, mit veränderten Bedingungen zurechtzukommen.",
+    "extra": "Sie kann im Alltag oder in der Natur wichtig sein."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.048",
+    "level": "hard",
+    "word": "Wärmedämmung",
+    "hint": "Diese Maßnahme verringert den Austausch von Wärme zwischen Bereichen.",
+    "extra": "Bei Gebäuden kann sie den Energiebedarf senken."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.049",
+    "level": "hard",
+    "word": "Energieverbrauch",
+    "hint": "Diese Größe beschreibt, wie viel nutzbare Energie bei einer Tätigkeit benötigt wird.",
+    "extra": "Bei elektrischen Geräten wird oft in Kilowattstunden gerechnet."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.050",
+    "level": "hard",
+    "word": "Kreislaufwirtschaft",
+    "hint": "Dieses Konzept soll Materialien möglichst lange nutzen und wiederverwenden.",
+    "extra": "Reparieren und Wiederverwerten sind wichtige Bestandteile."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.051",
+    "level": "hard",
+    "word": "Lieferkette",
+    "hint": "Diese Abfolge verbindet die Stationen eines Produkts vom Ausgangsmaterial bis zum Käufer.",
+    "extra": "Transport und Verarbeitung gehören dazu."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.052",
+    "level": "hard",
+    "word": "Ressourcenverbrauch",
+    "hint": "Dieser Begriff beschreibt die Nutzung von natürlichen Vorräten und Materialien.",
+    "extra": "Ein sparsamer Umgang kann die Umwelt entlasten."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.053",
+    "level": "hard",
+    "word": "Flächeninhalt",
+    "hint": "Diese Größe beschreibt, wie groß eine ebene Figur im Inneren ist.",
+    "extra": "Sie wird zum Beispiel in Quadratmetern angegeben."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.054",
+    "level": "hard",
+    "word": "Durchschnitt",
+    "hint": "Diesen Wert erhältst du beim arithmetischen Mittel durch Addieren aller Werte und Teilen durch ihre Anzahl.",
+    "extra": "Er muss nicht selbst in der untersuchten Liste vorkommen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.055",
+    "level": "hard",
+    "word": "Prozentrechnung",
+    "hint": "Mit diesem mathematischen Verfahren vergleichst du Anteile mit einem Ganzen von hundert.",
+    "extra": "Es hilft etwa beim Berechnen von Rabatten."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.056",
+    "level": "hard",
+    "word": "Verhältnisrechnung",
+    "hint": "Dabei werden Größen entsprechend ihrer Zuordnung miteinander verglichen.",
+    "extra": "Ein bekanntes Verfahren dafür ist der Dreisatz."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.057",
+    "level": "hard",
+    "word": "Fehlertoleranz",
+    "hint": "Diese Eigenschaft beschreibt, wie gut ein System mit falschen Eingaben oder Störungen umgehen kann.",
+    "extra": "Ein kleiner Fehler führt dann nicht sofort zum völligen Ausfall."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.058",
+    "level": "hard",
+    "word": "Selbstvertrauen",
+    "hint": "Diese Haltung bedeutet, an die eigenen Fähigkeiten und Möglichkeiten zu glauben.",
+    "extra": "Erfolgserlebnisse können sie stärken."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.059",
+    "level": "hard",
+    "word": "Konfliktlösung",
+    "hint": "Dabei suchen Beteiligte einen Weg, einen Streit zu beenden oder zu entschärfen.",
+    "extra": "Zuhören und klare Absprachen können helfen."
+  },
+  {
+    "id": "hangman.hard.expansion.20261203.060",
+    "level": "hard",
+    "word": "Perspektivwechsel",
+    "hint": "Dabei betrachtest du eine Situation aus dem Blickwinkel einer anderen Person.",
+    "extra": "Das kann helfen, ihr Verhalten besser zu verstehen."
   }
 ]

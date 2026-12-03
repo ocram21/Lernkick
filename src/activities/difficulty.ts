@@ -5,7 +5,7 @@ import {practiceQueue,wordById,sentenceById} from './content';
 import {grammarById} from './grammar';
 import {shuffle} from '../lib/engine';
 import {proverbById} from './proverbs';
-import {gameTerms} from '../games/engine';
+import {nextHangmanTerm} from '../games/engine';
 export function prepareVocabularyMode(data:UserData):UserData{
  const level=data.settings.difficulty,config=data.activities.vocabulary,session=config.session;
  if(!session||session.index>=session.ids.length)return config.level===level?data:{...data,activities:{...data.activities,vocabulary:{...config,level}}};
@@ -17,6 +17,6 @@ export function prepareVocabularyMode(data:UserData):UserData{
 }
 export function prepareHangmanMode(data:UserData):UserData{
  const level=data.settings.difficulty,config=data.activities.hangman;if(config.level===level)return data;
- const session=config.session&&!config.session.recorded?{termId:shuffle(gameTerms(data,level))[0].id,guessed:[],hinted:false,revealed:false,recorded:false}:config.session;
+ const session=config.session&&!config.session.recorded?{termId:nextHangmanTerm(data,level).id,guessed:[],hinted:false,revealed:false,recorded:false}:config.session;
  return {...data,activities:{...data.activities,hangman:{...config,level,session}}};
 }

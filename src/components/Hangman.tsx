@@ -4,8 +4,7 @@ import {completeTraining} from '../learning/journey';
 import { useEffect,useRef } from 'react';
 import { ArrowLeft, RotateCcw } from 'lucide-react';
 import type { UserData } from '../lib/schema';
-import { shuffle } from '../lib/engine';
-import { addGuess, alphabet, gameTerms, hangmanState, letters, maxMisses } from '../games/engine';
+import { addGuess, alphabet, gameTerms, nextHangmanTerm, hangmanState, letters, maxMisses } from '../games/engine';
 import {addResult}from'../activities/schema';
 const drawingSteps=[
  'M5 115H95', // 1: Fuß
@@ -24,7 +23,7 @@ export function Hangman({data,onChange,onExit,onEnd,onFinished,onRunning,paused,
  const latest=useRef(data);latest.current=data;
  const activity=data.activities.hangman,session=activity.session,term=[...gameTerms(data,'normal',true),...gameTerms(data,'hard',true)].find(term=>term.id===session?.termId),word=term?.answer??'',guessed=session?.guessed??[],state=hangmanState(word,guessed),ended=Boolean(session&&(session.revealed||state.won||state.lost));
  function change(next:UserData['activities']['hangman']){let value={...latest.current,activities:{...latest.current.activities,hangman:next}};if(next.session?.recorded&&!latest.current.activities.hangman.session?.recorded&&value.journey){const run=next.session;value={...value,journey:completeTraining(value.journey,{id:run.runId??`hangman:${run.termId}:${next.results[run.termId]?.at}`,module:'hangman',correct:Number(next.results[run.termId]?.lastCorrect),total:1,tasks:[run.termId]})};}latest.current=value;void onChange(value);}
- function restart(level=activity.level){const pool=gameTerms(data,level).filter(value=>value.id!==session?.termId);const next=shuffle(pool)[0];onRunning();change({...activity,level,session:{runId:crypto.randomUUID(),termId:next.id,guessed:[],hinted:false,revealed:false,recorded:false}});}
+ function restart(level=activity.level){const current=latest.current.activities.hangman,next=nextHangmanTerm(latest.current,level);onRunning();change({...current,level,session:{runId:crypto.randomUUID(),termId:next.id,guessed:[],hinted:false,revealed:false,recorded:false}});}
  useEffect(()=>{if(!session||!term)restart();},[Boolean(session),Boolean(term)]);
  useEffect(()=>{if(ended)onFinished();},[ended,onFinished]);
  function update(next:NonNullable<typeof session>){if(!term)return;const result=hangmanState(word,next.guessed),done=next.revealed||result.won||result.lost;const current=latest.current.activities.hangman;let results=current.results;if(done&&!next.recorded){results={...results,[term.id]:addResult(results[term.id],result.won&&!next.revealed)};next={...next,recorded:true};}change({...current,session:next,results});}
