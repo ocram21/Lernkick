@@ -10,7 +10,7 @@ export const helpSections=[
   'Wähle Zahlenpuzzle, Bildpuzzle oder Codeknacker direkt aus. Beim Puzzle schiebst du eine benachbarte Kachel in die Lücke. Ordne die Zahlen oder die Berglandschaft; unten rechts bleibt frei.',
   'Beim Codeknacker suchst du in Normal drei unterschiedliche Farben aus fünf, in Knifflig vier aus sechs. Die Variante bleibt für die laufende Runde fest. Tippe eine Position und danach eine Farbe an. Eine bereits verwendete Farbe wird getauscht. Prüfen bewertet alle ausgefüllten Positionen. Du hast zehn Versuche.',
   'Schwarz bedeutet: Farbe und Position stimmen. Weiß bedeutet: Farbe stimmt, Position nicht. Grau bedeutet: keine weitere passende Farbe. Bei noch offenen Versuchen sind alle Punkte grau und noch unbewertet. Die Rückmeldung gehört zu keiner bestimmten Position.',
-  'Jede gewonnene Puzzle- oder Codeknacker-Runde bringt einmal 100 Score-Punkte. In Sokoban bringt jedes der 30 Microban-Level einmalig 100 Punkte. Verlieren oder Abbrechen bringt keine Punkte. Die vier Zahlen auf der Games-Kachel zählen Siege je Spiel. Spielstände bleiben beim Wechseln und Neuladen erhalten. Nur Neue Runde startet das ausgewählte Spiel neu.']},
+  'Jede gewonnene Puzzle- oder Codeknacker-Runde bringt einmal 100 Score-Punkte. In Sokoban bringt jedes der 155 Microban-Level einmalig 100 Punkte. Verlieren oder Abbrechen bringt keine Punkte. Die vier Zahlen auf der Games-Kachel zählen Siege je Spiel. Spielstände bleiben beim Wechseln und Neuladen erhalten. Nur Neue Runde startet das ausgewählte Spiel neu.']},
  {title:'Weitere Spiele',paragraphs:[
   'Galgenraten: Finde das Wort mit den Buchstabentasten. Im Deutschlandquiz ordnest du zuerst die Bundesländer und dann ihre Hauptstädte zu.',
   'Dual N-Back: Vergleiche Position und Ton mit dem Reiz N Schritte zuvor. Melde passende Positionen und Töne getrennt. 1-Back und 2-Back sind direkt wählbar; 3-Back wird nach bestandenem 2-Back frei. Markierungen auf der Startseite zeigen gemeisterte Stufen.']},
@@ -31,7 +31,7 @@ export const helpSections=[
 ];
 const trainingNotes=[
  {title:'Training und Schwierigkeit',text:'Fach und Themen wählen. Normal oder Knifflig einstellen. Pause hält die Runde an.'},
- {title:'Games',text:'Zahlenpuzzle, Bildpuzzle, Codeknacker oder Sokoban wählen. Sokoban: 30 Microban-Level von David W. Skinner, mit Pfeiltasten oder Wischen. 100 Punkte je erstmals gelöstem Level.'},
+ {title:'Games',text:'Zahlenpuzzle, Bildpuzzle, Codeknacker oder Sokoban wählen. Sokoban: 155 Microban-Level von David W. Skinner, mit Pfeiltasten oder Wischen. 100 Punkte je erstmals gelöstem Level.'},
  {title:'Weitere Spiele',text:'Galgenraten, Deutschlandquiz und Dual N-Back sind direkt wählbar.'},
  {title:'Score und Routine',text:'Score zählt Punkte. Routine misst Zeit, nicht Können: Jede erfasste Übezeit zählt sofort. 30 Minuten ergeben etwa 14,3 Prozentpunkte. Nur Tage ohne Übezeit: 10 % weniger Routine.'},
  {title:'Bosskampf',text:'Nach zwei vollständigen Runden je Fach: Glühbirne einschalten und Fach wählen. Drei Minuten, zehn Aufgaben; acht richtige gewinnen. Abbruch erhält die Ladung.'},

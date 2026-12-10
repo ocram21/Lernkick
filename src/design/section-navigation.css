@@ -98,3 +98,13 @@
 .home-console .game-counts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:3px}
 .box-selecting .box-options>p[role=status]{font-size:13px;line-height:1.2;margin:4px 0}
 @media(max-height:650px){:root .app-shell .box-selecting .box-actions{height:72px;grid-template-rows:72px;flex-shrink:0}:root .app-shell .box-selecting .box-actions .box-begin{height:72px;aspect-ratio:auto}}
+/* Large Microban boards use the full left pane in short landscape viewports. */
+@media(max-height:450px) and (min-width:600px){
+ .sokoban{grid-template-rows:auto auto minmax(100px,1fr) auto auto;gap:3px 8px}
+ .sokoban-stage{grid-column:1;grid-row:1/-1}
+ .sokoban-toolbar{grid-column:2;grid-row:1}
+ .sokoban>p:not([role=status]){grid-column:2;grid-row:2;font-size:12px;line-height:1.2}
+ .sokoban-controls{grid-column:2;grid-row:3}
+ .sokoban>p[role=status]{grid-column:2;grid-row:4}
+ .sokoban-credit{grid-column:2;grid-row:5}
+}
