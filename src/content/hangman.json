@@ -1910,7 +1910,7 @@
     "id": "hangman.hard.expansion.20261203.042",
     "level": "hard",
     "word": "Artenvielfalt",
-    "hint": "Dieser Begriff beschreibt den Reichtum unterschiedlicher Tier-, Pflanzen- und anderer Lebensformen in einem Gebiet.",
+    "hint": "So nennt man den Reichtum unterschiedlicher Tier-, Pflanzen- und anderer Lebensformen in einem Gebiet.",
     "extra": "Viele verschiedene Organismen können in einem Wald vorkommen."
   },
   {
@@ -1994,7 +1994,7 @@
     "id": "hangman.hard.expansion.20261203.054",
     "level": "hard",
     "word": "Durchschnitt",
-    "hint": "Diesen Wert erhältst du beim arithmetischen Mittel durch Addieren aller Werte und Teilen durch ihre Anzahl.",
+    "hint": "Beim arithmetischen Mittel addierst du alle Werte und teilst die Summe durch ihre Anzahl.",
     "extra": "Er muss nicht selbst in der untersuchten Liste vorkommen."
   },
   {
