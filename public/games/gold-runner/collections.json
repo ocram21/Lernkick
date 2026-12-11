@@ -1,0 +1,323 @@
+{
+  "CM": {
+    "title": "Curse of the Mummy",
+    "levels": 20,
+    "rules": "T",
+    "skill": "C",
+    "author": "Steve Mann; Beiträge von Ian Wadham",
+    "goldRange": [
+      1,
+      86
+    ],
+    "selected": [
+      1,
+      3,
+      6,
+      8
+    ]
+  },
+  "GMEP": {
+    "title": "Jail Break",
+    "levels": 16,
+    "rules": "K",
+    "skill": "C",
+    "author": "Gabriel Miltschitzky",
+    "goldRange": [
+      0,
+      39
+    ],
+    "selected": [
+      2,
+      3
+    ]
+  },
+  "GMGR": {
+    "title": "Gold Rush",
+    "levels": 23,
+    "rules": "T",
+    "skill": "C",
+    "author": "Gabriel Miltschitzky",
+    "goldRange": [
+      1,
+      85
+    ],
+    "selected": [
+      1,
+      10,
+      11
+    ]
+  },
+  "GRII": {
+    "title": "Gold Rush II",
+    "levels": 20,
+    "rules": "T",
+    "skill": "C",
+    "author": "Gabriel Miltschitzky",
+    "goldRange": [
+      1,
+      130
+    ],
+    "selected": [
+      3,
+      7
+    ]
+  },
+  "GotD": {
+    "title": "Gold Of The Living Dead",
+    "levels": 50,
+    "rules": "T",
+    "skill": "C",
+    "author": "Gabriel Miltschitzky",
+    "goldRange": [
+      0,
+      221
+    ],
+    "selected": [
+      3
+    ]
+  },
+  "MAZ": {
+    "title": "Mazes",
+    "levels": 37,
+    "rules": "T",
+    "skill": "C",
+    "author": "Steve Mann",
+    "goldRange": [
+      2,
+      25
+    ],
+    "selected": [
+      1,
+      2,
+      8
+    ]
+  },
+  "blb": {
+    "title": "Beginner's Luck",
+    "levels": 70,
+    "rules": "T",
+    "skill": "N",
+    "author": "Jason Self",
+    "goldRange": [
+      1,
+      275
+    ],
+    "selected": [
+      4,
+      1,
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      18,
+      22,
+      26,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ]
+  },
+  "cnt": {
+    "title": "Count",
+    "levels": 17,
+    "rules": "T",
+    "skill": "C",
+    "author": "Steve Mann",
+    "goldRange": [
+      0,
+      16
+    ],
+    "selected": [
+      1,
+      2,
+      4,
+      6
+    ]
+  },
+  "fd": {
+    "title": "Dig While Falling",
+    "levels": 32,
+    "rules": "T",
+    "skill": "N",
+    "author": "Jason Self",
+    "goldRange": [
+      13,
+      70
+    ],
+    "selected": [
+      1,
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  "kgr": {
+    "title": "KGoldrunner",
+    "levels": 18,
+    "rules": "K",
+    "skill": "N",
+    "author": "Marco Krüger und Mitwirkende (kein Einzelautor angegeben)",
+    "goldRange": [
+      4,
+      12
+    ],
+    "selected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "lars": {
+    "title": "Demolition",
+    "levels": 20,
+    "rules": "T",
+    "skill": "C",
+    "author": "Lars Luthman",
+    "goldRange": [
+      3,
+      28
+    ],
+    "selected": [
+      2,
+      3,
+      7
+    ]
+  },
+  "plws": {
+    "title": "Initiation",
+    "levels": 100,
+    "rules": "T",
+    "skill": "N",
+    "author": "Peter Wadham",
+    "goldRange": [
+      1,
+      385
+    ],
+    "selected": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      13,
+      16,
+      20,
+      24,
+      28,
+      35,
+      42,
+      50,
+      60,
+      70,
+      80,
+      90,
+      97,
+      100
+    ]
+  },
+  "plwv": {
+    "title": "Vengeance of Peter W",
+    "levels": 20,
+    "rules": "T",
+    "skill": "C",
+    "author": "Peter Wadham",
+    "goldRange": [
+      1,
+      95
+    ],
+    "selected": [
+      2,
+      3,
+      1,
+      7,
+      9
+    ]
+  },
+  "sot": {
+    "title": "State Of Terror",
+    "levels": 15,
+    "rules": "K",
+    "skill": "C",
+    "author": "Stuart Popejoy",
+    "goldRange": [
+      1,
+      66
+    ],
+    "selected": [
+      2,
+      3
+    ]
+  },
+  "tute": {
+    "title": "Tutorial",
+    "levels": 7,
+    "rules": "T",
+    "skill": "T",
+    "author": "Ian Wadham und Familie (Sammlungszuordnung; kein Einzelautor angegeben)",
+    "goldRange": [
+      2,
+      42
+    ],
+    "selected": [
+      1,
+      2,
+      5,
+      3,
+      4,
+      6,
+      7
+    ]
+  },
+  "tutea": {
+    "title": "Advanced Tutorial",
+    "levels": 5,
+    "rules": "T",
+    "skill": "T",
+    "author": "Ian Wadham und Familie (Sammlungszuordnung; kein Einzelautor angegeben)",
+    "goldRange": [
+      13,
+      50
+    ],
+    "selected": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "wad": {
+    "title": "Challenge",
+    "levels": 22,
+    "rules": "T",
+    "skill": "C",
+    "author": "Peter, Simon, Genevieve und Ian Wadham",
+    "goldRange": [
+      1,
+      148
+    ],
+    "selected": [
+      1,
+      5,
+      6,
+      9,
+      12
+    ]
+  }
+}
