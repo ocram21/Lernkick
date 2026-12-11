@@ -40,7 +40,7 @@ describe('Gold Runner original campaign',()=>{
  });
  it('solves the unchanged first tutorial with gravity, both gold pieces and the original exit',()=>{const e=new GoldRunner(campaign.levels[0]);for(const [dir,count] of [[4,210],[1,240],[3,40],[1,35],[3,160]])ticks(e,count,dir);expect(e.status).toBe('won');expect(e.remaining).toBe(0);});
  it('runs real enemy rules on every original board without invalid coordinates or geometry changes',()=>{
-  for(const l of campaign.levels){const e=new GoldRunner(l,()=>.5);for(let i=0;i<2000&&e.status!=='dead'&&e.status!=='won';i++){e.step([1,3,2,4][Math.floor(i/17)%4],i%37===0?-1:i%41===0?1:0);for(const a of [e.hero,...e.enemies]){expect(a.px).toBeGreaterThanOrEqual(0);expect(a.px).toBeLessThan(28);expect(a.py).toBeGreaterThanOrEqual(0);expect(a.py).toBeLessThan(20);}}expect(e.remaining).toBeGreaterThanOrEqual(0);}
+  for(const l of campaign.levels){const e=new GoldRunner(l,()=>.5);for(let i=0;i<2000&&e.status!=='dead'&&e.status!=='won';i++){e.step([1,3,2,4][Math.floor(i/17)%4],i%37===0?-1:i%41===0?1:0);for(const a of [e.hero,...e.enemies]){if(!Number.isFinite(a.px)||!Number.isFinite(a.py)||a.px<0||a.px>=28||a.py<0||a.py>=20)throw new Error(`Invalid actor at level ${l.id}, tick ${i}: ${a.px},${a.py}`);}}expect(e.remaining).toBeGreaterThanOrEqual(0);}
  });
 });
 describe('Gold Runner mechanics',()=>{
