@@ -1,6 +1,6 @@
 # Gold Runner: Umsetzung und Prüfstand
 
-Gold Runner ist ein Spiel in Games. Eigenständiges, unverkleinertes HTML/JS-Modul unter `public/games/gold-runner/`, ohne Laufzeit-Abhängigkeiten. React öffnet es als iframe und tauscht ausschließlich Spielstand und Zurück-Navigation aus. Die 100 Level werden nacheinander freigeschaltet. Kein zusätzliches Punktesystem, keine Leben und kein Zeitlimit. Gelöste Level und zuletzt gewähltes Level werden im vorhandenen Geräteprofil gespeichert; ein verlassener Versuch beginnt erneut. Bestehende Spielstände und Datenformat 7 bleiben erhalten.
+Gold Runner ist ein Spiel in Games. Eigenständiges, unverkleinertes HTML/JS-Modul unter `public/games/gold-runner/`, ohne Laufzeit-Abhängigkeiten. React öffnet es als iframe und tauscht ausschließlich Spielstand und Zurück-Navigation aus. 99 Level werden nacheinander freigeschaltet. Das frühere dritte Level (Tutorial 5) wird übersprungen; die ursprünglichen IDs und bisherigen Abschlüsse bleiben für bestehende Spielstände erhalten. Kein zusätzliches Punktesystem, keine Leben und kein Zeitlimit. Gelöste Level und zuletzt gewähltes Level werden im vorhandenen Geräteprofil gespeichert; ein verlassener Versuch beginnt erneut. Bestehende Spielstände und Datenformat 7 bleiben erhalten.
 
 ## Originaldaten und Auswahl
 

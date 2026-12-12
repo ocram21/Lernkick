@@ -10,10 +10,10 @@ function persist(){send({type:'gold-runner:progress',current,completed});}
 // canvas can otherwise crop original bottom rows in short landscape grids.
 const resize=new ResizeObserver(()=>{const stage=canvas.parentElement,r=stage.getBoundingClientRect(),width=Math.min(r.width,r.height*WIDTH/HEIGHT);canvas.style.width=`${width}px`;canvas.style.height=`${width*HEIGHT/WIDTH}px`;});resize.observe(canvas.parentElement);
 const colors={ground:'#2b2d39',panel:'#494b57',ink:'#ecedf1',accent:'#00789a',gold:'#e79e35',enemy:'#ce4454',teal:'#12a49a',brick:'#86509b',buttonInk:'#ecedf1'};
-function load(n,save=true){current=Math.min(100,Math.max(1,n));engine=new GoldRunner(levels[current-1]);$('level').textContent=`Level ${current} / 100`;paused=false;winWait=0;reported=false;keys.clear();touches.clear();dig=0;acc=0;update();draw();if(save)persist();}
+function load(n,save=true){const index=levels.findIndex(level=>level.id===n);if(index<0)throw new Error('Unbekanntes Level');current=n;engine=new GoldRunner(levels[index]);$('level').textContent=`Level ${index+1} / ${levels.length}`;paused=false;winWait=0;reported=false;keys.clear();touches.clear();dig=0;acc=0;update();draw();if(save)persist();}
 function update(){
  const gold=`Gold: ${engine.remaining}`;if($('gold').value!==gold)$('gold').value=gold;
- const status=paused?'Pause – P oder Fortsetzen drücken':engine.status==='ready'?'Pfeiltasten oder Touch: Los geht’s!':engine.status==='dead'?'Erwischt! Neustart oder R: noch einmal.':engine.status==='won'?(completed.length===100?'Alle 100 Level geschafft!':'Geschafft! Das nächste Level folgt …'):engine.remaining===0?'Alles Gold gesammelt – nach ganz oben!':'';if($('status').textContent!==status)$('status').textContent=status;
+ const status=paused?'Pause – P oder Fortsetzen drücken':engine.status==='ready'?'Pfeiltasten oder Touch: Los geht’s!':engine.status==='dead'?'Erwischt! Neustart oder R: noch einmal.':engine.status==='won'?(!levels.some(level=>!completed.includes(level.id))?'Alle 99 Level geschafft!':'Geschafft! Das nächste Level folgt …'):engine.remaining===0?'Alles Gold gesammelt – nach ganz oben!':'';if($('status').textContent!==status)$('status').textContent=status;
  const pauseLabel=paused?'Spiel fortsetzen':'Spiel pausieren';if($('pause').getAttribute('aria-label')!==pauseLabel){$('pause').setAttribute('aria-label',pauseLabel);$('pause').innerHTML=`<svg class="icon" aria-hidden="true"><use href="#${paused?'play-icon':'pause-icon'}"/></svg>`;}
 }
 function togglePause(){paused=!paused;keys.clear();touches.clear();dig=0;update();}
@@ -35,11 +35,11 @@ function draw(){
 }
 function frame(now){
  if(disposed)return;const dt=Math.min(100,now-last);last=now;
- if(engine&&!paused&&!hidden&&(engine.status==='playing'||engine.status==='won'&&completed.length<100||dig||keys.size||touches.size)){
+ if(engine&&!paused&&!hidden&&(engine.status==='playing'||engine.status==='won'&&levels.some(level=>!completed.includes(level.id))||dig||keys.size||touches.size)){
   acc+=dt;while(acc>=20){acc-=20;const input=[...touches.values(),...keys.values()].at(-1)||0;engine.step(input,dig);dig=0;
    if(engine.status==='won'){
     if(!reported){completed=[...new Set([...completed,current])].sort((a,b)=>a-b);reported=true;persist();}
-    winWait+=20;if(winWait>=900&&completed.length<100){load(levels.find(l=>!completed.includes(l.id)).id);break;}
+    winWait+=20;if(winWait>=900){const next=levels.find(l=>!completed.includes(l.id));if(next){load(next.id);break;}}
    }
   }update();draw();
  }raf=requestAnimationFrame(frame);
@@ -66,11 +66,11 @@ $('restart').addEventListener('click',()=>load(current));$('pause').addEventList
 window.addEventListener('message',e=>{
  if(e.origin!==location.origin||e.source!==parent)return;const v=e.data;
  if(v?.type==='gold-runner:configure'){
-  if(Number.isInteger(v.current)&&v.current>=1&&v.current<=100&&levels){completed=Array.isArray(v.completed)?[...new Set(v.completed.filter(n=>Number.isInteger(n)&&n>=1&&n<=100))].sort((a,b)=>a-b):[];const next=levels.find(l=>!completed.includes(l.id))?.id??100;load(next,next!==v.current);}
+  if(Number.isInteger(v.current)&&v.current>=1&&v.current<=100&&levels){completed=Array.isArray(v.completed)?[...new Set(v.completed.filter(n=>Number.isInteger(n)&&n>=1&&n<=100))].sort((a,b)=>a-b):[];const next=levels.find(l=>!completed.includes(l.id))?.id??levels.at(-1).id;load(next,next!==v.current);}
  }
 });
 window.addEventListener('pagehide',()=>{disposed=true;cancelAnimationFrame(raf);resize.disconnect();clearInput();window.removeEventListener('keydown',keydown);window.removeEventListener('keyup',keyup);window.removeEventListener('blur',suspend);},{once:true});
 try{
- const response=await fetch('./levels.json');if(!response.ok)throw new Error('Leveldaten fehlen');levels=(await response.json()).levels;
+ const response=await fetch('./levels.json');if(!response.ok)throw new Error('Leveldaten fehlen');levels=(await response.json()).levels.filter(level=>level.id!==3);
  canvas.tabIndex=0;load(1,false);send({type:'gold-runner:ready'});last=performance.now();raf=requestAnimationFrame(frame);
 }catch(error){$('status').textContent='Gold Runner konnte nicht geladen werden. Bitte Games erneut öffnen.';console.error(error);}

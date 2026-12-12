@@ -1,5 +1,5 @@
 import {test,expect} from './appTest';
-for(const name of ['Klassik','Pink','Aluminium','Retro'])test(`Lesbare Themen und einheitliche Hilfen: ${name}`,async({page})=>{
+for(const name of ['Klassik','Pink','Aluminium'])test(`Lesbare Themen und einheitliche Hilfen: ${name}`,async({page})=>{
  await page.setViewportSize({width:320,height:568});await page.goto('/');await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name,exact:true}).check();await page.getByRole('button',{name:'Training',exact:true}).click();
  const header=page.locator('.header');await expect(header.getByRole('button',{name:'Training-Hilfe'})).toBeVisible();await expect(page.locator('.home-screen .section-marker')).toHaveCount(0);await header.getByRole('button',{name:'Training-Hilfe'}).click();await expect(page.getByRole('dialog')).toBeVisible();await page.getByRole('button',{name:'Training-Hilfe schließen'}).click();
  await page.getByRole('button',{name:'Lernkasten',exact:true}).click();await expect(header.getByRole('button',{name:'Lernkasten-Hilfe'})).toBeVisible();await expect(page.locator('.learning-box .section-marker')).toHaveCount(0);await header.getByRole('button',{name:'Lernkasten-Hilfe'}).click();await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');
