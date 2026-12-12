@@ -119,7 +119,7 @@
 :root[data-theme="pink"]{color-scheme:light}.primary{margin-top:8px}:root[data-theme="pink"] .primary{color:var(--calc-ink)}:root[data-theme="pink"] .answer{background:var(--surface);color:var(--ink)}
 :root[data-compact=true] .panel{padding:12px}:root[data-compact=true] h1{font-size:1.75rem}:root[data-compact=true] p{margin-block:8px}:root[data-compact=true] button{padding:8px 12px;min-height:44px}
 .primary{background:var(--action-main,var(--accent));color:var(--action-main-ink,var(--ink))}.secondary{background:var(--action-selection,var(--surface));color:var(--action-selection-ink,var(--ink))}#pauseButton{background:var(--action-neutral,var(--surface));color:var(--action-neutral-ink,var(--ink))}
-.answer.input-feedback,.answer.input-feedback:enabled:hover{border-color:var(--calc-orange);box-shadow:inset 0 0 0 2px var(--calc-orange)}
+.answer{appearance:none;-webkit-appearance:none}.answer.input-feedback,.answer.input-feedback:enabled:hover{border-color:var(--calc-orange);box-shadow:inset 0 0 0 2px var(--calc-orange)}
 .answer:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 :root:not([data-theme="pink"]) body{background-color:var(--page);background-image:var(--theme-background);background-position:center;background-size:cover;background-attachment:fixed}
 /* Pink values arrive from the same central palette as the host. */
@@ -294,7 +294,8 @@
     }
 
     const answerFeedbackTimers=new Map();
-    function clearAnswerFeedback(){for(const button of [audioButton,positionButton]){clearTimeout(answerFeedbackTimers.get(button));button.classList.remove('input-feedback');}answerFeedbackTimers.clear();}
+    function resetAnswerFeedback(button){clearTimeout(answerFeedbackTimers.get(button));answerFeedbackTimers.delete(button);button.classList.remove('input-feedback');}
+    function clearAnswerFeedback(){for(const button of [audioButton,positionButton])resetAnswerFeedback(button);}
     function flashAnswer(kind){const button=kind==='audio'?audioButton:positionButton;clearTimeout(answerFeedbackTimers.get(button));button.classList.add('input-feedback');answerFeedbackTimers.set(button,setTimeout(()=>{button.classList.remove('input-feedback');answerFeedbackTimers.delete(button);},200));}
     function setAnswerButtons(enabled) {
       clearAnswerFeedback();
@@ -467,8 +468,10 @@
       button.addEventListener('pointerdown',event=>{
         if(event.button!==0||button.disabled)return;
         if(event.pointerType==='touch')event.preventDefault();
+        if(typeof button.setPointerCapture==='function')button.setPointerCapture(event.pointerId);
         registerAnswer(kind);
       });
+      for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,()=>resetAnswerFeedback(button));
       // Keyboard/assistive activation has no pointerdown. Ignore the subsequent
       // pointer click so releasing a held touch cannot restart its feedback.
       button.addEventListener('click',event=>{if(event.detail===0)registerAnswer(kind);});
@@ -479,6 +482,10 @@
       if (event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key.toLowerCase() === "a") { event.preventDefault(); registerAnswer("audio"); }
       if (event.key.toLowerCase() === "l") { event.preventDefault(); registerAnswer("position"); }
+    });
+    window.addEventListener('keyup',event=>{
+      if(event.key.toLowerCase()==='a')resetAnswerFeedback(audioButton);
+      if(event.key.toLowerCase()==='l')resetAnswerFeedback(positionButton);
     });
     try {
       const saved=JSON.parse(localStorage.getItem('lernkick.nback.round.v1')||'null');

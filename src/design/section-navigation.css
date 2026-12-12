@@ -108,3 +108,15 @@
  .sokoban>p[role=status]{grid-column:2;grid-row:4}
  .sokoban-credit{grid-column:2;grid-row:5}
 }
+
+/* Compact, bottom-up card distribution beside the current card. */
+:root .app-shell .box-options:has(>.box-card-stage){overflow:hidden;display:flex;flex-direction:column}
+.box-card-stage{display:flex;gap:6px;flex:1;min-height:0;align-items:stretch}
+.box-card-main{display:flex;flex:1;min-width:0;min-height:0;flex-direction:column}
+:root .app-shell .box-card-main>.box-card{display:flex;flex-direction:column;flex:1;min-height:0;margin:0}
+.box-card-hidden{visibility:hidden}
+.box-meter{display:flex;flex-direction:column-reverse;flex-shrink:0;gap:3px;min-height:0}
+.box-meter-segment{position:relative;display:grid;place-items:center;flex:1;min-height:0;overflow:hidden;border-radius:4px;background:var(--calc-display);color:var(--calc-ink);font:700 12px/1 Barlow,sans-serif;font-variant-numeric:tabular-nums}
+.box-meter-fill{position:absolute;inset:auto 0 0;background:var(--calc-orange);opacity:.28;pointer-events:none}
+.box-meter-count{position:relative}
+.box-card-flight{overflow:hidden;display:flex;flex-direction:column}
