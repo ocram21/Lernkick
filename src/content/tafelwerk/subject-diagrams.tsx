@@ -33,18 +33,24 @@ export const subjectDiagrams:Diagram[]=[
  <Label x={10} y={49}>Ohrmuschel</Label><Label x={65} y={69}>Gehörgang</Label><Label x={95} y={222}>Trommelfell</Label><Label x={118} y={29}>Gehörknöchelchen</Label><Label x={214} y={50}>Bogengänge</Label><Label x={208} y={213}>Hörschnecke</Label><Label x={278} y={97}>Hörnerv</Label>
  <Label x={20} y={257}>Außenohr</Label><Label x={113} y={257}>Mittelohr</Label><Label x={216} y={257}>Innenohr</Label>
  </>},
-{id:'bio-verdauung',subject:'Biologie',title:'Die Verdauungsorgane',summary:'Die Nahrung gelangt über Speiseröhre und Magen in den Dünndarm. Dort werden die meisten Nährstoffe aufgenommen. Der Dickdarm entzieht dem Rest unter anderem Wasser.',drawing:<>
- {/* Vorderansicht; die Leber liegt rechts im Körper, links im Bild. */}
- <path className="anatomy-body" d="M143 28 Q133 30 130 42 Q128 55 140 59 L140 71 Q116 75 107 95 Q97 119 101 174 L107 229 Q112 251 128 257 L232 257 Q248 250 252 229 L258 174 Q262 120 252 95 Q243 75 218 71 L218 59 Q229 53 228 42 Q225 29 214 28Z"/>
- <path className="anatomy-food" d="M180 48 L180 96"/><ellipse cx="180" cy="45" rx="8" ry="4" className="anatomy-mouth"/>
- <path className="anatomy-liver" d="M115 108 Q124 88 158 91 Q175 92 179 106 Q164 116 147 119 L118 121 Q113 118 115 108Z"/>
- <path className="anatomy-stomach" d="M181 96 C181 112 193 110 201 107 C217 100 228 116 221 129 C215 143 196 145 185 135 Q178 129 174 119"/>
- <path className="anatomy-pancreas" d="M173 138 Q194 130 216 137 Q197 146 176 146Z"/>
- <path className="anatomy-colon" d="M124 222 L124 167 Q124 153 137 153 L220 153 Q233 153 233 166 L233 216 Q233 229 218 229 L207 224"/>
- <path className="anatomy-intestine" d="M145 169 C204 153 216 177 157 177 C129 177 132 190 211 190 C225 190 215 200 150 200 C136 200 138 212 207 212"/>
- <path className="anatomy-food" d="M207 224 Q198 233 182 229 L182 246"/>
- <path className="anatomy-leader" d="M89 39 L142 39 L172 45 M260 76 L224 76 L183 82 M74 105 L114 105 M264 115 L224 115 M272 144 L217 141 M75 180 L124 180 M266 194 L216 194 M258 243 L185 240"/>
- <Label x={47} y={37}>Mund</Label><Label x={261} y={73}>Speiseröhre</Label><Label x={39} y={108}>Leber</Label><Label x={265} y={119}>Magen</Label><Label x={271} y={146}>Bauchspeichel-</Label><Label x={271} y={159}>drüse</Label><Label x={11} y={184}>Dickdarm</Label><Label x={266} y={197}>Dünndarm</Label><Label x={259} y={246}>Enddarm</Label>
+{id:'bio-verdauung',subject:'Biologie',title:'Die Verdauungsorgane',summary:'Der Nahrungsweg führt vom Mund über die Speiseröhre in den Magen. Von dort gelangt der Speisebrei in den Dünndarm, danach in den Dickdarm und über den Enddarm zum After. Leber und Bauchspeicheldrüse geben Verdauungssäfte ab.',drawing:<>
+ {/* Vorderansicht: Alle Abschnitte des Nahrungswegs berühren sich. */}
+ <path className="anatomy-body" d="M151 62 Q118 68 108 88 Q98 107 102 160 L108 232 Q111 254 131 258 H229 Q248 253 251 232 L258 160 Q262 107 252 88 Q242 68 209 62Z"/>
+ <path className="digest-head" d="M153 23 C155 7 166 4 180 4 C194 4 205 7 207 23 L205 45 C204 55 197 61 189 63 L189 70 H171 V63 C163 61 156 55 155 45Z"/>
+ <path className="digest-face" d="M165 27 L169 27 M191 27 L195 27 M180 29 L178 36 L182 36"/>
+ <path className="digest-mouth" d="M170 44 Q180 39 190 44 Q180 51 170 44Z"/>
+ {/* Die Speiseröhre beginnt am Mund und mündet unmittelbar in den Magen. */}
+ <path className="digest-esophagus" d="M180 48 L180 96"/>
+ <path className="anatomy-liver" d="M113 108 Q123 88 157 91 Q174 92 178 106 Q164 115 147 119 L116 121 Q111 117 113 108Z"/>
+ <path className="digest-stomach" d="M180 94 C183 103 191 105 201 101 C214 96 225 106 224 118 C223 132 210 138 196 137 C183 136 174 124 176 113 Q178 103 180 94Z"/>
+ <path className="anatomy-pancreas" d="M163 140 Q184 132 212 140 Q190 148 165 147Z"/>
+ {/* Dickdarm: vom Übergang links im Bild aufwärts, quer, abwärts und zum Enddarm. */}
+ <path className="digest-colon" d="M129 216 L129 167 Q129 157 140 157 L220 157 Q230 157 230 168 L230 211 Q230 226 218 228 Q207 230 196 222 Q187 217 183 228 L183 246"/>
+ {/* Dünndarm: vom Magenausgang bis zum Übergang in den Dickdarm. */}
+ <path className="digest-small" d="M196 137 Q205 146 193 153 Q181 158 153 164 Q140 168 151 172 Q165 176 205 172 Q217 172 217 180 Q217 188 204 187 L152 184 Q140 184 142 192 Q144 198 157 198 L205 197 Q216 197 215 204 Q213 211 201 210 L152 208 Q137 207 129 216"/>
+ <path className="digest-route" d="M180 54 L180 87 M197 143 L193 149 M144 214 L133 216 M129 202 L129 186 M161 157 L179 157 M230 184 L230 202 M183 231 L183 240" markerEnd="url(#digest-arrow)"/>
+ <path className="anatomy-leader" d="M82 34 L146 34 L170 44 M260 76 L224 76 L184 80 M75 105 L114 105 M264 115 L224 115 M272 144 L211 141 M75 180 L125 180 M266 194 L216 194 M258 243 L188 240"/>
+ <Label x={43} y={37}>Mund</Label><Label x={261} y={73}>Speiseröhre</Label><Label x={39} y={108}>Leber</Label><Label x={265} y={119}>Magen</Label><Label x={271} y={146}>Bauchspeichel-</Label><Label x={271} y={159}>drüse</Label><Label x={11} y={184}>Dickdarm</Label><Label x={266} y={197}>Dünndarm</Label><Label x={259} y={246}>Enddarm</Label>
  </>},
 {id:'bio-zelle',subject:'Biologie',title:'Die Pflanzenzelle',summary:'Die feste Zellwand gibt Halt; die Zellmembran grenzt das Zellinnere ab. Der Zellkern enthält Erbinformation, Chloroplasten ermöglichen Fotosynthese und die große Vakuole speichert Zellsaft.',drawing:<>
  {/* Deutlich getrennte Zellwand, Zellmembran und Zellorganellen. */}
@@ -85,6 +91,15 @@ export const subjectDiagrams:Diagram[]=[
 {id:'soc-landtag',subject:'Sozialkunde',title:'Landtag und Regierung',summary:'Wahlberechtigte wählen den Landtag. Der Landtag beschließt Landesgesetze, kontrolliert die Landesregierung und wählt die Ministerpräsidentin oder den Ministerpräsidenten.',drawing:<>
  <Box x={95} y={10} w={165}>Wahlberechtigte</Box><Arrow x1={178} y1={49} x2={178} y2={72}/><Label x={190} y={66}>wählen</Label><Box x={95} y={76} w={165}>Landtag</Box><Arrow x1={178} y1={116} x2={178} y2={144}/><Label x={192} y={137}>wählt</Label><Box x={57} y={148} w={242}>Ministerpräsident/in</Box><Arrow x1={178} y1={187} x2={178} y2={207}/><Label x={195} y={204}>bildet mit Minister/innen</Label><Box x={95} y={211} w={165}>Landesregierung</Box><Label x={12} y={269}>Landtag: Gesetze beschließen und Regierung kontrollieren</Label>
  </>},
+{id:'soc-bundestag',subject:'Sozialkunde',title:'So entsteht der Bundestag',summary:'Bei der Bundestagswahl haben Wählerinnen und Wähler zwei Stimmen. Die Zweitstimme bestimmt im Wesentlichen die Sitzverteilung. Die Erststimme gilt einer Person im Wahlkreis; ein Wahlkreissieg allein garantiert nicht immer einen Sitz. Meist zählt eine Partei ab fünf Prozent der Zweitstimmen. Es gibt Ausnahmen, etwa für Parteien nationaler Minderheiten; bis zu einer Neuregelung auch bei drei Wahlkreissiegen.',drawing:<>
+ <Box x={75} y={7} w={210}>Wahlberechtigte</Box>
+ <path className="diagram-line" d="M180 45 V57 M80 57 H280 M80 57 V67 M280 57 V67"/>
+ <Box x={7} y={70} w={160} h={50}>Erststimme</Box><Box x={193} y={70} w={160} h={50}>Zweitstimme</Box>
+ <Label x={17} y={140}>Person im Wahlkreis</Label><Label x={200} y={140}>Landesliste einer Partei</Label>
+ <Arrow x1={87} y1={150} x2={135} y2={184}/><Arrow x1={273} y1={150} x2={225} y2={184}/>
+ <Box x={68} y={188} w={224} h={43}>Bundestag · 630 Sitze</Box>
+ <Label x={43} y={254}>Zweitstimmen bestimmen die Sitzverteilung.</Label>
+ </>},
 {id:'soc-gewalten',subject:'Sozialkunde',title:'Gewaltenteilung',summary:'Die Staatsgewalt ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig und sind an das Recht gebunden.',drawing:<>
  <Box x={88} y={13} w={180}>Grundgesetz</Box><Arrow x1={178} y1={51} x2={178} y2={71}/><Box x={7} y={75} w={110} h={47}>Legislative</Box><Box x={123} y={75} w={110} h={47}>Exekutive</Box><Box x={239} y={75} w={110} h={47}>Judikative</Box><Label x={20} y={146}>Parlamente</Label><Label x={132} y={146}>Regierungen</Label><Label x={252} y={146}>Gerichte</Label><Label x={15} y={185}>beschließen</Label><Label x={135} y={185}>führen aus</Label><Label x={252} y={185}>sprechen</Label><Label x={23} y={204}>Gesetze</Label><Label x={252} y={204}>Recht</Label><Label x={32} y={254}>Aufteilung und Kontrolle begrenzen Macht.</Label>
  </>},
@@ -122,4 +137,4 @@ export const subjectDiagrams:Diagram[]=[
  </>},
 ];
 
-export function SubjectDiagram({diagram}:{diagram:Diagram}){return <svg className="subject-diagram" viewBox="0 0 360 280" role="img" aria-label={`${diagram.title}: ${diagram.summary}`}><defs><marker id="diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="currentColor"/></marker></defs>{diagram.drawing}</svg>}
+export function SubjectDiagram({diagram}:{diagram:Diagram}){return <svg className="subject-diagram" viewBox="0 0 360 280" role="img" aria-label={`${diagram.title}: ${diagram.summary}`}><defs><marker id="digest-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#fffaf0"/></marker><marker id="diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="currentColor"/></marker></defs>{diagram.drawing}</svg>}
