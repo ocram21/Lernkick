@@ -7,30 +7,70 @@ const Box=({x,y,w=140,h=38,children}:{x:number;y:number;w?:number;h?:number;chil
 const Arrow=({x1,y1,x2,y2}:{x1:number;y1:number;x2:number;y2:number})=><line x1={x1} y1={y1} x2={x2} y2={y2} className="diagram-arrow" markerEnd="url(#diagram-arrow)"/>;
 
 export const subjectDiagrams:Diagram[]=[
-{id:'bio-auge',subject:'Biologie',title:'Das Auge',summary:'Die Iris regelt den Lichteinfall. Die Linse bündelt das Licht auf der Netzhaut; der Sehnerv leitet Signale zum Gehirn.',drawing:<>
- <path className="diagram-shape" d="M52 140 C70 66 138 43 199 58 C252 70 274 115 270 150 C266 199 222 229 166 225 C111 223 73 196 52 140Z"/>
- <path className="diagram-accent" d="M52 140 Q63 105 78 98 Q68 138 78 178 Q61 171 52 140Z"/><ellipse cx="109" cy="140" rx="13" ry="37" className="diagram-fill"/><path className="diagram-line" d="M93 100 L93 119 M93 161 L93 180 M248 92 Q278 140 248 188 M269 139 L312 139"/>
- <path className="diagram-ray" d="M15 120 L95 132 L247 140 M15 160 L95 148 L247 140"/>
- <Label x={9} y={105}>Licht</Label><Label x={9} y={214}>Hornhaut</Label><path className="diagram-line" d="M63 202 L70 175"/><Label x={75} y={48}>Iris / Pupille</Label><path className="diagram-line" d="M118 53 L94 107"/><Label x={117} y={238}>Linse</Label><path className="diagram-line" d="M134 224 L113 176"/><Label x={211} y={45}>Netzhaut</Label><path className="diagram-line" d="M239 50 L252 98"/><Label x={273} y={165}>Sehnerv</Label>
+{id:'bio-auge',subject:'Biologie',title:'Das Auge im Querschnitt',summary:'Die Hornhaut und die Linse brechen das Licht. Die Iris regelt den Lichteinfall. Die Netzhaut wandelt Licht in Signale um, die über den Sehnerv zum Gehirn gelangen.',drawing:<>
+ {/* Querschnitt von der Hornhaut links bis zum Sehnerv rechts. */}
+ <path className="anatomy-eye" d="M94 111 C112 63 165 51 203 59 C250 68 270 104 269 140 C269 181 241 212 198 220 C156 227 113 210 94 170 Q72 140 94 111Z"/>
+ <path className="anatomy-retina" d="M176 68 C223 64 257 98 259 137 C262 178 234 209 189 211"/>
+ <path className="anatomy-cornea" d="M94 111 Q63 140 94 170"/>
+ <path className="anatomy-iris" d="M112 108 Q118 119 117 129 M117 151 Q118 163 112 173"/>
+ <ellipse cx="135" cy="140" rx="13" ry="34" className="anatomy-lens"/>
+ <path className="anatomy-nerve" d="M262 134 L286 127 L291 146 L262 153Z"/>
+ <path className="anatomy-ray" d="M43 128 L92 128 L135 130 L251 140 M43 152 L92 152 L135 150 L251 140"/>
+ <path className="anatomy-leader" d="M68 73 L86 73 L95 113 M68 205 L85 205 L114 141 M120 43 L120 92 L114 111 M160 36 L160 64 L137 109 M265 62 L245 62 L229 79 M293 114 L281 132 M198 247 L198 220 L206 180"/>
+ <Label x={8} y={71}>Hornhaut</Label><Label x={12} y={211}>Pupille</Label><Label x={105} y={38}>Iris</Label><Label x={147} y={30}>Linse</Label><Label x={266} y={60}>Netzhaut</Label><Label x={289} y={110}>Sehnerv</Label><Label x={166} y={265}>Glaskörper</Label><Label x={19} y={117}>Licht</Label>
  </>},
-{id:'bio-ohr',subject:'Biologie',title:'Das Ohr',summary:'Schall versetzt das Trommelfell und die Gehörknöchelchen in Bewegung. In der Hörschnecke entstehen Nervenimpulse.',drawing:<>
- <path className="diagram-shape" d="M32 65 C4 65 9 166 41 172 C64 177 62 146 48 137 C38 130 40 95 56 94"/><path className="diagram-line" d="M53 119 L116 119 L124 107 M53 133 L116 133 L124 145"/><path className="diagram-accent" d="M126 101 L121 150"/><circle cx="145" cy="118" r="8" className="diagram-fill"/><circle cx="159" cy="126" r="7" className="diagram-fill"/><circle cx="172" cy="118" r="6" className="diagram-fill"/><path className="diagram-shape" d="M206 123 C206 99 240 96 249 118 C260 146 238 165 220 157 C208 152 212 135 225 135 C235 135 236 146 228 146"/><path className="diagram-line" d="M249 124 L296 124 M210 111 C199 83 213 68 228 82 C237 60 255 74 245 101"/>
- <Label x={10} y={207}>Ohrmuschel</Label><path className="diagram-line" d="M56 195 L40 170"/><Label x={65} y={76}>Gehörgang</Label><path className="diagram-line" d="M103 82 L92 117"/><Label x={89} y={231}>Trommelfell</Label><path className="diagram-line" d="M129 217 L124 151"/><Label x={128} y={54}>Gehörknöchelchen</Label><path className="diagram-line" d="M183 60 L160 115"/><Label x={196} y={200}>Hörschnecke</Label><path className="diagram-line" d="M235 188 L233 161"/><Label x={263} y={107}>Hörnerv</Label>
+{id:'bio-ohr',subject:'Biologie',title:'Das Ohr im Querschnitt',summary:'Schall gelangt durch den Gehörgang zum Trommelfell. Die Gehörknöchelchen übertragen seine Schwingungen auf das Innenohr; die Hörschnecke wandelt sie in Nervensignale um.',drawing:<>
+ {/* Ohrmuschel, äußerer Gehörgang, Mittelohr und Innenohr. */}
+ <path className="anatomy-ear" d="M59 72 C28 57 16 84 20 117 C22 135 30 147 36 155 C43 164 39 180 53 187 C65 193 75 183 73 170 C71 157 61 153 61 142 C60 130 72 122 73 108 C75 91 70 78 59 72Z"/>
+ <path className="anatomy-detail" d="M54 85 C36 79 31 96 34 113 C35 128 47 127 48 140 C49 151 42 160 50 169 M49 104 C43 113 46 121 56 123"/>
+ <path className="anatomy-canal" d="M63 119 C83 115 97 120 118 121 L120 143 C99 142 80 136 62 138Z"/>
+ <path className="anatomy-eardrum" d="M120 114 L126 149"/>
+ <path className="anatomy-bones" d="M126 124 Q133 112 138 119 L142 131 L151 127 L156 135 L164 130"/>
+ <path className="anatomy-ear-inner" d="M166 130 C168 109 197 102 207 117 C218 132 210 151 194 155 C180 158 173 148 179 139 C184 132 194 134 194 141 C194 146 188 148 185 144"/>
+ <path className="anatomy-detail" d="M177 111 C166 100 165 82 176 77 C184 74 190 81 190 91 M191 97 C188 82 200 71 209 78 C216 84 211 97 205 105 M206 109 C214 96 227 97 231 105 C235 113 225 122 211 123"/>
+ <path className="anatomy-nerve-line" d="M210 130 C225 124 237 119 257 116 M210 137 C228 135 241 135 257 137"/>
+ <path className="anatomy-leader" d="M44 54 L48 72 M88 73 L94 120 M127 204 L123 149 M177 34 L157 123 M236 196 L200 155 M292 102 L254 119 M235 55 L211 84"/>
+ <Label x={10} y={49}>Ohrmuschel</Label><Label x={65} y={69}>Gehörgang</Label><Label x={95} y={222}>Trommelfell</Label><Label x={118} y={29}>Gehörknöchelchen</Label><Label x={214} y={50}>Bogengänge</Label><Label x={208} y={213}>Hörschnecke</Label><Label x={278} y={97}>Hörnerv</Label>
+ <Label x={20} y={257}>Außenohr</Label><Label x={113} y={257}>Mittelohr</Label><Label x={216} y={257}>Innenohr</Label>
  </>},
-{id:'bio-verdauung',subject:'Biologie',title:'Die Verdauung',summary:'Nahrung wird zerlegt. Der Dünndarm nimmt die meisten Nährstoffe auf; der Dickdarm entzieht dem Rest unter anderem Wasser.',drawing:<>
- <ellipse cx="128" cy="35" rx="14" ry="10" className="diagram-fill"/><path className="diagram-line wide" d="M128 46 L128 79"/><path className="diagram-shape" d="M128 78 C150 74 168 85 167 105 C165 124 148 126 134 117 L126 105"/><path className="diagram-line wide" d="M152 120 L152 132"/><rect x="99" y="128" width="109" height="104" rx="31" className="diagram-shape"/><path className="diagram-line" d="M120 149 C179 132 185 159 131 160 C105 161 105 176 180 176 C196 176 193 190 123 190 C109 190 110 207 182 207"/><path className="diagram-line wide" d="M154 232 L154 250"/>
- <Label x={13} y={39}>Mund</Label><path className="diagram-line" d="M58 35 L112 35"/><Label x={176} y={67}>Speiseröhre</Label><path className="diagram-line" d="M173 64 L131 61"/><Label x={191} y={106}>Magen</Label><path className="diagram-line" d="M187 102 L169 102"/><Label x={12} y={145}>Dickdarm</Label><path className="diagram-line" d="M82 141 L100 145"/><Label x={220} y={182}>Dünndarm</Label><path className="diagram-line" d="M216 178 L181 178"/><Label x={203} y={245}>Enddarm</Label><path className="diagram-line" d="M198 240 L156 240"/>
+{id:'bio-verdauung',subject:'Biologie',title:'Die Verdauungsorgane',summary:'Die Nahrung gelangt über Speiseröhre und Magen in den Dünndarm. Dort werden die meisten Nährstoffe aufgenommen. Der Dickdarm entzieht dem Rest unter anderem Wasser.',drawing:<>
+ {/* Vorderansicht; die Leber liegt rechts im Körper, links im Bild. */}
+ <path className="anatomy-body" d="M143 28 Q133 30 130 42 Q128 55 140 59 L140 71 Q116 75 107 95 Q97 119 101 174 L107 229 Q112 251 128 257 L232 257 Q248 250 252 229 L258 174 Q262 120 252 95 Q243 75 218 71 L218 59 Q229 53 228 42 Q225 29 214 28Z"/>
+ <path className="anatomy-food" d="M180 48 L180 96"/><ellipse cx="180" cy="45" rx="8" ry="4" className="anatomy-mouth"/>
+ <path className="anatomy-liver" d="M115 108 Q124 88 158 91 Q175 92 179 106 Q164 116 147 119 L118 121 Q113 118 115 108Z"/>
+ <path className="anatomy-stomach" d="M181 96 C181 112 193 110 201 107 C217 100 228 116 221 129 C215 143 196 145 185 135 Q178 129 174 119"/>
+ <path className="anatomy-pancreas" d="M173 138 Q194 130 216 137 Q197 146 176 146Z"/>
+ <path className="anatomy-colon" d="M124 222 L124 167 Q124 153 137 153 L220 153 Q233 153 233 166 L233 216 Q233 229 218 229 L207 224"/>
+ <path className="anatomy-intestine" d="M145 169 C204 153 216 177 157 177 C129 177 132 190 211 190 C225 190 215 200 150 200 C136 200 138 212 207 212"/>
+ <path className="anatomy-food" d="M207 224 Q198 233 182 229 L182 246"/>
+ <path className="anatomy-leader" d="M89 39 L142 39 L172 45 M260 76 L224 76 L183 82 M74 105 L114 105 M264 115 L224 115 M272 144 L217 141 M75 180 L124 180 M266 194 L216 194 M258 243 L185 240"/>
+ <Label x={47} y={37}>Mund</Label><Label x={261} y={73}>Speiseröhre</Label><Label x={39} y={108}>Leber</Label><Label x={265} y={119}>Magen</Label><Label x={271} y={146}>Bauchspeichel-</Label><Label x={271} y={159}>drüse</Label><Label x={11} y={184}>Dickdarm</Label><Label x={266} y={197}>Dünndarm</Label><Label x={259} y={246}>Enddarm</Label>
  </>},
-{id:'bio-zelle',subject:'Biologie',title:'Die Pflanzenzelle',summary:'Die Zellmembran grenzt die Zelle ab, die Zellwand gibt Halt. Im Zellkern liegt die Erbinformation; Chloroplasten ermöglichen Fotosynthese.',drawing:<>
- <rect x="55" y="35" width="233" height="186" rx="27" className="diagram-shape"/><rect x="63" y="43" width="217" height="170" rx="21" className="diagram-line"/><ellipse cx="168" cy="135" rx="61" ry="48" className="diagram-accent"/><circle cx="100" cy="85" r="18" className="diagram-fill"/><ellipse cx="233" cy="73" rx="17" ry="9" className="diagram-fill"/><ellipse cx="102" cy="180" rx="17" ry="9" className="diagram-fill"/>
- <Label x={5} y={25}>Zellwand</Label><path className="diagram-line" d="M67 28 L73 37"/><Label x={5} y={253}>Zellmembran</Label><path className="diagram-line" d="M72 239 L72 211"/><Label x={6} y={94}>Zellkern</Label><path className="diagram-line" d="M70 91 L82 87"/><Label x={230} y={33}>Chloroplast</Label><path className="diagram-line" d="M268 37 L242 65"/><Label x={135} y={140}>Vakuole</Label><Label x={214} y={247}>Zellplasma</Label><path className="diagram-line" d="M253 234 L258 181"/>
+{id:'bio-zelle',subject:'Biologie',title:'Die Pflanzenzelle',summary:'Die feste Zellwand gibt Halt; die Zellmembran grenzt das Zellinnere ab. Der Zellkern enthält Erbinformation, Chloroplasten ermöglichen Fotosynthese und die große Vakuole speichert Zellsaft.',drawing:<>
+ {/* Deutlich getrennte Zellwand, Zellmembran und Zellorganellen. */}
+ <rect x="72" y="55" width="216" height="169" rx="24" className="plant-wall"/><rect x="81" y="64" width="198" height="151" rx="17" className="plant-membrane"/>
+ <path className="plant-vacuole" d="M136 88 Q147 77 176 78 L228 79 Q257 80 258 104 L257 173 Q254 196 230 197 L164 198 Q138 197 134 179Z"/>
+ <circle cx="111" cy="113" r="18" className="plant-nucleus"/><circle cx="108" cy="109" r="5" className="plant-detail"/>
+ <ellipse cx="111" cy="171" rx="16" ry="8" className="plant-chloroplast"/><ellipse cx="190" cy="71" rx="16" ry="6" className="plant-chloroplast"/><ellipse cx="250" cy="204" rx="16" ry="6" className="plant-chloroplast"/>
+ <path className="plant-grana" d="M101 168 L101 174 M107 166 L107 175 M114 166 L114 175 M120 168 L120 173 M180 69 L180 73 M187 67 L187 74 M194 67 L194 74 M201 69 L201 73"/>
+ <path className="anatomy-leader" d="M69 34 L80 34 L85 56 M262 40 L278 40 L277 65 M69 113 L94 113 M73 187 L96 173 M170 246 L170 198 M270 244 L267 188"/>
+ <Label x={8} y={30}>Zellwand</Label><Label x={265} y={34}>Zellmembran</Label><Label x={6} y={117}>Zellkern</Label><Label x={2} y={205}>Chloroplast</Label><Label x={143} y={265}>Vakuole</Label><Label x={256} y={261}>Zellplasma</Label>
  </>},
 {id:'bio-nahrung',subject:'Biologie',title:'Nahrungskette',summary:'Pflanzen bauen Biomasse auf. Tiere nehmen Nahrung auf; Zersetzer bauen Reste ab. Pfeile zeigen, wer von wem Nahrung erhält.',drawing:<>
  <Box x={104} y={14} w={150}>Sonne: Energie</Box><Arrow x1={179} y1={53} x2={179} y2={76}/><Box x={104} y={78} w={150}>Gras · Pflanze</Box><Arrow x1={179} y1={116} x2={179} y2={135}/><Box x={104} y={137} w={150}>Hase · Pflanzenfresser</Box><Arrow x1={179} y1={175} x2={179} y2={194}/><Box x={104} y={196} w={150}>Fuchs · Fleischfresser</Box><Label x={65} y={263}>Zersetzer bauen tote Reste ab.</Label>
  </>},
-{id:'geo-wasser',subject:'Geographie',title:'Der Wasserkreislauf',summary:'Wasser verdunstet, kondensiert in Wolken und fällt als Niederschlag. Über Flüsse und Grundwasser gelangt es zurück ins Meer.',drawing:<>
- <circle cx="65" cy="48" r="24" className="diagram-sun"/><path className="diagram-shape" d="M180 65 Q182 39 205 46 Q219 22 244 47 Q270 38 274 64 Q285 78 267 82 L189 82 Q173 79 180 65Z"/><path className="diagram-water" d="M10 222 Q35 215 60 222 T110 222 T160 222 L160 260 L10 260Z"/><path className="diagram-shape" d="M160 223 L250 135 L344 224Z"/><path className="diagram-water" d="M226 196 Q212 216 160 229 L160 240 Q225 230 239 202Z"/>
- <Arrow x1={78} y1={207} x2={78} y2={101}/><Arrow x1={258} y1={95} x2={258} y2={134}/><Arrow x1={200} y1={229} x2={153} y2={235}/><Label x={13} y={97}>Verdunstung</Label><Label x={165} y={29}>Kondensation</Label><Label x={264} y={120}>Regen</Label><Label x={12} y={251}>Meer</Label><Label x={218} y={252}>Fluss / Abfluss</Label>
+{id:'geo-wasser',subject:'Geographie',title:'Der Wasserkreislauf',summary:'Sonnenwärme lässt Wasser verdunsten. Wasserdampf kondensiert in Wolken; Niederschlag fällt auf Land oder Meer. Wasser fließt oberirdisch und im Boden zurück ins Meer.',drawing:<>
+ {/* Landschaft im Querschnitt mit oberirdischem und unterirdischem Rückfluss. */}
+ <path className="water-sky" d="M1 1 H359 V279 H1Z"/>
+ <circle cx="58" cy="46" r="20" className="diagram-sun"/><path className="water-sun-rays" d="M58 14 V8 M58 84 V78 M26 46 H20 M96 46 H90 M35 23 L30 18 M81 23 L86 18"/>
+ <path className="water-cloud" d="M161 72 Q156 58 170 53 Q174 35 191 42 Q203 26 219 41 Q237 34 241 52 Q253 54 252 67 Q250 78 235 78 H177 Q165 78 161 72Z"/>
+ <path className="water-ground" d="M132 202 L180 164 L216 130 L243 156 L258 147 L355 205 L355 279 H132Z"/>
+ <path className="water-snow" d="M199 148 L216 130 L231 145 L224 143 L218 148 L211 143 L206 149Z"/>
+ <path className="water-sea" d="M3 200 Q22 195 42 200 T82 200 T122 200 L140 201 V279 H3Z"/>
+ <path className="water-river" d="M240 164 Q223 185 200 188 Q181 189 164 202 L137 207"/>
+ <path className="water-rain" d="M191 85 L186 101 M206 85 L201 101 M221 85 L216 101 M236 85 L231 101"/>
+ <path className="water-arrow" d="M69 186 Q58 155 68 117" markerEnd="url(#diagram-arrow)"/><path className="water-arrow" d="M92 186 Q102 145 91 117" markerEnd="url(#diagram-arrow)"/><path className="water-arrow" d="M295 190 L295 220" markerEnd="url(#diagram-arrow)"/><path className="water-arrow" d="M266 249 L171 249" markerEnd="url(#diagram-arrow)"/>
+ <Label x={9} y={106}>Verdunstung</Label><Label x={155} y={24}>Kondensation</Label><Label x={255} y={104}>Niederschlag</Label><Label x={9} y={227}>Meer</Label><Label x={164} y={174}>Fluss</Label><Label x={267} y={235}>Versickerung</Label><Label x={165} y={269}>Grundwasser</Label>
  </>},
 {id:'geo-koordinaten',subject:'Geographie',title:'Gradnetz der Erde',summary:'Breitengrade liegen parallel zum Äquator. Längengrade verbinden Nord- und Südpol; beide zusammen bestimmen eine Lage.',drawing:<>
  <circle cx="168" cy="135" r="91" className="diagram-shape"/><ellipse cx="168" cy="135" rx="37" ry="91" className="diagram-line"/><path className="diagram-line" d="M83 106 Q168 131 253 106 M77 135 L259 135 M83 164 Q168 140 253 164"/><path className="diagram-accent" d="M77 135 L259 135"/><circle cx="202" cy="106" r="5" className="diagram-fill"/>

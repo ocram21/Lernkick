@@ -8,7 +8,7 @@ for(const viewport of [{width:320,height:568},{width:390,height:844},{width:844,
    const svg=page.locator('.subject-diagram');await expect(svg).toHaveAttribute('role','img');
    const clipped=await svg.locator('text').evaluateAll(nodes=>nodes.map(e=>{const b=(e as SVGGraphicsElement).getBBox();return {text:e.textContent,x:b.x,y:b.y,right:b.x+b.width,bottom:b.y+b.height};}).filter(b=>b.x<0||b.y<0||b.right>360||b.bottom>280));expect(clipped,lesson.id).toEqual([]);
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
-   if(['bio-auge','bio-verdauung','soc-landtag','geo-wasser'].includes(lesson.id))await page.screenshot({path:`test-results/${lesson.id}-${viewport.width}.png`});
+   if(['bio-auge','bio-ohr','bio-verdauung','bio-zelle','soc-landtag','geo-wasser'].includes(lesson.id))await page.screenshot({path:`test-results/${lesson.id}-${viewport.width}.png`});
    await page.getByRole('button',{name:subject,exact:true}).click();await expect(page.locator(`[data-lesson="${lesson.id}"]`)).toBeFocused();
   }
  }
