@@ -62,6 +62,16 @@ export const subjectDiagrams:Diagram[]=[
  <path className="anatomy-leader" d="M69 34 L80 34 L85 56 M262 40 L278 40 L277 65 M69 113 L94 113 M73 187 L96 173 M170 246 L170 198 M270 244 L267 188"/>
  <Label x={8} y={30}>Zellwand</Label><Label x={265} y={34}>Zellmembran</Label><Label x={6} y={117}>Zellkern</Label><Label x={2} y={205}>Chloroplast</Label><Label x={143} y={265}>Vakuole</Label><Label x={256} y={261}>Zellplasma</Label>
  </>},
+{id:'bio-menschenzelle',subject:'Biologie',title:'Die menschliche Zelle',summary:'Dieses vereinfachte Modell zeigt eine menschliche Körperzelle: Die Zellmembran grenzt sie ab, das Zellplasma füllt sie aus. Der Zellkern enthält die Erbinformation; Mitochondrien stellen Energie bereit. Anders als Pflanzenzellen haben menschliche Zellen keine Zellwand und keine Chloroplasten.',drawing:<>
+ {/* Vereinfachtes Modell: Menschliche Körperzellen können je nach Aufgabe anders aussehen. */}
+ <path className="human-cell" d="M73 135 C74 85 109 55 156 56 C180 49 213 57 231 66 C270 72 287 103 285 138 C289 171 268 205 232 214 C209 225 172 222 148 217 C106 218 74 190 73 153Z"/>
+ <circle className="human-nucleus" cx="170" cy="134" r="39"/><circle className="human-nucleolus" cx="180" cy="130" r="10"/>
+ <path className="human-mito" d="M105 102 C106 91 120 86 130 91 C139 96 138 107 130 113 C121 119 105 115 105 102Z M226 99 C229 90 243 89 250 96 C257 102 253 113 244 117 C235 120 223 113 226 99Z M199 192 C196 184 203 176 213 175 C223 174 230 181 227 189 C224 197 207 201 199 192Z"/>
+ <path className="human-mito-folds" d="M111 99 L116 103 L121 99 L126 104 L131 100 M232 99 L237 103 L242 99 L247 104 M204 185 L209 189 L214 184 L220 188"/>
+ <path className="human-reticulum" d="M122 143 Q106 147 115 154 Q123 160 135 154 M128 158 Q112 163 120 171 Q130 177 144 166 M205 150 Q224 147 224 155 Q222 162 210 163"/>
+ <path className="anatomy-leader" d="M76 37 L90 37 L102 75 M271 43 L260 43 L225 91 M72 131 L130 131 M263 205 L239 205 L219 191"/>
+ <Label x={8} y={33}>Zellmembran</Label><Label x={269} y={39}>Zellplasma</Label><Label x={7} y={135}>Zellkern</Label><Label x={246} y={223}>Mitochondrium</Label>
+ </>},
 {id:'bio-nahrung',subject:'Biologie',title:'Nahrungskette',summary:'Pflanzen bauen Biomasse auf. Tiere nehmen Nahrung auf; Zersetzer bauen Reste ab. Pfeile zeigen, wer von wem Nahrung erhält.',drawing:<>
  <Box x={104} y={14} w={150}>Sonne: Energie</Box><Arrow x1={179} y1={53} x2={179} y2={76}/><Box x={104} y={78} w={150}>Gras · Pflanze</Box><Arrow x1={179} y1={116} x2={179} y2={135}/><Box x={104} y={137} w={150}>Hase · Pflanzenfresser</Box><Arrow x1={179} y1={175} x2={179} y2={194}/><Box x={104} y={196} w={150}>Fuchs · Fleischfresser</Box><Label x={65} y={263}>Zersetzer bauen tote Reste ab.</Label>
  </>},
