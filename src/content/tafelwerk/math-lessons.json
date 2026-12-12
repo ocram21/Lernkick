@@ -580,8 +580,8 @@
     {
       "id": "prozent",
       "category": "anwendung",
-      "title": "Prozentwert, Grundwert und Prozentsatz",
-      "subtitle": "Welche Größe ist gesucht?",
+      "title": "Prozentwert berechnen",
+      "subtitle": "Den Anteil finden",
       "symbol": "%",
       "steps": [
         {
@@ -593,33 +593,6 @@
             "rows": [
               "W = (G · p)/100",
               "W = (80 € · 20)/100 = 16 €"
-            ]
-          },
-          "sub": ""
-        },
-        {
-          "headline": "Grundwert: das Ganze",
-          "formula": "",
-          "explanation": "W ist der bekannte Anteil, p die Prozentzahl ohne Prozentzeichen. Hier entsprechen 15 € genau 30 %. Gesucht ist das Ganze G.",
-          "visual": {
-            "type": "math-stack",
-            "rows": [
-              "G = (W · 100)/p",
-              "G = (15 € · 100)/30 = 50 €"
-            ]
-          },
-          "sub": ""
-        },
-        {
-          "headline": "Prozentsatz: Anteil in Prozent",
-          "formula": "",
-          "explanation": "W ist der Anteil, G das Ganze. Die Rechnung ergibt die Prozentzahl p; p = 30 bedeutet 30 %.",
-          "visual": {
-            "type": "math-stack",
-            "rows": [
-              "p = (W · 100)/G",
-              "p = (18 € · 100)/(60 €) = 30",
-              "Prozentsatz: 30 %"
             ]
           },
           "sub": ""
@@ -636,41 +609,18 @@
       "symbol": "→",
       "steps": [
         {
-          "headline": "Drei Arten von Zuordnungen",
+          "headline": "Direkt proportional rechnen",
           "formula": "",
-          "explanation": "Proportional: gleicher Preis je Meter. Antiproportional: gleiche Arbeit, gleich schnelle Personen. Nicht proportional: Der feste Startpreis bleibt bestehen.",
+          "explanation": "Bei gleichem Preis pro Meter gilt: doppelte Menge, doppelter Preis. Erst auf eine Einheit, dann auf die gesuchte Menge rechnen.",
           "visual": {
-            "type": "reference-panels",
-            "panels": [
-              {
-                "title": "Proportional",
-                "rows": [
-                  "3 m → 12 €",
-                  "1 m → 4 €",
-                  "5 m → 20 €",
-                  "Preis : Meter = 4 €/m"
-                ]
-              },
-              {
-                "title": "Antiproportional",
-                "rows": [
-                  "2 Personen → 12 h",
-                  "4 Personen → 6 h",
-                  "8 Personen → 3 h",
-                  "Arbeit: 24 Personenstunden"
-                ]
-              },
-              {
-                "title": "Nicht proportional",
-                "rows": [
-                  "Startpreis 2 €; je Stück 3 €",
-                  "1 Stück → 5 €",
-                  "2 Stück → 8 €",
-                  "Doppelte Menge ≠ doppelter Preis"
-                ]
-              }
+            "type": "exam-steps",
+            "lines": [
+              "3 m kosten 12 €",
+              "1 m kostet 12 € : 3 = 4 €",
+              "5 m kosten 5 · 4 € = 20 €"
             ]
-          }
+          },
+          "sub": ""
         }
       ],
       "stage": "7-8",
@@ -684,42 +634,20 @@
       "symbol": "↔",
       "steps": [
         {
-          "headline": "Maßeinheiten im Überblick",
+          "headline": "Einheiten umrechnen",
           "formula": "",
-          "explanation": "Zur kleineren Einheit multiplizieren, zurück teilen. Längen: je Stufe ×10; Flächen: je Stufe ×100. Zeit wird mit 60 umgerechnet.",
+          "explanation": "Zur kleineren Einheit multiplizieren, zurück teilen. Bei Flächen und Volumen gelten andere Faktoren als bei Längen.",
           "visual": {
-            "type": "reference-panels",
-            "panels": [
-              {
-                "title": "Länge",
-                "rows": [
-                  "1 m = 100 cm",
-                  "1,5 m = 150 cm"
-                ]
-              },
-              {
-                "title": "Masse",
-                "rows": [
-                  "1 kg = 1 000 g",
-                  "1,5 kg = 1 500 g"
-                ]
-              },
-              {
-                "title": "Zeit",
-                "rows": [
-                  "1 h = 60 min",
-                  "2 h 15 min = 135 min"
-                ]
-              },
-              {
-                "title": "Fläche",
-                "rows": [
-                  "1 m² = 10 000 cm²",
-                  "1 cm² = 100 mm²"
-                ]
-              }
+            "type": "exam-steps",
+            "lines": [
+              "Länge: 1 m = 100 cm = 1 000 mm",
+              "Masse: 1 kg = 1 000 g",
+              "Fläche: 1 m² = 10 000 cm²",
+              "Volumen: 1 l = 1 000 ml = 1 000 cm³",
+              "Zeit: 1 h = 60 min"
             ]
-          }
+          },
+          "sub": ""
         }
       ],
       "stage": "5-6",
@@ -814,16 +742,6 @@
       "subtitle": "Die drei Innenwinkel ergeben 180°",
       "symbol": "△",
       "steps": [
-        {
-          "headline": "Dritter Innenwinkel",
-          "formula": "50° + 60° + γ = 180°",
-          "explanation": "Der obere Innenwinkel heißt γ. Alle drei Innenwinkel eines Dreiecks ergeben zusammen 180 Grad.",
-          "visual": {
-            "type": "triangle",
-            "label": "angles"
-          },
-          "sub": ""
-        },
         {
           "headline": "γ berechnen",
           "formula": "γ = 180° − 50° − 60° = 70°",
@@ -1012,36 +930,15 @@
       "sourceNote": "Grundwissen Klasse 5/6 und DZLM-Bausteine zu Zahlen, Brüchen und Dezimalzahlen",
       "steps": [
         {
-          "headline": "Division als Frage verstehen",
-          "formula": "⅔ : ⅙",
-          "explanation": "Wie oft passt ein Sechstel in zwei Drittel? Mache die Stücke gleich groß: zwei Drittel sind vier Sechstel.",
+          "headline": "Brüche dividieren",
+          "formula": "",
+          "explanation": "Drehe den zweiten Bruch um und multipliziere. Durch null darfst du nicht teilen.",
           "visual": {
-            "type": "fractions",
-            "parts": [
-              {
-                "label": "⅔ sind vier Sechstel",
-                "n": 4,
-                "d": 6
-              },
-              {
-                "label": "⅙ ist ein Sechstel",
-                "n": 1,
-                "d": 6
-              }
-            ]
-          },
-          "sub": ""
-        },
-        {
-          "headline": "Kehrwert nutzen",
-          "formula": "⅔ : ⅙ = ⅔ · 6 = 4",
-          "explanation": "Vertausche beim zweiten Bruch Zähler und Nenner: Aus 1/6 wird 6/1 = 6. Multipliziere damit: 2/3 · 6 = 4. Durch den Bruch 0 darfst du nicht teilen.",
-          "visual": {
-            "type": "math-stack",
-            "rows": [
-              "⅔ : ⅙",
-              "= ⅔ · 6",
-              "= 4"
+            "type": "exam-steps",
+            "lines": [
+              "2/3 : 1/6",
+              "= 2/3 · 6/1",
+              "= 12/3 = 4"
             ]
           },
           "sub": ""
@@ -1058,39 +955,18 @@
       "sourceNote": "Grundwissen Klasse 5/6 und DZLM-Bausteine zu Zahlen, Brüchen und Dezimalzahlen",
       "steps": [
         {
-          "headline": "Ungerade Anzahl: der mittlere Wert",
-          "formula": "Median = 12",
-          "explanation": "Zuerst die Werte der Größe nach ordnen. Bei ungerader Anzahl ist der mittlere Wert der Median.",
+          "headline": "Median bestimmen",
+          "formula": "",
+          "explanation": "Sortiere zuerst die Werte. Bei gerader Anzahl nimmst du den Durchschnitt der beiden mittleren Werte.",
           "visual": {
-            "type": "chips",
-            "emphasisIndex": 2,
-            "values": [
-              "1",
-              "5",
-              "12",
-              "70",
-              "100"
+            "type": "exam-steps",
+            "lines": [
+              "Ungerade: 1, 5, 12, 70, 100 → 12",
+              "Gerade: 1, 5, 12, 70",
+              "Mitte: (5 + 12) : 2 = 8,5"
             ]
           },
           "sub": ""
-        },
-        {
-          "headline": "Gerade Anzahl: zwei mittlere Werte",
-          "formula": "(5 + 12) : 2 = 8,5",
-          "explanation": "Bei vier geordneten Werten bilden die beiden mittleren Werte den Median gemeinsam: ihren Durchschnitt berechnen. Der Median muss nicht in der Reihe stehen.",
-          "visual": {
-            "type": "chips",
-            "emphasisIndices": [
-              1,
-              2
-            ],
-            "values": [
-              "1",
-              "5",
-              "12",
-              "70"
-            ]
-          }
         }
       ]
     },
@@ -1165,42 +1041,18 @@
       "sourceNote": "Strobl Grundwissen Klasse 5, Abschnitt 3",
       "steps": [
         {
-          "headline": "Addition als Bewegung",
-          "formula": "−2 + 5 = 3",
-          "explanation": "Starte bei −2. Bei plus 5 gehst du fünf Schritte nach rechts. Du landest bei 3.",
+          "headline": "Mit negativen Zahlen rechnen",
+          "formula": "",
+          "explanation": "Plus führt auf der Zahlengeraden nach rechts, Minus nach links. Eine negative Zahl abziehen bedeutet, die positive Zahl zu addieren.",
           "visual": {
-            "type": "numberline",
-            "from": -2,
-            "to": 3,
-            "emphasizeZero": true,
-            "caption": "Addition von 5: fünf Schritte nach rechts"
+            "type": "exam-steps",
+            "lines": [
+              "−2 + 5 = 3",
+              "2 − 5 = −3",
+              "2 − (−3) = 2 + 3 = 5"
+            ]
           },
           "sub": ""
-        },
-        {
-          "headline": "Subtraktion als Gegenbewegung",
-          "formula": "2 − 5 = −3",
-          "explanation": "Starte bei 2. Minus 5 bedeutet fünf Schritte nach links. Du landest bei −3.",
-          "visual": {
-            "type": "numberline",
-            "from": 2,
-            "to": -3,
-            "emphasizeZero": true,
-            "caption": "Subtraktion von 5: fünf Schritte nach links"
-          },
-          "sub": ""
-        },
-        {
-          "headline": "Eine negative Zahl abziehen",
-          "formula": "2 − (−3) = 2 + 3 = 5",
-          "explanation": "Eine negative Zahl abziehen wirkt wie die positive Zahl addieren. Von 2 geht es deshalb drei Schritte nach rechts bis 5.",
-          "visual": {
-            "type": "numberline",
-            "from": 2,
-            "to": 5,
-            "emphasizeZero": true,
-            "caption": "2 minus minus 3: drei Schritte nach rechts bis 5"
-          }
         }
       ]
     },
@@ -1255,33 +1107,20 @@
       "sourceNote": "Strobl Grundwissen Klasse 8, Abschnitt 9",
       "steps": [
         {
-          "headline": "Einsetzungsverfahren",
+          "headline": "Gleichungssystem einsetzen",
           "formula": "",
-          "explanation": "I nach y auflösen und in II einsetzen. Die Klammer gehört zum Faktor 2. Die gemeinsame Lösung muss beide Gleichungen erfüllen.",
+          "explanation": "Die Lösung (4 | 6) erfüllt beide Gleichungen: 4 + 6 = 10 und 4 + 2 · 6 = 16.",
           "visual": {
-            "type": "reference-panels",
-            "panels": [
-              {
-                "title": "1 · Einsetzen",
-                "rows": [
-                  "I: x + y = 10",
-                  "II: x + 2y = 16",
-                  "I: y = 10 − x",
-                  "II: x + 2(10 − x) = 16"
-                ]
-              },
-              {
-                "title": "2 · Lösen, Probe",
-                "rows": [
-                  "20 − x = 16  | −20",
-                  "−x = −4  | : (−1)",
-                  "x = 4; y = 6",
-                  "I: 4 + 6 = 10",
-                  "II: 4 + 2 · 6 = 16"
-                ]
-              }
+            "type": "exam-steps",
+            "lines": [
+              "I: x + y = 10  →  y = 10 − x",
+              "II: x + 2y = 16",
+              "Einsetzen: x + 2(10 − x) = 16",
+              "20 − x = 16  →  x = 4",
+              "y = 10 − 4 = 6"
             ]
-          }
+          },
+          "sub": ""
         }
       ]
     },
@@ -1323,6 +1162,779 @@
           }
         }
       ]
+    },
+    {
+      "id": "prozent-grundwert",
+      "category": "anwendung",
+      "title": "Grundwert berechnen",
+      "subtitle": "Das Ganze finden",
+      "symbol": "%",
+      "steps": [
+        {
+          "headline": "Grundwert berechnen",
+          "formula": "",
+          "explanation": "Der Grundwert ist das Ganze. Teile den bekannten Anteil durch seine Prozentzahl und rechne auf 100 % hoch. Die Prozentzahl darf nicht null sein.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "15 € sind 30 %",
+              "1 % = 15 € : 30 = 0,50 €",
+              "100 % = 0,50 € · 100 = 50 €"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "prozent-prozentsatz",
+      "category": "anwendung",
+      "title": "Prozentsatz berechnen",
+      "subtitle": "Den Anteil in Prozent finden",
+      "symbol": "%",
+      "steps": [
+        {
+          "headline": "Prozentsatz berechnen",
+          "formula": "",
+          "explanation": "Teile den Anteil durch das Ganze. Multipliziere das Ergebnis mit 100.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "18 € von 60 €",
+              "18 : 60 = 0,3",
+              "0,3 · 100 = 30 %"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "prozent-veraenderung",
+      "category": "anwendung",
+      "title": "Prozentuale Veränderung",
+      "subtitle": "Zunahme und Abnahme",
+      "symbol": "%",
+      "steps": [
+        {
+          "headline": "Prozentuale Veränderung",
+          "formula": "",
+          "explanation": "Teile die Veränderung durch den alten Wert. Bei einer Abnahme ist der neue Wert kleiner.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Alt: 80 €, neu: 92 €",
+              "Änderung: 92 − 80 = 12 €",
+              "12 : 80 · 100 = 15 %",
+              "Der Preis ist um 15 % gestiegen."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "dreisatz-umgekehrt",
+      "category": "anwendung",
+      "title": "Umgekehrt proportional",
+      "subtitle": "Mehr Personen, weniger Zeit",
+      "symbol": "↔",
+      "steps": [
+        {
+          "headline": "Umgekehrt proportional",
+          "formula": "",
+          "explanation": "Bei gleicher Arbeit und gleichem Tempo gilt: doppelt so viele Personen brauchen halb so lange.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "4 Personen brauchen 12 Tage",
+              "Gesamtarbeit: 4 · 12 = 48",
+              "6 Personen: 48 : 6 = 8 Tage"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "verhaeltnis",
+      "category": "anwendung",
+      "title": "Verhältnis aufteilen",
+      "subtitle": "Anteile am Ganzen",
+      "symbol": "∶",
+      "steps": [
+        {
+          "headline": "Verhältnis aufteilen",
+          "formula": "",
+          "explanation": "Addiere die Teile, teile das Ganze durch diese Anzahl und berechne die gesuchten Anteile.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Verhältnis Obst : Zucker = 3 : 1",
+              "Insgesamt: 3 + 1 = 4 Teile",
+              "2 kg Mischung : 4 = 0,5 kg je Teil",
+              "Obst: 3 · 0,5 = 1,5 kg; Zucker: 0,5 kg"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "zahlen-ordnen",
+      "category": "zahlen",
+      "title": "Zahlen vergleichen",
+      "subtitle": "Brüche und Dezimalzahlen",
+      "symbol": "<",
+      "steps": [
+        {
+          "headline": "Zahlen vergleichen",
+          "formula": "",
+          "explanation": "Wandle Brüche bei Bedarf in Dezimalzahlen um. Bei negativen Zahlen liegt die Zahl mit dem größeren Abstand von null weiter links.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "−1/2 = −0,5; 1/4 = 0,25",
+              "−0,5 < −0,2 < 0,25",
+              "Auf der Zahlengeraden: links ist kleiner."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "terme-zusammenfassen",
+      "category": "terme",
+      "title": "Terme zusammenfassen",
+      "subtitle": "Gleichartige Teile",
+      "symbol": "x",
+      "steps": [
+        {
+          "headline": "Terme zusammenfassen",
+          "formula": "",
+          "explanation": "Fasse nur gleiche Variablen zusammen. x und y sind verschieden; xy ist ein eigener Term.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "3x − 2y + y − x",
+              "= 3x − x − 2y + y",
+              "= 2x − y"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "formel-umstellen",
+      "category": "terme",
+      "title": "Formeln umstellen",
+      "subtitle": "Eine Größe freistellen",
+      "symbol": "=",
+      "steps": [
+        {
+          "headline": "Formeln umstellen",
+          "formula": "",
+          "explanation": "Rechne auf beiden Seiten gleich. Die gesuchte Größe steht am Ende allein.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "V = A · h",
+              "Beide Seiten durch A teilen:",
+              "h = V : A  (A ≠ 0)"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "nullstelle",
+      "category": "funktionen",
+      "title": "Nullstelle einer Geraden",
+      "subtitle": "Schnitt mit der x-Achse",
+      "symbol": "x₀",
+      "steps": [
+        {
+          "headline": "Nullstelle einer Geraden",
+          "formula": "",
+          "explanation": "An der Nullstelle ist der y-Wert null. Setze y = 0 und löse die Gleichung.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "y = 2x − 6",
+              "Für die Nullstelle: y = 0",
+              "0 = 2x − 6  | + 6",
+              "6 = 2x  | : 2",
+              "x = 3 → Punkt (3 | 0)"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "gleichungssystem-grafisch",
+      "category": "funktionen",
+      "title": "Gleichungssystem grafisch",
+      "subtitle": "Schnittpunkt zweier Geraden",
+      "symbol": "×",
+      "steps": [
+        {
+          "headline": "Gleichungssystem grafisch",
+          "formula": "",
+          "explanation": "Der Schnittpunkt erfüllt beide Gleichungen. Zuerst x, dann y ablesen.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "I: y = x + 1",
+              "II: y = −x + 5",
+              "Beide Geraden zeichnen.",
+              "Schnittpunkt: S(2 | 3)",
+              "Probe: 3 = 2 + 1 = −2 + 5"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "parallelogramm-flaeche",
+      "category": "geometrie",
+      "title": "Parallelogramm",
+      "subtitle": "Fläche und Umfang",
+      "symbol": "▱",
+      "steps": [
+        {
+          "headline": "Parallelogramm",
+          "formula": "",
+          "explanation": "Die Höhe steht senkrecht auf der Grundseite. Für den Umfang brauchst du die Seitenlängen, nicht die Höhe.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Grundseite a = 6 cm, Höhe h = 4 cm",
+              "Fläche: A = a · h",
+              "A = 6 · 4 = 24 cm²",
+              "Bei b = 5 cm: U = 2 · (6 + 5) = 22 cm"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "dreieck-flaeche",
+      "category": "geometrie",
+      "title": "Dreiecksfläche",
+      "subtitle": "Grundseite und Höhe",
+      "symbol": "△",
+      "steps": [
+        {
+          "headline": "Dreiecksfläche",
+          "formula": "",
+          "explanation": "Die zugehörige Höhe steht senkrecht auf der Grundseite oder ihrer Verlängerung.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Grundseite g = 8 cm; Höhe h = 5 cm",
+              "A = g · h : 2",
+              "A = 8 · 5 : 2 = 20 cm²"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "zusammengesetzte-flaechen",
+      "category": "geometrie",
+      "title": "Zusammengesetzte Flächen",
+      "subtitle": "Zerlegen und addieren",
+      "symbol": "▦",
+      "steps": [
+        {
+          "headline": "Zusammengesetzte Flächen",
+          "formula": "",
+          "explanation": "Zerlege die Figur in bekannte Flächen. Addiere Teilflächen; ausgeschnittene Flächen ziehst du ab.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Rechteck: 6 cm · 4 cm = 24 cm²",
+              "Halbkreis: r = 2 cm",
+              "A = π · 2² : 2 ≈ 6,28 cm²",
+              "Zusammen: 24 + 6,28 = 30,28 cm²"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "zylinder",
+      "category": "geometrie",
+      "title": "Zylinder: Volumen",
+      "subtitle": "Kreisgrundfläche mal Höhe",
+      "symbol": "○",
+      "steps": [
+        {
+          "headline": "Zylinder: Volumen",
+          "formula": "",
+          "explanation": "Halbiere den Durchmesser für den Radius. Rechne mit gleicher Längeneinheit; 1 cm³ entspricht 1 ml.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Radius r = 2 cm, Höhe h = 5 cm",
+              "Grundfläche: G = π · r²",
+              "G = π · 2² ≈ 12,57 cm²",
+              "Volumen: V = G · h ≈ 62,83 cm³"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "prisma",
+      "category": "geometrie",
+      "title": "Prisma: Volumen",
+      "subtitle": "Grundfläche mal Körperhöhe",
+      "symbol": "▱",
+      "steps": [
+        {
+          "headline": "Prisma: Volumen",
+          "formula": "",
+          "explanation": "Berechne zuerst die Grundfläche. Multipliziere sie mit dem Abstand der beiden Grundflächen.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Dreiecksgrundfläche: g = 6 cm, h = 4 cm",
+              "G = 6 · 4 : 2 = 12 cm²",
+              "Körperhöhe H = 10 cm",
+              "V = G · H = 120 cm³"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "pyramide",
+      "category": "geometrie",
+      "title": "Pyramide: Volumen",
+      "subtitle": "Ein Drittel der Grundfläche mal Höhe",
+      "symbol": "△",
+      "steps": [
+        {
+          "headline": "Pyramide: Volumen",
+          "formula": "",
+          "explanation": "Verwende die senkrechte Körperhöhe, nicht eine schräge Seitenkante.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Quadratische Grundkante a = 6 cm",
+              "G = a² = 36 cm²; Höhe h = 9 cm",
+              "V = G · h : 3",
+              "V = 36 · 9 : 3 = 108 cm³"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "kreisausschnitt",
+      "category": "geometrie",
+      "title": "Halbkreis und Kreisbogen",
+      "subtitle": "Halber Kreis",
+      "symbol": "◡",
+      "steps": [
+        {
+          "headline": "Halbkreis und Kreisbogen",
+          "formula": "",
+          "explanation": "Der Kreisbogen ist die gebogene Länge. Zum vollständigen Rand eines Halbkreises kommt der Durchmesser hinzu.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Radius r = 4 cm; d = 8 cm",
+              "Halber Umfang: π · d : 2 ≈ 12,57 cm",
+              "Halbe Fläche: π · r² : 2 ≈ 25,13 cm²"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "dreieck-konstruieren",
+      "category": "geometrie",
+      "title": "Dreieck konstruieren",
+      "subtitle": "Zwei Seiten und eingeschlossener Winkel",
+      "symbol": "△",
+      "steps": [
+        {
+          "headline": "Dreieck konstruieren",
+          "formula": "",
+          "explanation": "Zeichne mit Lineal, Geodreieck und Zirkel. Der Winkel liegt hier zwischen den Seiten AB und BC.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "1. Seite AB = 5 cm zeichnen.",
+              "2. Bei B einen Winkel von 60° zeichnen.",
+              "3. Auf dem Schenkel BC = 4 cm abtragen.",
+              "4. C mit A verbinden."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "koerper-darstellung",
+      "category": "geometrie",
+      "title": "Körper zeichnen",
+      "subtitle": "Grundriss, Aufriss und Schrägbild",
+      "symbol": "▱",
+      "steps": [
+        {
+          "headline": "Körper zeichnen",
+          "formula": "",
+          "explanation": "Übernimm vorgegebene Zeichenregeln und kennzeichne verdeckte Kanten gestrichelt.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Grundriss: Blick von oben.",
+              "Aufriss: Blick von vorn.",
+              "Schrägbild: Vorderfläche in wahrer Größe.",
+              "Tiefenkanten häufig bei 45° und halb so lang."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "gewichteter-mittelwert",
+      "category": "daten",
+      "title": "Mittelwert aus Häufigkeiten",
+      "subtitle": "Werte mit ihren Anzahlen",
+      "symbol": "x̄",
+      "steps": [
+        {
+          "headline": "Mittelwert aus Häufigkeiten",
+          "formula": "",
+          "explanation": "Multipliziere jeden Wert mit seiner Häufigkeit. Teile die Gesamtsumme durch die Gesamtzahl.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "2 Personen: 14 Jahre; 3 Personen: 16 Jahre",
+              "Summe: 2 · 14 + 3 · 16 = 76",
+              "Anzahl: 2 + 3 = 5",
+              "Durchschnitt: 76 : 5 = 15,2 Jahre"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "kreisdiagramm",
+      "category": "daten",
+      "title": "Kreisdiagramm zeichnen",
+      "subtitle": "Prozent in Winkel umrechnen",
+      "symbol": "◔",
+      "steps": [
+        {
+          "headline": "Kreisdiagramm zeichnen",
+          "formula": "",
+          "explanation": "Ein Kreis entspricht 360°. Zeichne die berechneten Winkel vom Mittelpunkt aus.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Das Ganze: 100 % = 360°",
+              "25 %: 360° · 25 : 100 = 90°",
+              "40 %: 360° · 40 : 100 = 144°",
+              "Rest: 360° − 90° − 144° = 126°"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "gegenereignis",
+      "category": "daten",
+      "title": "Gegenereignis",
+      "subtitle": "Wahrscheinlichkeit ergänzen",
+      "symbol": "P",
+      "steps": [
+        {
+          "headline": "Gegenereignis",
+          "formula": "",
+          "explanation": "Ereignis und Gegenereignis zusammen ergeben immer die Wahrscheinlichkeit 1 beziehungsweise 100 %.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "P(Blau) = 3/10",
+              "Nicht blau: alle anderen Farben",
+              "P(nicht blau) = 1 − 3/10",
+              "= 7/10 = 70 %"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "diagramme-lesen",
+      "category": "daten",
+      "title": "Diagramme lesen",
+      "subtitle": "Achsen und Anteile prüfen",
+      "symbol": "▥",
+      "steps": [
+        {
+          "headline": "Diagramme lesen",
+          "formula": "",
+          "explanation": "Prüfe die Skalierung: Eine abgeschnittene Achse kann Unterschiede größer erscheinen lassen.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "1. Titel, Achsen und Einheiten lesen.",
+              "2. Wert an der Skala ablesen.",
+              "3. Anteil = Anzahl : Gesamtzahl.",
+              "4. Für Prozent: Anteil · 100."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "bruchteil-von-groesse",
+      "category": "brueche",
+      "title": "Bruchteil einer Größe",
+      "subtitle": "Anteil berechnen",
+      "symbol": "½",
+      "steps": [
+        {
+          "headline": "Bruchteil einer Größe",
+          "formula": "",
+          "explanation": "Teile das Ganze durch den Nenner. Multipliziere das Ergebnis mit dem Zähler.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "3/4 von 20 €",
+              "20 € : 4 = 5 €",
+              "3 · 5 € = 15 €"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "zuordnung-pruefen",
+      "category": "anwendung",
+      "title": "Zuordnung prüfen",
+      "subtitle": "Gleicher Preis oder Grundgebühr",
+      "symbol": "↗",
+      "steps": [
+        {
+          "headline": "Zuordnung prüfen",
+          "formula": "",
+          "explanation": "Eine direkte Proportionalität hat einen gleichbleibenden Quotienten und keinen festen Startwert.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Preis: 2 € Grundgebühr + 3 € je Stück",
+              "1 Stück: 2 + 3 = 5 €",
+              "2 Stück: 2 + 6 = 8 €",
+              "Doppelte Menge, aber nicht doppelter Preis."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "symmetrieachse",
+      "category": "geometrie",
+      "title": "Achsensymmetrie",
+      "subtitle": "Spiegeln an einer Geraden",
+      "symbol": "↔",
+      "steps": [
+        {
+          "headline": "Achsensymmetrie",
+          "formula": "",
+          "explanation": "Zeichne die Achse durch die Mitte entsprechender Punkte. Nicht jede Figur hat eine Symmetrieachse.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Die Achse teilt eine Figur in Spiegelhälften.",
+              "Punkt und Spiegelpunkt haben denselben",
+              "senkrechten Abstand zur Achse.",
+              "Falten entlang der Achse: Hälften decken sich."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "viereck-winkel",
+      "category": "geometrie",
+      "title": "Winkelsumme im Viereck",
+      "subtitle": "Vier Innenwinkel",
+      "symbol": "□",
+      "steps": [
+        {
+          "headline": "Winkelsumme im Viereck",
+          "formula": "",
+          "explanation": "Ziehe die drei bekannten Innenwinkel von 360° ab.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "α + β + γ + δ = 360°",
+              "α = 80°, β = 100°, γ = 70°",
+              "δ = 360° − 80° − 100° − 70°",
+              "δ = 110°"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "umfang-vieleck",
+      "category": "geometrie",
+      "title": "Umfang einer Figur",
+      "subtitle": "Alle Außenkanten addieren",
+      "symbol": "U",
+      "steps": [
+        {
+          "headline": "Umfang einer Figur",
+          "formula": "",
+          "explanation": "Zum Umfang gehören nur die Strecken am äußeren Rand, keine inneren Hilfslinien.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Seiten: 3 cm, 5 cm, 4 cm, 6 cm, 2 cm",
+              "U = 3 + 5 + 4 + 6 + 2",
+              "U = 20 cm"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "koerper-netze",
+      "category": "geometrie",
+      "title": "Netze von Körpern",
+      "subtitle": "Oberfläche aufgeklappt",
+      "symbol": "▦",
+      "steps": [
+        {
+          "headline": "Netze von Körpern",
+          "formula": "",
+          "explanation": "Gemeinsame Kanten haben dieselbe Länge. Beim Falten dürfen die Flächen nicht überlappen.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Quader: sechs Rechtecke.",
+              "Dreiecksprisma: zwei gleiche Dreiecke",
+              "und drei Rechtecke.",
+              "Quadratische Pyramide: ein Quadrat",
+              "und vier passende Dreiecke."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "gegenbeispiel",
+      "category": "zahlen",
+      "title": "Aussagen überprüfen",
+      "subtitle": "Ein Gegenbeispiel finden",
+      "symbol": "≠",
+      "steps": [
+        {
+          "headline": "Aussagen überprüfen",
+          "formula": "",
+          "explanation": "Teste eine passende Zahl. Zeige, warum sie die Voraussetzung erfüllt und die Behauptung trotzdem falsch ist.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Aussage: Jede ungerade Zahl ist prim.",
+              "Beispiel: 9 ist ungerade.",
+              "9 = 3 · 3 und ist nicht prim.",
+              "Ein Gegenbeispiel widerlegt die Aussage."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "stage": "7-9",
+      "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
     }
   ]
 }

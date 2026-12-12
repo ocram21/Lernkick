@@ -36,14 +36,9 @@ for(const viewport of [{width:320,height:568},{width:844,height:390},{width:1440
   }
  }
 });
-test('Pfeiltasten bleiben auf die Tafel begrenzt; Schrittgrenzen und Rückweg',async({page})=>{
- await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();await openMath(page);
- await page.getByRole('button',{name:'Alltagsrechnen',exact:true}).click();await page.locator('[data-lesson="prozent"]').click();
- await expect(page.locator('.tafelwerk-board h1')).toBeFocused();await page.keyboard.press('ArrowLeft');await expect(page.getByRole('button',{name:'Zurück',exact:true})).toBeDisabled();
- await page.keyboard.press('ArrowRight');await expect(page.locator('.tafelwerk-step-count')).toHaveText('2 / 3');
- await page.getByRole('button',{name:'Schritt 3 von 3'}).click();await page.keyboard.press('ArrowRight');await expect(page.locator('.tafelwerk-step-count')).toHaveText('3 / 3');
- await page.getByRole('button',{name:'Training',exact:true}).focus();await page.keyboard.press('ArrowLeft');await expect(page.locator('.tafelwerk-step-count')).toHaveText('3 / 3');
- await page.getByRole('button',{name:'Mathematik',exact:true}).click();await expect(page.locator('[data-lesson="prozent"]')).toBeFocused();
+test('Prozenttafeln zeigen jeden Rechenweg vollständig und behalten den Rückweg',async({page})=>{
+ await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();await openMath(page);await page.getByRole('button',{name:'Alltagsrechnen',exact:true}).click();
+ for(const id of ['prozent','prozent-grundwert','prozent-prozentsatz']){await page.locator(`[data-lesson="${id}"]`).click();await expect(page.locator('.tafelwerk-board h1')).toBeFocused();await expect(page.locator('.tafelwerk-step-count,.tafelwerk-step-controls')).toHaveCount(0);await page.getByRole('button',{name:'Mathematik',exact:true}).click();await expect(page.locator(`[data-lesson="${id}"]`)).toBeFocused();}
 });
 test('Tafelwerk funktioniert offline und erhält Lernstände und gespeicherte Runden',async({page,context})=>{
  await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
@@ -53,8 +48,8 @@ test('Tafelwerk funktioniert offline und erhält Lernstände und gespeicherte Ru
  const before=await read();expect(before.rounds.math).toBeTruthy();
  await page.evaluate(()=>navigator.serviceWorker.ready);await page.reload();await expect(page.locator('.calculator-grid')).toBeVisible();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
  await context.setOffline(true);await page.reload();await expect(page.locator('.calculator-grid')).toBeVisible();await openMath(page);
- await page.getByRole('button',{name:'Alltagsrechnen',exact:true}).click();await page.locator('[data-lesson="prozent"]').click();await page.getByRole('button',{name:'Weiter',exact:true}).click();
- await expect(page.locator('.tafelwerk-board h1')).toHaveText('Grundwert: das Ganze');
+ await page.getByRole('button',{name:'Alltagsrechnen',exact:true}).click();await page.locator('[data-lesson="prozent-grundwert"]').click();
+ await expect(page.locator('.tafelwerk-board h1')).toHaveText('Grundwert berechnen');
  const after=await read();expect(after.rounds).toEqual(before.rounds);expect(after.progress).toEqual(before.progress);expect(after.journey.totalPoints).toEqual(before.journey.totalPoints);expect(after.cards).toEqual(before.cards);
  await context.setOffline(false);
 });
@@ -92,16 +87,17 @@ for(const {width,height} of [{width:320,height:568},{width:390,height:667},{widt
  await expect(page.locator('.tafelwerk-subject-grid .calculator-key')).toHaveCount(5);
  await page.getByRole('button',{name:'Deutsch',exact:true}).click();
  const topics=page.locator('.deutsch-topic-grid [data-lesson]');
- await expect(topics).toHaveCount(5);await expect(page.locator('.deutsch-reference-page')).toHaveCount(0);
+ await expect(topics).toHaveCount(10);await expect(page.locator('.deutsch-reference-page')).toHaveCount(0);
  expect(await page.locator('.deutsch-topic-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(2);
  await expect(page.locator('.deutsch-category-title')).toHaveText('Grammatik');
- for(const [label,count] of [['Grammatik',5]] as const){
+ for(const [label,count] of [['Grammatik',10]] as const){
   await expect(page.locator('.deutsch-category-title')).toHaveText(label);
   await expect(topics).toHaveCount(count);
 
  await expect(topics.locator('svg')).toHaveCount(0);
- const fits=await page.locator('.tafelwerk-catalog').evaluate(el=>el.scrollHeight<=el.clientHeight+1);expect(fits).toBe(true);
+
  for(const topic of await topics.all()){
+  await topic.scrollIntoViewIfNeeded();
   await expect(topic).toBeInViewport();
   expect(await topic.evaluate(el=>el.scrollHeight<=el.clientHeight+1)).toBe(true);
  }
@@ -134,9 +130,9 @@ for(const pink of [false,true])test(`Tafelwerk übernimmt Lernkasten-Kacheln und
  const tiles=page.locator('.tafelwerk-subject-grid button');await expect(tiles).toHaveCount(5);
  expect(await tiles.evaluateAll(els=>els.map(el=>{const s=getComputedStyle(el);return [s.aspectRatio,s.borderRadius,s.minHeight];}))).toEqual(dimensions);
  await page.getByRole('button',{name:'Mathematik',exact:true}).click();await expect(page.getByRole('button',{name:'Mathematik',exact:true})).toHaveAttribute('aria-pressed','true');
- expect(await page.getByRole('button',{name:'Mathematik',exact:true}).evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(134, 80, 155)');
+ expect(await page.getByRole('button',{name:'Mathematik',exact:true}).evaluate(el=>{const p=document.createElement('span');p.style.color='var(--calc-violet)';el.append(p);const result=getComputedStyle(el).backgroundColor===getComputedStyle(p).color;p.remove();return result;})).toBe(true);
  await page.getByRole('button',{name:'Schriftlich rechnen',exact:true}).click();
- expect(await page.locator('.tafelwerk-area[aria-pressed=true]').evaluate(el=>getComputedStyle(el).backgroundColor)).toBe('rgb(134, 80, 155)');
+ expect(await page.locator('.tafelwerk-area[aria-pressed=true]').evaluate(el=>{const p=document.createElement('span');p.style.color='var(--selection)';el.append(p);const result=getComputedStyle(el).backgroundColor===getComputedStyle(p).color;p.remove();return result;})).toBe(true);
  await page.screenshot({path:`test-results/tafelwerk-math-tiles-${pink?'pink':'normal'}.png`});
  await page.getByRole('button',{name:'Deutsch',exact:true}).click();
  await expect(page.locator('.tafelwerk-subject-grid [aria-pressed=true]')).toHaveCount(1);

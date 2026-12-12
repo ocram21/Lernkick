@@ -233,6 +233,7 @@ export function renderVisual(v:any) {
   if(!v) return '';
   let html='';
   switch(v.type) {
+    case 'exam-steps': html=`<div class="exam-steps" role="group" aria-label="Rechenweg">${v.lines.map((line:string)=>`<div>${svgEsc(line)}</div>`).join('')}</div>`;break;
     case 'reference-panels': html=`<div class="reference-panels">${v.panels.map((panel:any)=>`<section class="reference-panel"><h2>${svgEsc(panel.title)}</h2><div class="math-stack">${panel.rows.map((row:string)=>`<div>${formatFractions(svgEsc(row))}</div>`).join('')}</div></section>`).join('')}</div>`;break;
     case 'angle-overview': html=angleOverview();break;
     case 'projection-object': html=projectionObject();break;

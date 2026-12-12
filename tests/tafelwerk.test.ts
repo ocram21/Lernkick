@@ -25,7 +25,7 @@ describe('Mathe-Tafelwerk',()=>{
  });
  it('zeigt Prozentanteil und Prozentzahl ohne falsche Gleichsetzung',()=>{
   expect(lesson('bruch-dezimal-prozent').steps[0].visual).toMatchObject({rows:['¼ = 1 : 4 = 0,25','0,25 = 25/100 = 25 %']});
-  expect(lesson('prozent').steps).toHaveLength(3);
+  expect(lesson('prozent').steps).toHaveLength(1);expect(lesson('prozent-grundwert').steps).toHaveLength(1);expect(lesson('prozent-prozentsatz').steps).toHaveLength(1);
   expect(JSON.stringify(lesson('prozent'))).not.toContain('= 30 %');
  });
  it('entfernt nur die nicht mehr benötigten Nachschlagethemen und bündelt verwandte Inhalte',()=>{
@@ -33,9 +33,10 @@ describe('Mathe-Tafelwerk',()=>{
   for(const id of ['dezimalzahlen','logarithmus','negative-addieren','stellenwert','linear-ungleichung','quadratische-gleichung','binomische-formeln','exponentialfunktion','symmetrie','flaeche-dreieck','mehrstufige-wahrscheinlichkeit','vierfeldertafel','flaecheneinheiten','dreisatz-indirekt','nichtproportional'])expect(ids).not.toContain(id);
   for(const id of ['potenzen','gleichungssystem','einheiten','quadratische-funktion','winkelbeziehungen','pythagoras','kreis','winkel-messen','wahrscheinlichkeit','dreisatz-direkt'])expect(lesson(id).steps,id).toHaveLength(1);
  });
- it('beschränkt Deutsch auf die fünf Grammatiktafeln mit Beispielen',()=>{
-  expect(germanCategories.map(c=>c.id)).toEqual(['grammatik']);
-  expect(germanLessons.map(l=>l.id)).toEqual(['DEU-01','DEU-02','DEU-03','DEU-04','DEU-06']);
+ it('ordnet Deutschtafeln mit Beispielen den drei Bereichen zu',()=>{
+  expect(germanCategories.map(c=>c.id)).toEqual(['grammatik','lesen','schreiben']);
+  expect(new Set(germanLessons.map(l=>l.id)).size).toBe(germanLessons.length);
+  for(const id of ['DEU-01','DEU-02','DEU-03','DEU-04','DEU-06'])expect(germanLessons.map(l=>l.id)).toContain(id);
   expect(germanLessons[0].items).toHaveLength(10);
   for(const item of germanLessons.flatMap(l=>l.items)){expect(item.example.trim()).not.toBe('');expect(item.note.trim()).not.toBe('');}
   expect(lesson('reihenfolge').symbol).toBe('·');
@@ -107,8 +108,8 @@ describe('Mathe-Tafelwerk',()=>{
  it('zeigt die noch fehlenden Bilder und getrennten Fälle aus dem Prüfprotokoll',()=>{
   expect(renderVisual(lesson('aehnlichkeit').steps[0].visual)).toContain('Maßstab 1 zu 3');
   for(const s of lesson('tafelprojektion').steps){const picture=renderVisual(s.visual);expect(picture).toContain('Grundriss');expect(picture).toContain('Aufriss');expect(picture).toContain('3 cm');expect(picture).toContain('4 cm');}
-  expect(lesson('negative-rechnen').steps[2].visual).toMatchObject({from:2,to:5});
-  const median=lesson('median').steps[1];expect(median.formula).toContain('8,5');expect(renderVisual(median.visual).match(/visual-chip emphasis/g)).toHaveLength(2);
+  expect(lesson('negative-rechnen').steps[0].visual).toMatchObject({type:'exam-steps',lines:expect.arrayContaining(['2 − (−3) = 2 + 3 = 5'])});
+  const median=lesson('median').steps[0];expect(renderVisual(median.visual)).toContain('8,5');
   expect(lesson('brueche-ungleich').steps[0].visual).toMatchObject({rows:expect.arrayContaining(['1/2 = (1 · 3)/(2 · 3) = 3/6','1/3 = (1 · 2)/(3 · 2) = 2/6'])});
  });
  it('stellt Winkelmesser und Kreisgrößen jeweils zusammenhängend dar',()=>{
