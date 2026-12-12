@@ -1,5 +1,7 @@
 # Gold Runner – Prüfbericht
 
+> Archiv: Gold Runner wurde vorläufig aus LernKick entfernt. Die frühere Implementierung und ihre Tests stehen im Git-Commit `752f514`. Dieser Bericht beschreibt den damaligen Stand.
+
 Stand: 12.12.2026. Referenz: [KDE KGoldrunner, Commit 834ff9af](https://github.com/KDE/kgoldrunner/tree/834ff9af7e4a6577f8c76f2903ea4fb3a3448125), [Handbuch](https://docs.kde.org/stable_kf6/en/kgoldrunner/kgoldrunner/how-to-play.html). Die 100 Originaldaten bleiben unverändert. IDs sind die ursprünglichen LernKick-IDs; das ausgesetzte Level 3 wird im Spiel übersprungen.
 
 ## Korrekturen und Grenzen

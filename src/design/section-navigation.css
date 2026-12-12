@@ -82,7 +82,7 @@
 :root .app-shell .box-card .box-rating button{min-height:64px;padding:12px 8px;font-weight:700;white-space:normal;line-height:1.2}
 :root .app-shell .box-card .box-rate-unknown{background:color-mix(in srgb,var(--calc-red) 75%,var(--calc-number));color:var(--calc-ink);border-color:var(--calc-red)}
 :root .app-shell .box-card .box-rate-known{background:var(--board-success);color:var(--calc-ink);border-color:var(--board-success)}
-.game-hub .game-switcher{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;flex-shrink:0}
+.game-hub .game-switcher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex-shrink:0}
 .game-hub .game-switcher button{min-width:0;padding:7px 3px;font-size:clamp(11px,3vw,14px);display:flex;flex-direction:column;align-items:center;gap:4px}
 .sokoban{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;overflow:auto}
 .sokoban-toolbar{display:flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0}.sokoban-toolbar select{max-width:180px;min-height:44px;background:var(--panel);color:var(--ink);font:inherit}
@@ -108,5 +108,3 @@
  .sokoban>p[role=status]{grid-column:2;grid-row:4}
  .sokoban-credit{grid-column:2;grid-row:5}
 }
-
-.gold-runner{display:flex;flex-direction:column;flex:1;min-height:0}.gold-runner-frame{width:100%;flex:1;min-height:200px;border:0;background:transparent}.gold-runner>p{font-size:13px;margin:4px}
