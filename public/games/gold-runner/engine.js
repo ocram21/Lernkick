@@ -10,7 +10,7 @@ const actor=(x,y)=>({x,y,px:x,py:y,fromX:x,fromY:y,toX:x,toY:y,left:0,duration:1
 export class GoldRunner {
  constructor(level,random=Math.random){
   if(level.rows.length!==HEIGHT||level.rows.some(r=>r.length!==WIDTH)||level.rows.join('').split('R').length!==2)throw new Error('Ungültiges Originallevel');
-  this.level=level;this.random=random;this.cells=level.rows.join('').split('');this.hidden=[];this.enemies=[];this.holes=new Map();this.remaining=0;this.status='ready';this.elapsed=0;this.pendingDig=0;this.digWait=0;
+  this.level=level;this.random=random;this.cells=level.rows.join('').split('');this.hidden=[];this.enemies=[];this.holes=new Map();this.remaining=0;this.status='ready';this.elapsed=0;
   this.cells.forEach((t,i)=>{const x=i%WIDTH,y=Math.floor(i/WIDTH);if(t==='R'){this.hero=actor(x,y);this.cells[i]=' ';}if(t==='E'){this.enemies.push(actor(x,y));this.cells[i]=' ';}if(t==='Z'){this.hidden.push(i);this.cells[i]=' ';}if(t==='N')this.remaining++;});
   this.times=level.rules==='K'?[45,50,55,100,1000,40]:traditionalTimes[Math.min(this.enemies.length,5)];
   this.rules=level.rules==='K'?new KGoldrunnerRules():new TraditionalRules();
@@ -33,9 +33,15 @@ export class GoldRunner {
  }
  onEnemy(a){return this.enemies.some(e=>e!==a&&Math.abs(e.px-a.px)<.65&&Math.abs(e.py-a.py-1)<.25);}
  dig(side){
-  const h=this.hero;if(this.digWait>0||(!this.level.digWhileFalling&&!this.supported(h.x,h.y)&&!this.onEnemy(h)))return false;
-  const x=h.x+side,y=h.y+1;if(this.tile(x,y)!=='M'||![' ','O'].includes(this.tile(x,h.y)))return false;
-  this.put(x,y,'O');this.holes.set(y*WIDTH+x,{left:200*(this.times[5]+6),total:200*(this.times[5]+6)});this.digWait=200;return true;
+  if(side!==-1&&side!==1)return false;
+  const h=this.hero;
+  // Upstream aims from the next cell when already running horizontally.
+  const moving=h.left>0&&h.fromY===h.toY&&h.fromX!==h.toX;
+  const standingX=moving?h.toX:h.x,y=h.y;
+  const standingOnEnemy=this.enemies.some(e=>Math.abs(e.px-standingX)<.65&&Math.abs(e.py-y-1)<.25);
+  if(!this.level.digWhileFalling&&!this.supported(standingX,y)&&!standingOnEnemy)return false;
+  const x=standingX+side;if(this.tile(x,y+1)!=='M'||![' ','O'].includes(this.tile(x,y)))return false;
+  this.put(x,y+1,'O');this.holes.set((y+1)*WIDTH+x,{left:200*(this.times[5]+6),total:200*(this.times[5]+6)});return true;
  }
  startMove(a,d,enemy){
   a.direction=d;const [dx,dy]=vectors[d];if(d===0){a.left=20;a.duration=20;a.fromX=a.toX=a.x;a.fromY=a.toY=a.y;return;}
@@ -76,7 +82,6 @@ export class GoldRunner {
   if(enemy&&this.tile(a.x,a.y)==='U'){
    if(enterable(this.tile(a.x,a.y-1))){a.escaping=true;this.startMove(a,3,true);}return;
   }
-  if(!enemy&&this.pendingDig){this.dig(this.pendingDig);this.pendingDig=0;}
 
   let d=enemy?this.rules.findBestWay(a.x+1,a.y+1,this.hero.x+1,this.hero.y+1,this.grid,a.horizontal):input;
   let access=this.access(a.x,a.y,enemy);
@@ -92,7 +97,7 @@ export class GoldRunner {
   if(!Number.isFinite(dt)||dt<=0||dt>40)throw new Error('Fixed simulation step required');
   if(this.status==='ready'&&(input||dig))this.status='playing';
   if(this.status!=='playing')return;
-  this.elapsed+=dt;this.digWait=Math.max(0,this.digWait-dt);if(dig)this.pendingDig=dig;
+  this.elapsed+=dt;if(dig)this.dig(dig);
   for(const [i,h] of this.holes){h.left-=dt;if(h.left<=0){this.cells[i]='M';this.holes.delete(i);}}
   this.moveActor(this.hero,input,false,dt);
   for(const e of this.enemies)this.moveActor(e,0,true,dt);

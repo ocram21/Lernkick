@@ -3,20 +3,20 @@
 import {GoldRunner,WIDTH,HEIGHT} from './engine.js';
 const $=id=>document.getElementById(id),canvas=$('board'),ctx=canvas.getContext('2d');
 let levels,engine,current=1,completed=[],raf=0,last=0,acc=0,paused=false,hidden=false,winWait=0,reported=false,disposed=false;
-const keys=new Map(),touches=new Map();let dig=0;
+const keys=new Map(),touches=new Map();let digs=[];
 const send=value=>{if(parent!==window)parent.postMessage(value,location.origin);};
 function persist(){send({type:'gold-runner:progress',current,completed});}
 // Size both dimensions explicitly: percentage max-height on an intrinsic
 // canvas can otherwise crop original bottom rows in short landscape grids.
 const resize=new ResizeObserver(()=>{const stage=canvas.parentElement,r=stage.getBoundingClientRect(),width=Math.min(r.width,r.height*WIDTH/HEIGHT);canvas.style.width=`${width}px`;canvas.style.height=`${width*HEIGHT/WIDTH}px`;});resize.observe(canvas.parentElement);
 const colors={ground:'#2b2d39',panel:'#494b57',ink:'#ecedf1',accent:'#00789a',gold:'#e79e35',enemy:'#ce4454',teal:'#12a49a',brick:'#86509b',buttonInk:'#ecedf1'};
-function load(n,save=true){const index=levels.findIndex(level=>level.id===n);if(index<0)throw new Error('Unbekanntes Level');current=n;engine=new GoldRunner(levels[index]);$('level').textContent=`Level ${index+1} / ${levels.length}`;paused=false;winWait=0;reported=false;keys.clear();touches.clear();dig=0;acc=0;update();draw();if(save)persist();}
+function load(n,save=true){const index=levels.findIndex(level=>level.id===n);if(index<0)throw new Error('Unbekanntes Level');current=n;engine=new GoldRunner(levels[index]);$('level').textContent=`Level ${index+1} / ${levels.length}`;paused=false;winWait=0;reported=false;keys.clear();touches.clear();digs=[];acc=0;update();draw();if(save)persist();}
 function update(){
  const gold=`Gold: ${engine.remaining}`;if($('gold').value!==gold)$('gold').value=gold;
  const status=paused?'Pause – P oder Fortsetzen drücken':engine.status==='ready'?'Pfeiltasten oder Touch: Los geht’s!':engine.status==='dead'?'Erwischt! Neustart oder R: noch einmal.':engine.status==='won'?(!levels.some(level=>!completed.includes(level.id))?'Alle 99 Level geschafft!':'Geschafft! Das nächste Level folgt …'):engine.remaining===0?'Alles Gold gesammelt – nach ganz oben!':'';if($('status').textContent!==status)$('status').textContent=status;
  const pauseLabel=paused?'Spiel fortsetzen':'Spiel pausieren';if($('pause').getAttribute('aria-label')!==pauseLabel){$('pause').setAttribute('aria-label',pauseLabel);$('pause').innerHTML=`<svg class="icon" aria-hidden="true"><use href="#${paused?'play-icon':'pause-icon'}"/></svg>`;}
 }
-function togglePause(){paused=!paused;keys.clear();touches.clear();dig=0;update();}
+function togglePause(){paused=!paused;keys.clear();touches.clear();digs=[];update();}
 function draw(){
  const s=32;ctx.fillStyle=colors.ground;ctx.fillRect(0,0,canvas.width,canvas.height);
  for(let y=0;y<HEIGHT;y++)for(let x=0;x<WIDTH;x++){
@@ -34,9 +34,9 @@ function draw(){
  for(const e of engine.enemies)runner(e,true);runner(engine.hero,false);
 }
 function frame(now){
- if(disposed)return;const dt=Math.min(100,now-last);last=now;
- if(engine&&!paused&&!hidden&&(engine.status==='playing'||engine.status==='won'&&levels.some(level=>!completed.includes(level.id))||dig||keys.size||touches.size)){
-  acc+=dt;while(acc>=20){acc-=20;const input=[...touches.values(),...keys.values()].at(-1)||0;engine.step(input,dig);dig=0;
+ if(disposed)return;const dt=Math.max(0,now-last);last=now;
+ if(engine&&!paused&&!hidden&&(engine.status==='playing'||engine.status==='won'&&levels.some(level=>!completed.includes(level.id))||digs.length||keys.size||touches.size)){
+  acc+=dt;while(acc>=20){acc-=20;const input=[...touches.values(),...keys.values()].at(-1)||0;engine.step(input,digs.shift()??0);
    if(engine.status==='won'){
     if(!reported){completed=[...new Set([...completed,current])].sort((a,b)=>a-b);reported=true;persist();}
     winWait+=20;if(winWait>=900){const next=levels.find(l=>!completed.includes(l.id));if(next){load(next.id);break;}}
@@ -49,18 +49,18 @@ function keydown(e){
  if(e.target instanceof HTMLSelectElement||e.target instanceof HTMLAnchorElement||e.ctrlKey||e.metaKey||e.altKey)return;
  const k=e.key.length===1?e.key.toLowerCase():e.key;
  if(mapping[k]){e.preventDefault();keys.delete(k);keys.set(k,mapping[k]);}
- else if(['q','z','e','x','r','p','Escape'].includes(k)){e.preventDefault();if(e.repeat)return;if(k==='r')load(current);else if(k==='p')togglePause();else if(k==='Escape')send({type:'gold-runner:back'});else dig=['q','z'].includes(k)?-1:1;}
+ else if(['q','z','e','x','r','p','Escape'].includes(k)){e.preventDefault();if(e.repeat)return;if(k==='r')load(current);else if(k==='p')togglePause();else if(k==='Escape')send({type:'gold-runner:back'});else digs.push(['q','z'].includes(k)?-1:1);}
 }
 function keyup(e){const k=e.key.length===1?e.key.toLowerCase():e.key;keys.delete(k);}
-function clearInput(){keys.clear();touches.clear();dig=0;for(const b of document.querySelectorAll('.active'))b.classList.remove('active');}
+function clearInput(){keys.clear();touches.clear();digs=[];for(const b of document.querySelectorAll('.active'))b.classList.remove('active');}
 function suspend(){clearInput();if(engine?.status==='playing'){paused=true;update();}}
 window.addEventListener('keydown',keydown);window.addEventListener('keyup',keyup);window.addEventListener('blur',suspend);
 document.addEventListener('visibilitychange',()=>{hidden=document.hidden;if(hidden)suspend();last=performance.now();acc=0;});
 for(const b of document.querySelectorAll('[data-dir],[data-dig]')){
- b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);b.classList.add('active');if(b.dataset.dir)touches.set(e.pointerId,Number(b.dataset.dir));else dig=Number(b.dataset.dig);canvas.focus();});
+ b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);b.classList.add('active');if(b.dataset.dir)touches.set(e.pointerId,Number(b.dataset.dir));else digs.push(Number(b.dataset.dig));canvas.focus();});
  for(const name of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(name,e=>{touches.delete(e.pointerId);b.classList.remove('active');});
  // Keyboard activation of the visible controls is also supported.
- b.addEventListener('click',e=>{if(e.detail!==0)return;if(b.dataset.dig)dig=Number(b.dataset.dig);else{touches.set(-1,Number(b.dataset.dir));setTimeout(()=>touches.delete(-1),300);}});
+ b.addEventListener('click',e=>{if(e.detail!==0)return;if(b.dataset.dig)digs.push(Number(b.dataset.dig));else{touches.set(-1,Number(b.dataset.dir));setTimeout(()=>touches.delete(-1),300);}});
 }
 $('restart').addEventListener('click',()=>load(current));$('pause').addEventListener('click',togglePause);$('back').addEventListener('click',()=>send({type:'gold-runner:back'}));
 window.addEventListener('message',e=>{

@@ -1,6 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {readRecording,runRecording} from '../scripts/gold-runner-replay.mjs';
 import {GoldRunner} from '../public/games/gold-runner/engine.js';
 import campaign from '../public/games/gold-runner/levels.json';
 import collections from '../public/games/gold-runner/collections.json';
@@ -39,6 +40,7 @@ describe('Gold Runner original campaign',()=>{
   expect(['Einstieg','Einfach','Mittel','Anspruchsvoll','Schwierig','Meisterklasse'].map(s=>campaign.levels.filter(l=>l.stage===s).length)).toEqual([10,15,20,20,20,15]);
  });
  it('solves the unchanged first tutorial with gravity, both gold pieces and the original exit',()=>{const e=new GoldRunner(campaign.levels[0]);for(const [dir,count] of [[4,210],[1,240],[3,40],[1,35],[3,160]])ticks(e,count,dir);expect(e.status).toBe('won');expect(e.remaining).toBe(0);});
+ it('solves original tutorial digging with a converted KDE recording',()=>{const level=campaign.levels[3],source=readFileSync('tests/fixtures/gold-runner/sol_tute.txt','utf8'),recording=readRecording(source,level.sourceId,level.sourceLevel);expect(recording).not.toBeNull();expect(recording.layout).toBe(level.rows.join(''));expect(runRecording(level,recording)).toMatchObject({status:'won',gold:0});});
  it('runs real enemy rules on every original board without invalid coordinates or geometry changes',()=>{
   for(const l of campaign.levels){const e=new GoldRunner(l,()=>.5);for(let i=0;i<2000&&e.status!=='dead'&&e.status!=='won';i++){e.step([1,3,2,4][Math.floor(i/17)%4],i%37===0?-1:i%41===0?1:0);for(const a of [e.hero,...e.enemies]){if(!Number.isFinite(a.px)||!Number.isFinite(a.py)||a.px<0||a.px>=28||a.py<0||a.py>=20)throw new Error(`Invalid actor at level ${l.id}, tick ${i}: ${a.px},${a.py}`);}}expect(e.remaining).toBeGreaterThanOrEqual(0);}
  });
@@ -58,6 +60,13 @@ describe('Gold Runner mechanics',()=>{
  it('honors dig-while-falling and never digs below a ladder or gold',()=>{
   for(const allowed of [false,true]){const e=new GoldRunner(synthetic({'1,1':'R','1,2':' ','2,1':' ','2,2':'M'},'T',allowed));expect(e.dig(1)).toBe(allowed);}
   for(const tile of ['H','N','T','F']){const e=new GoldRunner(synthetic({'1,1':'R','2,1':tile,'2,2':'M'}));expect(e.dig(1)).toBe(false);}
+ });
+ it('allows consecutive digs in opposite directions without an artificial cooldown',()=>{
+  const e=new GoldRunner(synthetic({'2,1':'R','1,1':' ','3,1':' ','1,2':'M','2,2':'X','3,2':'M'}));e.step(0,-1);e.step(0,1);expect(e.tile(1,2)).toBe('O');expect(e.tile(3,2)).toBe('O');
+ });
+ it('aims a dig from the next cell when running, and checks its support',()=>{
+  const e=new GoldRunner(synthetic({'1,1':'R','2,1':' ','3,1':' ','1,2':'X','2,2':'X','3,2':'M'}));e.step(1);expect(e.hero.toX).toBe(2);e.step(1,1);expect(e.tile(3,2)).toBe('O');
+  const unsupported=new GoldRunner(synthetic({'1,1':'R','2,1':' ','3,1':' ','1,2':'X','2,2':' ','3,2':'M'}));unsupported.step(1);unsupported.step(1,1);expect(unsupported.tile(3,2)).toBe('M');
  });
  it('collects gold, reveals exit and wins only on supported top row',()=>{
   const e=new GoldRunner(synthetic({'1,0':'Z','1,1':'H','1,2':'R','2,2':'N'}));e.put(1,2,'H');ticks(e,10,1);expect(e.remaining).toBe(0);expect(e.tile(1,0)).toBe('H');expect(e.status).not.toBe('won');ticks(e,10,2);ticks(e,35,3);expect(e.status).toBe('won');
