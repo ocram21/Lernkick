@@ -1,6 +1,6 @@
 # Gold Runner: Umsetzung und Prüfstand
 
-Gold Runner ist das fünfte Spiel in Games. Eigenständiges, unverkleinertes HTML/JS-Modul unter `public/games/gold-runner/`, ohne Laufzeit-Abhängigkeiten. React öffnet es als iframe und tauscht ausschließlich Levelauswahl, Abschlussliste, Farben und Zurück-Navigation aus. Alle 100 Level sind frei anwählbar. Kein zusätzliches Punktesystem, keine Leben und kein Zeitlimit. Gelöste Level und zuletzt gewähltes Level werden im vorhandenen Geräteprofil gespeichert; ein verlassener Versuch beginnt erneut. Bestehende Spielstände und Datenformat 7 bleiben erhalten.
+Gold Runner ist ein Spiel in Games. Eigenständiges, unverkleinertes HTML/JS-Modul unter `public/games/gold-runner/`, ohne Laufzeit-Abhängigkeiten. React öffnet es als iframe und tauscht ausschließlich Spielstand und Zurück-Navigation aus. Die 100 Level werden nacheinander freigeschaltet. Kein zusätzliches Punktesystem, keine Leben und kein Zeitlimit. Gelöste Level und zuletzt gewähltes Level werden im vorhandenen Geräteprofil gespeichert; ein verlassener Versuch beginnt erneut. Bestehende Spielstände und Datenformat 7 bleiben erhalten.
 
 ## Originaldaten und Auswahl
 
@@ -33,7 +33,7 @@ Die Trennung erfolgt als eigenständig startbares Spiel mit schmalem Nachrichten
 
 ## Qualitätssicherung und offene Nachweise
 
-Automatisiert geprüft werden Datenidentität sämtlicher 100 Level, Anzahl und erlaubte Zeichen, Spielfeldgrenzen, Originalregeln/Dig-Einstellungen, Goldzahl, notwendige geometrische Verbindung der Goldfelder bei optimistisch als durchlässig angenommenen grabbaren Ziegeln (kein Weg-/Zeitnachweis), freischaltbare Ausgänge, Regeln für Gegner, Graben/Schließen, Fallen/Seile/Leitern, Brücken über gefangene Gegner, Goldübergabe, Tod/Wiedererscheinen, Kollisionsschutz und Abschluss. Dazu Browserprüfungen für Touch, Tastatur, Pause, Auswahl, Übergang zum nächsten Level, Profilpersistenz, Wechsel zu anderen Games und Offline-Start.
+Automatisiert geprüft werden Datenidentität sämtlicher 100 Level, Anzahl und erlaubte Zeichen, Spielfeldgrenzen, Originalregeln/Dig-Einstellungen, Goldzahl, notwendige geometrische Verbindung der Goldfelder bei optimistisch als durchlässig angenommenen grabbaren Ziegeln (kein Weg-/Zeitnachweis), freischaltbare Ausgänge, Regeln für Gegner, Graben/Schließen, Fallen/Seile/Leitern, Brücken über gefangene Gegner, Goldübergabe, Tod/Wiedererscheinen, Kollisionsschutz und Abschluss. Dazu Browserprüfungen für Touch, Tastatur, Pause, Freischaltung, Übergang zum nächsten Level, Profilpersistenz, Wechsel zu anderen Games und Offline-Start.
 
 **Vollständig gelöst: Level 1**, im Unit-Test und durch echte Tastatureingaben im Browser, einschließlich automatischem Wechsel zu Level 2. **Nicht vollständig durchgespielt: Level 2–100**. Strukturelle Prüfungen, zufällige Simulationsläufe und vorhandene KDE-Lösungen beweisen nicht die Lösbarkeit im Browser. Besonders Championship-Level mit Gegnerbrücken, Fallgraben und engem Timing müssen noch vollständig unter realen Spielbedingungen gelöst werden. Ein solcher Nachweis wird ausdrücklich nicht behauptet. Die Originalhinweise sind in den beigelegten Quelldateien verfügbar, ohne die Spieloberfläche mit langen Texten zu überladen.
 

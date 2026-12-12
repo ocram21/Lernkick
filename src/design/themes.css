@@ -77,3 +77,11 @@
 :root[data-design] .app-shell button.home-status:not(.wordmark):not(.practice-switch):not(.capital-target){background-image:var(--housing-material);background-size:380px;background-blend-mode:soft-light}
 .settings-page .settings-backup>summary{min-height:44px;display:flex;align-items:center;font-size:17px;font-weight:700;cursor:pointer}.settings-page .settings-backup>summary::before{content:'▸';margin-right:7px}.settings-page .settings-backup[open]>summary::before{content:'▾'}
 :root[data-design] .app-shell button.difficulty-lamp:not(.wordmark):not(.practice-switch):not(.capital-target){background-color:var(--surface);background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply;color:var(--surface-ink)}
+
+/* Spielfelder bleiben unabhängig von der Gehäusefarbe gut lesbar. */
+:root[data-design] .app-shell .country-map .map-label,:root[data-design] .app-shell .country-map .inset-name{fill:#fff;stroke:#202820;stroke-width:4;paint-order:stroke;stroke-linejoin:round}
+:root[data-design] .app-shell .capital-view .capital-row>strong{color:var(--surface-ink);font-weight:700}
+:root[data-design] .app-shell .country-chip{background:#242923;color:#fff4db;background-image:none}
+:root[data-design] .app-shell .puzzle-board:not(.picture-puzzle) button{background:#f1e7d0;color:#242820;background-image:none;border-color:#514b3d}
+:root[data-design] .app-shell .puzzle-board.picture-puzzle button{background-color:transparent;background-blend-mode:normal;filter:none}
+:root[data-design] .app-shell .puzzle-preview img{filter:none;opacity:1;mix-blend-mode:normal}
