@@ -4,3 +4,5 @@
 @media(max-height:350px) and (min-width:600px){main{display:grid;grid-template-columns:minmax(0,1fr) 285px;grid-template-rows:auto 1fr auto;gap:5px 12px}.stage{grid-column:1;grid-row:1/3;height:100%}#status{grid-column:1;grid-row:3}.toolbar{grid-column:2;grid-row:1;flex-wrap:wrap}.controls{grid-column:2;grid-row:2;gap:8px}.help{grid-column:2;grid-row:3}}
 
 .icon-definitions{position:absolute;width:0;height:0;overflow:hidden}.icon{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}.controls>button .icon{width:30px;height:30px}
+
+button,select{color:var(--buttonInk,var(--ink));background-image:var(--keycap-material,none);background-size:100% 100%;background-blend-mode:multiply}

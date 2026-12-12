@@ -1,3 +1,4 @@
+import {applyDesign} from '../design/themes';
 import {useEffect,useRef,useState,type ReactNode} from 'react';
 import {Check,Delete,Zap} from 'lucide-react';
 import {openDB} from 'idb';
@@ -8,7 +9,7 @@ export function AccessGate({children}:{children:ReactNode}){
  useEffect(()=>{
   let live=true;
   const database=openDB('lernkick',1,{upgrade(db){if(!db.objectStoreNames.contains('user'))db.createObjectStore('user');}});
-  void database.then(async db=>{try{const data=await db.get('user','data');if(live)document.documentElement.dataset.pink=String(data?.settings?.pink===true);}finally{db.close();}}).catch(()=>{}).finally(()=>{if(live)setReady(true);});
+  void database.then(async db=>{try{const data=await db.get('user','data');if(live)applyDesign(data?.settings??{});}finally{db.close();}}).catch(()=>{}).finally(()=>{if(live)setReady(true);});
   // Cache the gate as well, even before the first successful entry. Prompt updates stay prompt updates.
   if(import.meta.env.PROD&&'serviceWorker'in navigator)void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`,{scope:import.meta.env.BASE_URL}).catch(()=>{});
   return()=>{live=false;};

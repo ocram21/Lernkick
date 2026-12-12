@@ -11,7 +11,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Warum ist 7 · 0 gleich null, aber 7 : 0 nicht erlaubt?",
-    "back": "Null Gruppen ergeben nichts. Durch null lässt sich eine Zahl nicht sinnvoll gleichmäßig teilen."
+    "back": "Siebenmal null ergibt null. Bei 7 : 0 gibt es keine passende Zahl als Ergebnis: Keine Zahl ergibt mit null multipliziert wieder 7."
   },
   {
     "id": "standard.expansion.arithmetic.003",
@@ -25,7 +25,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Wie prüfst du das Ergebnis 83 − 29 = 54?",
-    "back": "Rechne 54 + 29 = 83. Addition und Subtraktion sind Umkehroperationen."
+    "back": "Rechne rückwärts: 54 + 29 = 83. Mit der Addition kannst du die Subtraktion überprüfen."
   },
   {
     "id": "standard.expansion.arithmetic.005",
@@ -38,7 +38,7 @@
     "id": "standard.expansion.arithmetic.006",
     "subject": "math",
     "rubric": "arithmetic",
-    "front": "Wie hilft das Verteilen bei 7 · 12?",
+    "front": "Wie hilft dir das Zerlegen bei 7 · 12?",
     "back": "7 · (10 + 2) = 70 + 14 = 84. Multipliziere beide Teile und addiere."
   },
   {
@@ -67,7 +67,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Wie rechnest du 24 : 6 · 2 richtig aus?",
-    "back": "Gleichrangige Rechenarten von links nach rechts: 24 : 6 = 4; 4 · 2 = 8."
+    "back": "Mal und Geteilt sind gleichrangig. Rechne von links nach rechts: 24 : 6 = 4, dann 4 · 2 = 8."
   },
   {
     "id": "standard.expansion.arithmetic.011",
@@ -109,7 +109,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Wie unterscheidest du einen Teiler von einem Vielfachen?",
-    "back": "Ein Teiler teilt eine Zahl ohne Rest. Ein Vielfaches entsteht durch Multiplikation, etwa 18 als Vielfaches von 6."
+    "back": "Ein Teiler teilt eine Zahl ohne Rest. Ein Vielfaches erhältst du beim Malnehmen: 3 · 6 = 18, also ist 18 ein Vielfaches von 6."
   },
   {
     "id": "standard.expansion.arithmetic.017",
@@ -137,7 +137,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Drei Hefte kosten je 2 Euro, ein Stift 1,50 Euro. Wie bestimmst du den Gesamtpreis?",
-    "back": "3 · 2 Euro + 1,50 Euro = 7,50 Euro. Erst die gleichen Einzelpreise zusammenfassen, dann den Stift addieren."
+    "back": "3 · 2 Euro + 1,50 Euro = 7,50 Euro. Rechne zuerst den Preis der drei Hefte aus und addiere dann den Preis des Stifts."
   },
   {
     "id": "standard.expansion.fractions.001",
@@ -151,7 +151,7 @@
     "subject": "math",
     "rubric": "fractions",
     "front": "Was bedeutet 3/5 einer Strecke?",
-    "back": "Die ganze Strecke wird in fünf gleiche Teile geteilt; drei dieser Teile werden betrachtet."
+    "back": "Teile die ganze Strecke in fünf gleich lange Abschnitte. Drei davon sind 3/5 der Strecke."
   },
   {
     "id": "standard.expansion.fractions.003",
@@ -179,7 +179,7 @@
     "subject": "math",
     "rubric": "fractions",
     "front": "Warum sind 1/2 und 2/4 gleich viel?",
-    "back": "Beide beschreiben dieselbe Hälfte. Beim Vierteilen bestehen jeweils zwei kleinere Teile zusammen aus einem Halbteil."
+    "back": "Beide Brüche beschreiben dieselbe Hälfte. Wenn du eine Hälfte noch einmal in zwei gleiche Teile teilst, sind das zwei Viertel."
   },
   {
     "id": "standard.expansion.fractions.007",
@@ -234,8 +234,8 @@
     "id": "standard.expansion.fractions.014",
     "subject": "math",
     "rubric": "fractions",
-    "front": "Wie berechnest du 3 · 2/5 und deutest das Ergebnis?",
-    "back": "Drei Gruppen von zwei Fünfteln ergeben 6/5, also 1 1/5."
+    "front": "Wie viel ist 3 · 2/5? Was bedeutet das Ergebnis?",
+    "back": "Dreimal zwei Fünftel sind sechs Fünftel: 3 · 2/5 = 6/5 = 1 1/5."
   },
   {
     "id": "standard.expansion.fractions.015",
@@ -311,7 +311,7 @@
     "id": "standard.expansion.fractions.025",
     "subject": "math",
     "rubric": "fractions",
-    "front": "Wie rechnest du 4,8 : 0,6 ohne einen Dezimaldivisor?",
+    "front": "Wie rechnest du 4,8 : 0,6, ohne durch eine Kommazahl zu teilen?",
     "back": "Multipliziere beide Zahlen mit 10: 48 : 6 = 8. Der Quotient bleibt gleich."
   },
   {
@@ -360,14 +360,14 @@
     "id": "standard.expansion.percent.006",
     "subject": "math",
     "rubric": "percent",
-    "front": "Wie berechnest du einen Prozentwert allgemein?",
+    "front": "Mit welcher Formel berechnest du den Prozentwert?",
     "back": "Multipliziere den Grundwert mit dem Prozentsatz und teile durch 100: W = G · p/100."
   },
   {
     "id": "standard.expansion.percent.007",
     "subject": "math",
     "rubric": "percent",
-    "front": "12 von 40 Ausbildungsplätzen sind besetzt. Wie hoch ist der besetzte Anteil?",
+    "front": "12 von 40 Ausbildungsplätzen sind besetzt. Wie viel Prozent sind das?",
     "back": "12/40 · 100 % = 30 %. Der Grundwert sind alle 40 Plätze."
   },
   {
@@ -410,14 +410,14 @@
     "subject": "math",
     "rubric": "percent",
     "front": "Was unterscheidet Prozent von Prozentpunkten?",
-    "back": "Prozent beschreibt ein Verhältnis. Ein Anstieg von 20 % auf 30 % beträgt 10 Prozentpunkte, relativ aber 50 %."
+    "back": "Von 20 % auf 30 % sind es 10 Prozentpunkte mehr. Verglichen mit den ursprünglichen 20 % ist der Anteil aber um 50 % gestiegen. Prozent und Prozentpunkte beschreiben also unterschiedliche Vergleiche."
   },
   {
     "id": "standard.expansion.percent.014",
     "subject": "math",
     "rubric": "percent",
-    "front": "Kann ein Anteil mehr als 100 % betragen? Erkläre ein Beispiel.",
-    "back": "Ja, wenn eine Vergleichsgröße übertroffen wird. 150 % einer früheren Menge ist das Eineinhalbfache dieser Menge."
+    "front": "Kann eine Prozentangabe größer als 100 % sein? Nenne ein Beispiel.",
+    "back": "Ja. 150 % einer früheren Menge sind eineinhalbmal so viel wie diese Menge. Die frühere Menge ist dabei der Vergleichswert von 100 %."
   },
   {
     "id": "standard.expansion.percent.015",
@@ -451,15 +451,15 @@
     "id": "standard.expansion.percent.019",
     "subject": "math",
     "rubric": "percent",
-    "front": "Wie berechnest du Jahreszinsen bei festem Zinssatz ohne weitere Buchungen?",
+    "front": "Wie berechnest du die Zinsen für ein Jahr, wenn Geldbetrag und Zinssatz gleich bleiben?",
     "back": "Z = K · p/100. Bei 1000 Euro und 3 % pro Jahr sind es 30 Euro vor möglichen Abzügen."
   },
   {
     "id": "standard.expansion.percent.020",
     "subject": "math",
     "rubric": "percent",
-    "front": "Wie berechnest du für ein halbes Jahr einfache Zinsen bei 3 % auf 1000 Euro?",
-    "back": "Die Hälfte der Jahreszinsen: 1000 · 0,03 · 1/2 = 15 Euro. Vorausgesetzt sind gleichmäßige einfache Zinsen."
+    "front": "1000 Euro werden mit 3 % pro Jahr verzinst. Wie hoch sind die einfachen Zinsen für ein halbes Jahr?",
+    "back": "1000 · 0,03 · 1/2 = 15 Euro. Für ein halbes Jahr erhältst du die Hälfte der Jahreszinsen. Dabei bleiben Geldbetrag und Zinssatz unverändert; Zinseszinsen werden nicht berücksichtigt."
   },
   {
     "id": "standard.expansion.percent.021",
@@ -564,7 +564,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Warum brauchst du beim Parallelogramm die senkrechte Höhe statt der schrägen Seite?",
-    "back": "Die Fläche ist Grundseite mal zugehörige Höhe. Nur der senkrechte Abstand beschreibt die Breite eines flächengleichen Rechtecks."
+    "back": "Die Fläche berechnest du mit Grundseite mal Höhe. Die Höhe misst den senkrechten Abstand zwischen den parallelen Seiten. Die schräge Seite ist dafür nicht geeignet."
   },
   {
     "id": "standard.expansion.geometry.011",
@@ -591,7 +591,7 @@
     "id": "standard.expansion.geometry.014",
     "subject": "math",
     "rubric": "geometry",
-    "front": "Warum verdoppelt ein doppelter Radius nicht nur die Kreisfläche?",
+    "front": "Wie verändert sich die Kreisfläche, wenn du den Radius verdoppelst?",
     "back": "Die Fläche hängt von r² ab. Bei doppeltem Radius wird die Fläche viermal so groß."
   },
   {
@@ -661,7 +661,7 @@
     "id": "standard.expansion.geometry.024",
     "subject": "math",
     "rubric": "geometry",
-    "front": "Warum unterscheidest du beim Teppichkauf Fläche und Randlänge?",
+    "front": "Warum brauchst du beim Teppichkauf die Fläche und für die Abschlussleiste den Umfang?",
     "back": "Teppich wird für die Fläche in m² benötigt, eine Abschlussleiste für den Rand in Metern. Es sind verschiedene Größen."
   },
   {
@@ -669,7 +669,7 @@
     "subject": "math",
     "rubric": "units",
     "front": "Wie hängen Kilometer, Meter und Millimeter zusammen?",
-    "back": "1 km = 1000 m und 1 m = 1000 mm. Die Umrechnungsfaktoren beziehen sich jeweils auf die benachbarten genannten Einheiten."
+    "back": "1 km = 1000 m. Außerdem gilt: 1 m = 1000 mm."
   },
   {
     "id": "standard.expansion.units.002",
@@ -802,7 +802,7 @@
     "subject": "math",
     "rubric": "units",
     "front": "Bei 18 °C sinkt die Temperatur um 25 Grad. Welche Temperatur wird erreicht?",
-    "back": "Die neue Temperatur nach einem Absinken um 25 Grad ist −7 °C. Der Unterschied zweier Temperaturen kann über null hinweggehen."
+    "back": "18 − 25 = −7. Die neue Temperatur beträgt −7 °C und liegt damit unter null."
   },
   {
     "id": "standard.expansion.units.021",
@@ -1012,14 +1012,14 @@
     "subject": "math",
     "rubric": "data",
     "front": "Was bedeutet eine Wahrscheinlichkeit von null beziehungsweise eins?",
-    "back": "Null steht für ein unmögliches, eins für ein sicheres Ereignis im betrachteten endlichen Modell."
+    "back": "In einem Modell mit endlich vielen möglichen Ergebnissen gilt: Eine Wahrscheinlichkeit von 0 bedeutet unmöglich, eine Wahrscheinlichkeit von 1 bedeutet sicher."
   },
   {
     "id": "standard.expansion.data.023",
     "subject": "math",
     "rubric": "data",
     "front": "Wie bestimmst du die Wahrscheinlichkeit eines Gegenereignisses?",
-    "back": "Ziehe die Ereigniswahrscheinlichkeit von 1 ab. Bei 30 % Regenwahrscheinlichkeit bleiben 70 % für keinen Regen im Modell."
+    "back": "Ziehe die Wahrscheinlichkeit des Ereignisses von 1 ab. Bei einer Regenwahrscheinlichkeit von 30 % liegt die Wahrscheinlichkeit für keinen Regen bei 70 %."
   },
   {
     "id": "standard.expansion.data.024",
@@ -1095,7 +1095,7 @@
     "id": "standard.expansion.word-types.007",
     "subject": "german",
     "rubric": "word-types",
-    "front": "Was bedeutet ein Verb zu konjugieren?",
+    "front": "Was bedeutet es, ein Verb zu konjugieren?",
     "back": "Seine Form wird unter anderem an Person und Zahl angepasst: ich lerne, du lernst, wir lernen."
   },
   {
@@ -1179,14 +1179,14 @@
     "id": "standard.expansion.word-types.019",
     "subject": "german",
     "rubric": "word-types",
-    "front": "Welche Wortart ist „heute“ und was leistet sie?",
+    "front": "Welche Wortart ist „heute“? Was gibt das Wort an?",
     "back": "Ein Adverb. Es ist unveränderlich und macht hier eine Zeitangabe."
   },
   {
     "id": "standard.expansion.word-types.020",
     "subject": "german",
     "rubric": "word-types",
-    "front": "Wie unterscheiden sich „und“ und „aber“ in ihrer Verknüpfung?",
+    "front": "Was ist der Unterschied zwischen den Bindewörtern „und“ und „aber“?",
     "back": "„Und“ fügt etwas hinzu. „Aber“ stellt einen Gegensatz oder eine Einschränkung her."
   },
   {
@@ -1200,7 +1200,7 @@
     "id": "standard.expansion.word-types.022",
     "subject": "german",
     "rubric": "word-types",
-    "front": "Was bezeichnet ein Zahlwort und welche zwei Arten kannst du nennen?",
+    "front": "Was ist ein Zahlwort? Nenne zwei Arten.",
     "back": "Es nennt etwa eine Anzahl oder Reihenfolge: „drei“ ist eine Grundzahl, „dritte“ eine Ordnungszahl."
   },
   {
@@ -1340,7 +1340,7 @@
     "id": "standard.expansion.syntax.019",
     "subject": "german",
     "rubric": "syntax",
-    "front": "Wie drückst du einen Gegensatz trotz eines Hindernisses mit „obwohl“ aus?",
+    "front": "Wie verbindest du „Es regnet“ und „Wir gehen spazieren“ mit „obwohl“?",
     "back": "„Obwohl es regnet, gehen wir spazieren.“ Der Regen verhindert das Spazierengehen hier nicht."
   },
   {
@@ -1362,7 +1362,7 @@
     "subject": "german",
     "rubric": "syntax",
     "front": "Wie vermeidest du den unklaren Bezug in „Mia sagt Lea, dass sie gewonnen hat“?",
-    "back": "Nenne die Gewinnerin ausdrücklich, etwa: „Mia berichtet Lea von Mias Sieg.“ Das Pronomen allein lässt den Bezug offen."
+    "back": "Nenne ausdrücklich, wer gewonnen hat. Wenn Mia die Gewinnerin ist: „Mia hat gewonnen und erzählt Lea davon.“ Das Wort „sie“ allein lässt offen, wer gemeint ist."
   },
   {
     "id": "standard.expansion.syntax.023",
@@ -1397,7 +1397,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Wann schreibst du nach kurzem betontem Vokal ck oder tz?",
-    "back": "Statt kk oder zz meist ck beziehungsweise tz: „packen“, „sitzen“. Die Regel betrifft diese Laut-Buchstaben-Verbindungen."
+    "back": "Nach einem kurzen betonten Vokal schreibst du statt kk oder zz meist ck oder tz, zum Beispiel „packen“ und „sitzen“."
   },
   {
     "id": "standard.expansion.spelling.005",
@@ -1410,7 +1410,7 @@
     "id": "standard.expansion.spelling.006",
     "subject": "german",
     "rubric": "spelling",
-    "front": "Warum ist „viel“ nicht nach der Regel für den f-Laut vorhersagbar?",
+    "front": "Warum musst du dir die Schreibung von „viel“ merken?",
     "back": "Der f-Laut kann verschieden geschrieben werden. „Viel“ mit v ist ein Merkwort; ein Wörterbuch hilft bei Unsicherheit."
   },
   {
@@ -1473,7 +1473,7 @@
     "id": "standard.expansion.spelling.015",
     "subject": "german",
     "rubric": "spelling",
-    "front": "Wie schreibst du einen Aussagesatz als wörtliche Rede mit vorangestelltem Begleitsatz?",
+    "front": "Wie setzt du die Satzzeichen, wenn nach „Mara sagt“ eine wörtliche Aussage folgt?",
     "back": "Mara sagt: „Ich komme morgen.“ Der Begleitsatz endet mit Doppelpunkt; die Rede steht in Anführungszeichen."
   },
   {
@@ -1536,21 +1536,21 @@
     "id": "standard.expansion.spelling.024",
     "subject": "german",
     "rubric": "spelling",
-    "front": "Wie trennst du „Fens-ter“ am Zeilenende und warum nicht mitten in jedem Laut?",
-    "back": "Die Worttrennung folgt festgelegten Silbenregeln. Konsonantenverbindungen werden nicht beliebig zerrissen; „Fens-ter“ ist zulässig."
+    "front": "Wie trennst du „Fenster“ am Zeilenende?",
+    "back": "Die richtige Trennung ist „Fens-ter“. Wörter werden nach festen Regeln getrennt. Du darfst sie nicht an jeder beliebigen Stelle auseinanderreißen."
   },
   {
     "id": "standard.expansion.spelling.025",
     "subject": "german",
     "rubric": "spelling",
     "front": "Warum setzt du bei „Das Auto ist neu“ kein Apostroph?",
-    "back": "Es liegt weder eine Auslassung noch ein entsprechender Eigenname im Genitiv vor. Ein Apostroph ist hier unnötig."
+    "back": "In diesem Satz wird nichts ausgelassen, und es gibt keinen Namen in einer Genitivform. Deshalb brauchst du hier keinen Apostroph."
   },
   {
     "id": "standard.expansion.spelling.026",
     "subject": "german",
     "rubric": "spelling",
-    "front": "Wie schreibst du eine Frage mit indirektem Fragesatz: „Ich weiß nicht wann der Bus kommt“?",
+    "front": "Wo setzt du die Satzzeichen in „Ich weiß nicht wann der Bus kommt“?",
     "back": "„Ich weiß nicht, wann der Bus kommt.“ Der abhängige Fragesatz wird mit Komma abgegrenzt; der Gesamtsatz endet hier mit einem Punkt."
   },
   {
@@ -1599,8 +1599,8 @@
     "id": "standard.expansion.tenses.006",
     "subject": "german",
     "rubric": "tenses",
-    "front": "Warum heißt es „Er hat geschlafen“ und nicht immer „ist“ bei vergangenen Handlungen?",
-    "back": "Die Wahl des Hilfsverbs hängt vom Verb und seiner Verwendung ab. „Schlafen“ bildet das Perfekt mit „haben“."
+    "front": "Warum bildet „schlafen“ das Perfekt mit „haben“?",
+    "back": "Welches Hilfsverb du brauchst, hängt vom Verb und seiner Verwendung ab. Bei „schlafen“ verwendest du „haben“: „Er hat geschlafen.“"
   },
   {
     "id": "standard.expansion.tenses.007",
@@ -1656,7 +1656,7 @@
     "subject": "german",
     "rubric": "tenses",
     "front": "Warum beschreibt „Morgen beginnt mein Praktikum“ trotz Präsens die Zukunft?",
-    "back": "Das Zeitwort „morgen“ und der Zusammenhang zeigen die Zukunft. Zeitform und tatsächliche Zeit müssen nicht übereinstimmen."
+    "back": "Das Wort „morgen“ und der Zusammenhang zeigen, dass etwas erst noch passiert. Auch mit dem Präsens kannst du also über die Zukunft sprechen."
   },
   {
     "id": "standard.expansion.tenses.015",
@@ -1684,14 +1684,14 @@
     "subject": "german",
     "rubric": "tenses",
     "front": "Welche Zeitform steht in einer üblichen Inhaltsangabe?",
-    "back": "Meist Präsens: „Die Figur verlässt das Haus.“ Vergangenes innerhalb der Handlung kann zusätzlich als vorzeitig markiert werden."
+    "back": "Meist das Präsens, zum Beispiel „Die Figur verlässt das Haus“. Wenn etwas innerhalb der Handlung schon vorher geschehen ist, kannst du das mit einer passenden Vergangenheitsform deutlich machen."
   },
   {
     "id": "standard.expansion.tenses.019",
     "subject": "german",
     "rubric": "tenses",
     "front": "Was ist Futur II und wie wird es gebildet?",
-    "back": "Werden plus Partizip II plus haben oder sein: „Ich werde die Aufgabe gelöst haben.“ Es kann künftig Abgeschlossenes ausdrücken."
+    "back": "Du bildest es mit werden, dem Partizip II und haben oder sein: „Ich werde die Aufgabe gelöst haben.“ Es kann ausdrücken, dass etwas zu einem zukünftigen Zeitpunkt schon abgeschlossen sein wird."
   },
   {
     "id": "standard.expansion.tenses.020",
@@ -1719,7 +1719,7 @@
     "subject": "german",
     "rubric": "tenses",
     "front": "Wie formulierst du eine klare zeitliche Reihenfolge mit „bevor“?",
-    "back": "„Ich hatte die Maschine ausgeschaltet, bevor ich sie reinigte.“ Die erste Handlung ist vorzeitig und wird so kenntlich gemacht."
+    "back": "Zum Beispiel: „Ich hatte die Maschine ausgeschaltet, bevor ich sie reinigte.“ Das Ausschalten geschah zuerst. Das zeigt hier das Plusquamperfekt."
   },
   {
     "id": "standard.expansion.tenses.024",
@@ -1732,7 +1732,7 @@
     "id": "standard.expansion.tenses.025",
     "subject": "german",
     "rubric": "tenses",
-    "front": "Wie korrigierst du einen unbegründeten Zeitwechsel in einem vergangenen Bericht?",
+    "front": "Wie vermeidest du unbeabsichtigte Zeitwechsel in einem Bericht über Vergangenes?",
     "back": "Halte die gewählte Erzählzeit ein und wechsle nur für erkennbare zeitliche Beziehungen. Aus „Gestern kam er und geht“ wird etwa „kam er und ging“."
   },
   {
@@ -1761,7 +1761,7 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Was bedeutet es, etwas aus einem Text zu erschließen?",
-    "back": "Eine nicht ausdrücklich genannte Information aus Textstellen und Zusammenhängen begründet abzuleiten. Eine bloße Vermutung reicht nicht."
+    "back": "Du findest eine Information, die nicht direkt im Text steht, aber aus Textstellen und Zusammenhängen folgt. Du musst deine Schlussfolgerung mit dem Text begründen können."
   },
   {
     "id": "standard.expansion.texts.005",
@@ -1824,7 +1824,7 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Was gehört in eine sachliche Bewerbung per E-Mail?",
-    "back": "Passender Betreff, höfliche Anrede, Anliegen, relevante Angaben, Gruß und Name. Erwähnte Anhänge sollten tatsächlich beigefügt sein."
+    "back": "Ein passender Betreff, eine höfliche Anrede, dein Anliegen und die wichtigen Angaben. Am Ende stehen Gruß und Name. Wenn du Anhänge erwähnst, musst du sie auch beifügen."
   },
   {
     "id": "standard.expansion.texts.014",
@@ -1838,13 +1838,13 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Wie formulierst du eine sachliche Beschwerde?",
-    "back": "Beschreibe den überprüfbaren Vorfall, nenne relevante Daten und eine angemessene gewünschte Lösung. Vermeide Beleidigungen und unbelegte Vorwürfe."
+    "back": "Beschreibe genau, was passiert ist, und nenne wichtige Daten. Schreibe auch, welche angemessene Lösung du dir wünschst. Verzichte auf Beleidigungen und Vorwürfe, die du nicht belegen kannst."
   },
   {
     "id": "standard.expansion.texts.016",
     "subject": "german",
     "rubric": "texts",
-    "front": "Warum braucht eine Zusammenfassung Abstand zur eigenen Meinung?",
+    "front": "Warum gehört deine eigene Meinung nicht in eine sachliche Zusammenfassung?",
     "back": "Sie soll die Kernaussagen des Ausgangstextes wiedergeben. Persönliche Bewertungen würden die Darstellung verändern und müssen getrennt werden."
   },
   {
@@ -1887,13 +1887,13 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Wie überarbeitest du einen Entwurf zuerst inhaltlich?",
-    "back": "Prüfe Ziel, Vollständigkeit, Reihenfolge und verständliche Begründungen. Erst danach lohnt die genaue sprachliche und orthografische Korrektur."
+    "back": "Prüfe zuerst: Ist das Ziel klar? Fehlen wichtige Informationen? Stimmt die Reihenfolge? Sind die Begründungen verständlich? Kontrolliere danach Sprache, Rechtschreibung und Satzzeichen."
   },
   {
     "id": "standard.expansion.soc-family.001",
     "subject": "social",
     "rubric": "soc-family",
-    "front": "Was unterscheidet eine vereinbarte Regel von einer bloßen Gewohnheit im Haushalt?",
+    "front": "Was ist der Unterschied zwischen einer vereinbarten Regel und einer Gewohnheit im Haushalt?",
     "back": "Eine Regel benennt, was gemeinsam gelten soll. Eine Gewohnheit entsteht durch Wiederholung, ohne dass alle ihr ausdrücklich zugestimmt haben müssen."
   },
   {
@@ -1929,7 +1929,7 @@
     "subject": "social",
     "rubric": "soc-family",
     "front": "Warum sollte eine Familienaufgabe nicht allein nach dem Geschlecht verteilt werden?",
-    "back": "Fähigkeiten, Zeit und Belastung unterscheiden sich individuell. Eine faire Absprache ersetzt pauschale Erwartungen an Frauen oder Männer."
+    "back": "Wer welche Aufgabe übernehmen kann, hängt zum Beispiel von Zeit, Fähigkeiten und Belastung ab. Das ist bei jedem Menschen anders. Sprecht die Verteilung deshalb fair ab, statt sie am Geschlecht festzumachen."
   },
   {
     "id": "standard.expansion.soc-family.007",
@@ -1963,7 +1963,7 @@
     "id": "standard.expansion.soc-family.011",
     "subject": "social",
     "rubric": "soc-family",
-    "front": "Wie unterscheiden sich Gleichbehandlung und ein Ausgleich von Hindernissen?",
+    "front": "Warum reicht es nicht immer, für alle dieselbe Regel aufzustellen?",
     "back": "Die gleiche Regel hilft nicht immer allen gleich. Ein barrierefreier Zugang kann nötig sein, damit Menschen tatsächlich dieselbe Chance zur Teilnahme haben."
   },
   {
@@ -1985,7 +1985,7 @@
     "subject": "social",
     "rubric": "soc-leisure",
     "front": "Was unterscheidet Genuss, riskanten Konsum und Abhängigkeit?",
-    "back": "Nicht jeder Konsum ist abhängig. Steigende Risiken und besonders Kontrollverlust oder Weiterkonsum trotz Schäden erfordern Aufmerksamkeit und fachliche Abklärung."
+    "back": "Nicht jeder Konsum bedeutet Abhängigkeit. Riskant wird es zum Beispiel, wenn Schäden zunehmen. Kontrollverlust oder Weiterkonsum trotz Schäden können Warnzeichen sein und sollten fachlich abgeklärt werden."
   },
   {
     "id": "standard.expansion.soc-leisure.002",
@@ -2040,7 +2040,7 @@
     "id": "standard.expansion.soc-leisure.009",
     "subject": "social",
     "rubric": "soc-leisure",
-    "front": "Warum kann Werbung Risiken eines Produkts unterschätzen lassen?",
+    "front": "Warum können Produkte in der Werbung ungefährlicher wirken, als sie sind?",
     "back": "Sie hebt gewünschte Wirkungen und Lebensgefühle hervor. Gesundheitliche Folgen oder Abhängigkeit stehen dabei oft nicht im Mittelpunkt."
   },
   {
@@ -2082,8 +2082,8 @@
     "id": "standard.expansion.soc-leisure.015",
     "subject": "social",
     "rubric": "soc-leisure",
-    "front": "Warum gleicht eine neue Glücksspieleinzahlung frühere Verluste nicht zuverlässig aus?",
-    "back": "Der Ausgang bleibt unsicher. Hinterherjagen nach Verlusten kann Schulden vergrößern; vergangene Verluste sichern keinen künftigen Gewinn."
+    "front": "Warum kannst du beim Glücksspiel nicht sicher sein, frühere Verluste zurückzugewinnen?",
+    "back": "Der nächste Spielausgang bleibt unsicher. Wenn du weiter Geld einzahlst, um Verluste zurückzuholen, können die Schulden noch wachsen. Frühere Verluste machen einen späteren Gewinn nicht wahrscheinlicher."
   },
   {
     "id": "standard.expansion.soc-leisure.016",
@@ -2125,14 +2125,14 @@
     "subject": "social",
     "rubric": "soc-leisure",
     "front": "Warum sind Schlaf und Bewegung sinnvolle Bestandteile der Freizeitplanung?",
-    "back": "Sie unterstützen Erholung, Aufmerksamkeit und körperliche Gesundheit. Sie sind kein Ersatz für notwendige Behandlung, aber wichtige Alltagsbedingungen."
+    "back": "Schlaf und Bewegung helfen dir, dich zu erholen und aufmerksam zu bleiben. Sie unterstützen auch die körperliche Gesundheit. Eine notwendige Behandlung ersetzen sie nicht."
   },
   {
     "id": "standard.expansion.soc-leisure.022",
     "subject": "social",
     "rubric": "soc-leisure",
     "front": "Wie erkennst du, ob ein Freizeitplan finanziell realistisch ist?",
-    "back": "Vergleiche verfügbare Mittel mit Eintritt, Fahrt, Essen und weiteren Kosten. Plane nur Geld ein, das nach notwendigen Ausgaben übrig bleibt."
+    "back": "Rechne Eintritt, Fahrt, Essen und weitere Kosten zusammen. Vergleiche die Summe mit dem Geld, das nach deinen notwendigen Ausgaben übrig bleibt."
   },
   {
     "id": "standard.expansion.soc-media.001",
@@ -2145,7 +2145,7 @@
     "id": "standard.expansion.soc-media.002",
     "subject": "social",
     "rubric": "soc-media",
-    "front": "Was unterscheidet Information von einer Werbebotschaft am Zweck?",
+    "front": "Welches Ziel haben Informationen, und welches Ziel hat Werbung?",
     "back": "Information soll über etwas Auskunft geben. Werbung will etwa Kauf oder Zustimmung fördern; beides kann in einem Beitrag vermischt sein."
   },
   {
@@ -2216,7 +2216,7 @@
     "subject": "social",
     "rubric": "soc-media",
     "front": "Warum hilft das private Browserfenster nicht gegen alle Datenspuren?",
-    "back": "Es reduziert bestimmte lokale Spuren. Webseiten oder Netzbetreiber können trotzdem Verbindungsdaten erhalten; vollständige Anonymität entsteht nicht."
+    "back": "Ein privates Browserfenster speichert manche Spuren auf deinem Gerät nicht dauerhaft. Webseiten und Netzbetreiber können aber trotzdem Verbindungsdaten erhalten. Du bist damit nicht vollständig anonym."
   },
   {
     "id": "standard.expansion.soc-media.013",
@@ -2265,7 +2265,7 @@
     "subject": "social",
     "rubric": "soc-media",
     "front": "Warum sollte eine Korrektur falscher Angaben sichtbar sein?",
-    "back": "Lesende müssen erkennen können, was geändert wurde und warum. Transparente Korrekturen machen Fehler nachvollziehbar."
+    "back": "Wer den Beitrag liest, soll erkennen können, was korrigiert wurde und warum. So lassen sich Fehler und Änderungen nachvollziehen."
   },
   {
     "id": "standard.expansion.soc-elections.001",
@@ -2369,7 +2369,7 @@
     "id": "standard.expansion.bio-metabolism.002",
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Warum fällt Nahrung auch beim Liegen durch die Speiseröhre zum Magen?",
+    "front": "Warum gelangt Nahrung auch im Liegen durch die Speiseröhre zum Magen?",
     "back": "Muskelbewegungen transportieren sie aktiv weiter. Der Transport hängt nicht nur von der Schwerkraft ab."
   },
   {
@@ -2411,8 +2411,8 @@
     "id": "standard.expansion.bio-senses.001",
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Was ist ein Reiz und nenne ein Beispiel für einen geeigneten Sinn?",
-    "back": "Ein Reiz ist eine erfassbare Veränderung, etwa Licht für das Auge oder Schall für das Ohr. Sinneszellen wandeln ihn in Signale um."
+    "front": "Was ist ein Reiz? Nenne ein Beispiel für Auge oder Ohr.",
+    "back": "Ein Reiz ist eine Veränderung, die Sinneszellen erfassen können, zum Beispiel Licht im Auge oder Schall im Ohr. Die Sinneszellen wandeln den Reiz in Signale um."
   },
   {
     "id": "standard.expansion.bio-senses.002",
@@ -2426,7 +2426,7 @@
     "subject": "biology",
     "rubric": "bio-senses",
     "front": "Welche Teile gehören zum zentralen Nervensystem?",
-    "back": "Gehirn und Rückenmark. Sie verarbeiten Informationen und steuern beziehungsweise koordinieren zahlreiche Körperfunktionen."
+    "back": "Dazu gehören Gehirn und Rückenmark. Sie verarbeiten Informationen und stimmen viele Körperfunktionen aufeinander ab."
   },
   {
     "id": "standard.expansion.bio-senses.004",
@@ -2544,8 +2544,8 @@
     "id": "standard.expansion.bio-senses.020",
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Wie unterstützt wiederholtes aktives Abrufen das Lernen?",
-    "back": "Es trainiert das Wiederfinden von Informationen und kann Verbindungen im Gedächtnis festigen. Bloßes Wiederlesen verlangt weniger eigenen Abruf."
+    "front": "Warum hilft es beim Lernen, Antworten selbst aus dem Gedächtnis abzurufen?",
+    "back": "Du übst dabei, gespeicherte Informationen wiederzufinden. Das kann dein Gedächtnis festigen. Beim bloßen Wiederlesen musst du die Informationen nicht selbst abrufen."
   },
   {
     "id": "standard.expansion.bio-cells.001",
@@ -2601,7 +2601,7 @@
     "subject": "biology",
     "rubric": "bio-cells",
     "front": "Warum kann man Viren mit einem üblichen Schul-Lichtmikroskop nicht einzeln erkennen?",
-    "back": "Ihre Abmessungen liegen meist unter dessen Auflösungsgrenze. Eine hohe angegebene Vergrößerung ersetzt keine ausreichende Auflösung."
+    "back": "Viren sind meist kleiner als die Einzelheiten, die ein übliches Schul-Lichtmikroskop noch erkennen lässt. Eine stärkere Vergrößerung allein macht sie deshalb nicht sichtbar."
   },
   {
     "id": "standard.expansion.bio-cells.009",
@@ -2678,7 +2678,7 @@
     "subject": "geography",
     "rubric": "geo-americas",
     "front": "Was beschreibt El Niño im tropischen Pazifik?",
-    "back": "Eine Phase mit ungewöhnlich warmem Oberflächenwasser im zentralen und östlichen äquatorialen Pazifik, verbunden mit veränderten Luftströmungen und Wetterwirkungen."
+    "back": "Bei El Niño ist das Oberflächenwasser im zentralen und östlichen tropischen Pazifik ungewöhnlich warm. Damit verändern sich auch Luftströmungen und das Wetter in betroffenen Regionen."
   },
   {
     "id": "standard.expansion.geo-americas.009",
@@ -2720,7 +2720,7 @@
     "subject": "geography",
     "rubric": "geo-usa",
     "front": "Was bezeichnet ein Binnenmarkt am Beispiel der USA?",
-    "back": "Ein großer Raum, in dem Waren und Leistungen innerhalb eines gemeinsamen staatlichen und wirtschaftlichen Rahmens nachgefragt und angeboten werden."
+    "back": "Ein gemeinsamer Wirtschaftsraum, in dem Waren und Dienstleistungen angeboten und nachgefragt werden. Die USA haben einen großen Binnenmarkt innerhalb ihrer Staatsgrenzen."
   },
   {
     "id": "standard.expansion.geo-usa.004",
@@ -2747,7 +2747,7 @@
     "id": "standard.expansion.geo-usa.007",
     "subject": "geography",
     "rubric": "geo-usa",
-    "front": "Warum liegt Detroit als Beispiel für Strukturwandel nahe?",
+    "front": "Warum ist Detroit ein bekanntes Beispiel für Strukturwandel?",
     "back": "Die Stadt wurde stark durch die Automobilindustrie geprägt. Veränderungen der Produktion und des Wettbewerbs wirkten sich auf Arbeit und Stadtentwicklung aus."
   },
   {
@@ -2762,7 +2762,7 @@
     "subject": "geography",
     "rubric": "geo-usa",
     "front": "Was ist ein Cluster und warum kann es Unternehmen anziehen?",
-    "back": "Eine räumliche Konzentration verbundener Betriebe und Einrichtungen. Nähe erleichtert Kontakte, Wissenstransfer und die Suche nach Fachkräften."
+    "back": "Ein Cluster ist eine Gruppe von verbundenen Betrieben und Einrichtungen an einem Ort. Die räumliche Nähe erleichtert Kontakte, den Austausch von Wissen und die Suche nach Fachkräften."
   },
   {
     "id": "standard.expansion.geo-usa.010",
@@ -2818,7 +2818,7 @@
     "subject": "geography",
     "rubric": "geo-usa",
     "front": "Was ist eine Metropolregion und warum reicht die Stadtgrenze zu ihrer Beschreibung nicht?",
-    "back": "Ein größerer funktional verbundener Stadt- und Umlandraum. Arbeitswege, Versorgung und Wirtschaft überschreiten Verwaltungsgrenzen."
+    "back": "Zu einer Metropolregion gehören eine große Stadt und das mit ihr verbundene Umland. Viele Menschen pendeln über die Stadtgrenze hinweg. Auch Versorgung und Wirtschaft verbinden die Orte miteinander."
   },
   {
     "id": "standard.expansion.geo-usa.018",
@@ -2881,7 +2881,7 @@
     "subject": "geography",
     "rubric": "geo-eu",
     "front": "Welche Aufgabe hat der Gerichtshof der Europäischen Union?",
-    "back": "Er sichert die Wahrung und einheitliche Auslegung des EU-Rechts innerhalb seiner Zuständigkeiten. Er ist nicht der Europäische Gerichtshof für Menschenrechte."
+    "back": "Er prüft in den dafür vorgesehenen Verfahren die Einhaltung des EU-Rechts und sorgt dafür, dass es einheitlich ausgelegt wird. Er ist nicht mit dem Europäischen Gerichtshof für Menschenrechte zu verwechseln."
   },
   {
     "id": "standard.expansion.geo-eu.005",
@@ -2979,7 +2979,7 @@
     "subject": "geography",
     "rubric": "geo-eu",
     "front": "Was bedeutet Subsidiarität an einem lokalen Beispiel?",
-    "back": "Eine Gemeinde kann eine örtliche Angelegenheit selbst regeln, wenn sie sie wirksam lösen kann. Höhere Ebenen sollen nicht ohne guten Grund übernehmen."
+    "back": "Ein Problem soll möglichst auf der Ebene gelöst werden, die nahe an den Betroffenen liegt und es wirksam lösen kann. Eine Gemeinde kann zum Beispiel örtliche Aufgaben selbst regeln. Höhere Ebenen sollen nicht ohne guten Grund übernehmen."
   },
   {
     "id": "standard.expansion.geo-eu.019",
@@ -3021,7 +3021,7 @@
     "subject": "geography",
     "rubric": "geo-germany",
     "front": "Wie können Berufsschulen und Weiterbildung beim regionalen Strukturwandel helfen?",
-    "back": "Sie unterstützen neue Qualifikationen und berufliche Übergänge. Sie ersetzen aber nicht automatisch fehlende Arbeitsplätze oder andere Standortbedingungen."
+    "back": "Menschen können dort neue Kenntnisse und Fähigkeiten für andere Berufe erwerben. Das erleichtert den beruflichen Wechsel. Fehlende Arbeitsplätze oder ungünstige Standortbedingungen werden dadurch allein aber nicht beseitigt."
   },
   {
     "id": "standard.expansion.geo-germany.005",
@@ -3076,7 +3076,7 @@
     "subject": "math",
     "rubric": "arithmetic",
     "front": "Welche Vorzeichenregel gilt beim Multiplizieren zweier negativer Zahlen?",
-    "back": "Das Ergebnis ist positiv. Zum Beispiel gilt (−3) · (−2) = 6; die Regel erhält die bekannten Rechengesetze.",
+    "back": "Minus mal Minus ergibt Plus. Zum Beispiel: (−3) · (−2) = 6. So gelten die Rechengesetze auch für negative Zahlen.",
     "id": "standard.expansion.arithmetic.024"
   },
   {
@@ -3089,8 +3089,8 @@
   {
     "subject": "math",
     "rubric": "arithmetic",
-    "front": "Welche Terme darfst du zu 5x zusammenfassen und welche nicht?",
-    "back": "2x + 3x = 5x, weil gleiche Variablenterme addiert werden. 2x + 3 ist dagegen nicht 5x.",
+    "front": "Warum ergibt 2x + 3x = 5x, aber 2x + 3 nicht?",
+    "back": "2x und 3x enthalten beide x. Du kannst sie deshalb zu 5x zusammenfassen. Die einzelne Zahl 3 enthält kein x und bleibt bei 2x + 3 stehen.",
     "id": "standard.expansion.arithmetic.026"
   },
   {
@@ -3103,8 +3103,8 @@
   {
     "subject": "math",
     "rubric": "arithmetic",
-    "front": "Wie löst du 3x = 21 mit einer zulässigen Umformung?",
-    "back": "Teile beide Seiten durch 3. Es folgt x = 7; die Probe 3 · 7 = 21 bestätigt die Lösung.",
+    "front": "Wie löst du die Gleichung 3x = 21?",
+    "back": "Teile beide Seiten durch 3. So erhältst du x = 7. Prüfe durch Einsetzen: 3 · 7 = 21.",
     "id": "standard.expansion.arithmetic.028"
   },
   {
@@ -3124,8 +3124,8 @@
   {
     "subject": "math",
     "rubric": "arithmetic",
-    "front": "Was zeigt eine Gleichung wie x + 2 = x + 2 über ihre Lösungen?",
-    "back": "Sie ist für jeden zulässigen x-Wert wahr. Es gibt nicht nur eine einzelne Lösung.",
+    "front": "Welche Lösungen hat die Gleichung x + 2 = x + 2?",
+    "back": "Egal, welche erlaubte Zahl du für x einsetzt: Beide Seiten sind gleich. Deshalb ist jede dieser Zahlen eine Lösung.",
     "id": "standard.expansion.arithmetic.031"
   },
   {
@@ -3145,22 +3145,22 @@
   {
     "subject": "math",
     "rubric": "arithmetic",
-    "front": "Wie zerlegst du 60 in Primfaktoren und wozu hilft das?",
-    "back": "60 = 2 · 2 · 3 · 5. Die Zerlegung hilft, Teiler und gemeinsame Faktoren systematisch zu finden.",
+    "front": "Wie zerlegst du 60 in Primfaktoren? Wozu hilft das?",
+    "back": "60 = 2 · 2 · 3 · 5. Mit dieser Zerlegung findest du leichter die Teiler einer Zahl und gemeinsame Faktoren.",
     "id": "standard.expansion.arithmetic.034"
   },
   {
     "subject": "math",
     "rubric": "fractions",
     "front": "Warum darf der Nenner eines Bruchs nicht null sein?",
-    "back": "Ein Bruch bezeichnet eine Division. Eine Division durch null ist in der üblichen Schulmathematik nicht definiert.",
+    "back": "Ein Bruch ist auch eine Geteiltaufgabe. Durch null darfst du nicht teilen. Deshalb darf im Nenner keine null stehen.",
     "id": "standard.expansion.fractions.027"
   },
   {
     "subject": "math",
     "rubric": "fractions",
     "front": "Warum darfst du in (2 + 3)/2 die beiden Zweien nicht einfach wegkürzen?",
-    "back": "Kürzen gilt für gemeinsame Faktoren eines ganzen Zählers und Nenners, nicht für einzelne Summanden. Der Bruch ist 5/2.",
+    "back": "Du darfst nur kürzen, wenn der ganze Zähler und der ganze Nenner denselben Faktor enthalten. Hier steht oben eine Summe: (2 + 3)/2 = 5/2. Einzelne Summanden darfst du nicht wegkürzen.",
     "id": "standard.expansion.fractions.028"
   },
   {
@@ -3173,7 +3173,7 @@
   {
     "subject": "math",
     "rubric": "fractions",
-    "front": "Was ist eine periodische Dezimalzahl und nenne ein einfaches Beispiel?",
+    "front": "Was ist eine periodische Dezimalzahl? Nenne ein Beispiel.",
     "back": "Eine Ziffernfolge wiederholt sich unendlich, etwa 1/3 = 0,333… . Die endliche Anzeige 0,33 ist nur eine Näherung.",
     "id": "standard.expansion.fractions.030"
   },
@@ -3202,7 +3202,7 @@
     "subject": "math",
     "rubric": "fractions",
     "front": "Ein Rezept braucht 3/4 Liter, du kochst die doppelte Menge. Wie bestimmst du den Bedarf?",
-    "back": "2 · 3/4 Liter = 6/4 Liter = 1,5 Liter. Die Rezeptmenge wird mit demselben Faktor vervielfacht.",
+    "back": "2 · 3/4 Liter = 6/4 Liter = 1,5 Liter. Für die doppelte Menge brauchst du von jeder Zutat doppelt so viel.",
     "id": "standard.expansion.fractions.034"
   },
   {
@@ -3251,7 +3251,7 @@
     "subject": "math",
     "rubric": "percent",
     "front": "Wie bestimmst du den Zinssatz aus 20 Euro Jahreszinsen auf 500 Euro Kapital?",
-    "back": "20 : 500 · 100 % = 4 %. Vorausgesetzt sind einfache Jahreszinsen ohne weitere Buchungen.",
+    "back": "20 : 500 · 100 % = 4 %. Gerechnet wird mit einfachen Jahreszinsen bei unverändertem Geldbetrag. Es gibt keine weiteren Ein- oder Auszahlungen.",
     "id": "standard.expansion.percent.030"
   },
   {
@@ -3264,8 +3264,8 @@
   {
     "subject": "math",
     "rubric": "percent",
-    "front": "Was ändert sich bei einfachen Monatszinsen gegenüber Jahreszinsen?",
-    "back": "Bei gleichmäßigem Zinsmodell wird die Jahreszinsmenge mit Monate/12 multipliziert. Der angegebene Jahreszinssatz wird nicht als Monatszinssatz verwendet.",
+    "front": "Wie berechnest du einfache Zinsen für einzelne Monate aus den Jahreszinsen?",
+    "back": "Multipliziere die Jahreszinsen mit der Anzahl der Monate und teile durch 12. Der Jahreszinssatz gilt für ein ganzes Jahr, nicht für einen einzelnen Monat.",
     "id": "standard.expansion.percent.032"
   },
   {
@@ -3278,8 +3278,8 @@
   {
     "subject": "math",
     "rubric": "percent",
-    "front": "Wie bestimmst du bei gleichmäßiger Verzinsung die Laufzeit aus Kapital, Zinssatz und Zinsbetrag?",
-    "back": "Berechne zunächst die Jahreszinsen. Teile den Zinsbetrag durch diese Jahreszinsen; das Ergebnis ist die Laufzeit in Jahren im einfachen Modell.",
+    "front": "Wie berechnest du die Laufzeit bei einfachen Zinsen, wenn Kapital, Zinssatz und Zinsbetrag bekannt sind?",
+    "back": "Berechne zuerst die Zinsen für ein ganzes Jahr. Teile dann den gegebenen Zinsbetrag durch diese Jahreszinsen. Du erhältst die Laufzeit in Jahren. Dabei werden keine Zinseszinsen berücksichtigt.",
     "id": "standard.expansion.percent.034"
   },
   {
@@ -3293,7 +3293,7 @@
     "subject": "math",
     "rubric": "percent",
     "front": "Ein Anteil beträgt 0,5 %. Warum ist das nicht dasselbe wie die Hälfte?",
-    "back": "0,5 % sind 0,005 des Ganzen. Die Hälfte entspricht dagegen 50 %; das Prozentzeichen verändert den Maßstab.",
+    "back": "0,5 % sind 0,005 des Ganzen. Die Hälfte wären 50 %. Achte deshalb darauf, ob hinter einer Zahl ein Prozentzeichen steht.",
     "id": "standard.expansion.percent.036"
   },
   {
@@ -3314,7 +3314,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Was unterscheidet ein regelmäßiges Vieleck von einem beliebigen Vieleck?",
-    "back": "Alle Seiten und alle Innenwinkel sind gleich groß. Gleiche Seiten allein genügen nicht für ein beliebiges Vieleck.",
+    "back": "Bei einem regelmäßigen Vieleck sind alle Seiten gleich lang und alle Innenwinkel gleich groß. Gleich lange Seiten allein reichen nicht aus.",
     "id": "standard.expansion.geometry.026"
   },
   {
@@ -3370,7 +3370,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Wie erkennst du Punktsymmetrie an einer Figur?",
-    "back": "Eine Drehung um 180° um einen geeigneten Punkt bildet die Figur auf sich selbst ab. Ein Parallelogramm ist dafür ein Beispiel.",
+    "back": "Drehst du die Figur um 180° um einen passenden Punkt, sieht sie wieder genauso aus. Ein Parallelogramm ist zum Beispiel punktsymmetrisch.",
     "id": "standard.expansion.geometry.034"
   },
   {
@@ -3398,7 +3398,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Was ist eine Mittelsenkrechte einer Strecke?",
-    "back": "Die Gerade, die die Strecke im Mittelpunkt rechtwinklig schneidet. Ihre Punkte haben gleichen Abstand von beiden Endpunkten.",
+    "back": "Eine Gerade, die genau durch die Mitte einer Strecke geht und senkrecht auf ihr steht. Jeder Punkt auf dieser Geraden ist von den beiden Endpunkten gleich weit entfernt.",
     "id": "standard.expansion.geometry.038"
   },
   {
@@ -3412,7 +3412,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Wozu dient ein Körpernetz?",
-    "back": "Es zeigt die aufgeklappten Begrenzungsflächen eines Körpers. Beim Falten müssen passende Kanten zusammenkommen.",
+    "back": "Ein Körpernetz zeigt die Flächen eines aufgeklappten Körpers. Beim Zusammenfalten müssen die richtigen Kanten aufeinandertreffen.",
     "id": "standard.expansion.geometry.040"
   },
   {
@@ -3433,7 +3433,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Was kennzeichnet ein gerades Prisma?",
-    "back": "Zwei parallele, kongruente Grundflächen sind durch senkrecht dazu verlaufende Seitenkanten verbunden. Die Seitenflächen sind Rechtecke.",
+    "back": "Es hat zwei gleich große, gleich geformte und parallele Grundflächen. Die Seitenkanten stehen senkrecht auf diesen Grundflächen. Die Seitenflächen sind Rechtecke.",
     "id": "standard.expansion.geometry.043"
   },
   {
@@ -3461,7 +3461,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Wie berechnest du eine fehlende Kathete bei Hypotenuse 13 cm und anderer Kathete 5 cm?",
-    "back": "a = √(13² − 5²) = √144 = 12 cm. Die unbekannte Kathete wird nicht mit der Hypotenuse verwechselt.",
+    "back": "a = √(13² − 5²) = √144 = 12 cm. Ziehe also das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse ab und ziehe dann die Wurzel.",
     "id": "standard.expansion.geometry.047"
   },
   {
@@ -3475,7 +3475,7 @@
     "subject": "math",
     "rubric": "geometry",
     "front": "Was ist der Unterschied zwischen einer maßstäblichen Zeichnung und einer Skizze?",
-    "back": "Eine maßstäbliche Zeichnung hält festgelegte Größenverhältnisse ein. Eine Skizze verdeutlicht Zusammenhänge, ohne dass Abmessen zuverlässig wäre.",
+    "back": "Bei einer maßstäblichen Zeichnung stimmen die Größenverhältnisse. Du kannst daraus Längen bestimmen. Eine Skizze zeigt nur, wie etwas ungefähr aussieht; du kannst dich beim Abmessen nicht auf sie verlassen.",
     "id": "standard.expansion.geometry.049"
   },
   {
@@ -3524,7 +3524,7 @@
     "subject": "math",
     "rubric": "units",
     "front": "Ein Hahn liefert 6 Liter je Minute. Wie berechnest du die Füllzeit für 24 Liter?",
-    "back": "24 l : 6 l/min = 4 Minuten bei gleichbleibendem Durchfluss. Gesucht ist Zeit, nicht Wassermenge.",
+    "back": "24 l : 6 l/min = 4 Minuten. Das gilt, solange pro Minute gleich viel Wasser aus dem Hahn kommt.",
     "id": "standard.expansion.units.034"
   },
   {
@@ -3537,15 +3537,15 @@
   {
     "subject": "math",
     "rubric": "units",
-    "front": "Wie berücksichtigst du bei einem Arbeitstag bezahlte oder unbezahlte Pausen rechnerisch?",
-    "back": "Unterscheide Anwesenheitsdauer und tatsächlich anzurechnende Arbeitszeit. Ziehe nur die in der Aufgabe dafür genannten Pausen ab.",
+    "front": "Wie berücksichtigst du Pausen, wenn du die bezahlte Arbeitszeit berechnest?",
+    "back": "Prüfe, welche Pausen laut Aufgabe bezahlt werden. Ziehe von der Zeit am Arbeitsplatz nur die unbezahlten Pausen ab.",
     "id": "standard.expansion.units.036"
   },
   {
     "subject": "math",
     "rubric": "units",
     "front": "Was bedeutet eine Maßtoleranz von 50 mm ± 1 mm?",
-    "back": "Zulässig ist der Bereich von 49 bis 51 mm, sofern die Aufgabe diese Toleranz vorgibt. Der Sollwert ist 50 mm.",
+    "back": "Das Maß darf zwischen 49 und 51 mm liegen. 50 mm ist der gewünschte Wert. Die Aufgabe erlaubt eine Abweichung von 1 mm nach oben oder unten.",
     "id": "standard.expansion.units.037"
   },
   {
@@ -3558,8 +3558,8 @@
   {
     "subject": "math",
     "rubric": "units",
-    "front": "Was bedeutet ein Messwert von 2,0 kg gegenüber einer Anzeige ohne Dezimalstelle?",
-    "back": "Die Anzeige hat eine feinere Auflösung. Daraus allein folgt aber noch nicht, dass das Gerät insgesamt genauer oder fehlerfrei misst.",
+    "front": "Was sagt eine Anzeige von 2,0 kg im Vergleich zu einer Anzeige ohne Nachkommastelle aus?",
+    "back": "Die Anzeige kann kleinere Unterschiede darstellen. Das allein beweist aber noch nicht, dass die Waage genauer oder fehlerfrei misst.",
     "id": "standard.expansion.units.039"
   },
   {
@@ -3586,8 +3586,8 @@
   {
     "subject": "math",
     "rubric": "data",
-    "front": "Was zeigt eine kumulierte Häufigkeit?",
-    "back": "Sie addiert Häufigkeiten bis zu einer bestimmten Grenze. Damit lässt sich etwa ablesen, wie viele Werte höchstens 20 betragen.",
+    "front": "Was bedeutet kumulierte Häufigkeit?",
+    "back": "Dabei werden die Häufigkeiten bis zu einer bestimmten Grenze zusammengezählt. So kannst du zum Beispiel ablesen, wie viele Werte höchstens 20 betragen.",
     "id": "standard.expansion.data.030"
   },
   {
@@ -3601,21 +3601,21 @@
     "subject": "math",
     "rubric": "data",
     "front": "Warum kann derselbe Tabellenwert zwei verschiedene Prozentangaben ergeben?",
-    "back": "Der Nenner kann die Zeilensumme oder die Spaltensumme sein. Die gewählte Bezugsgruppe bestimmt die Bedeutung des Prozentsatzes.",
+    "back": "Du kannst denselben Wert mit allen Werten einer Zeile oder mit allen Werten einer Spalte vergleichen. Je nachdem, welche Gruppe du als Ganzes nimmst, erhältst du einen anderen Prozentsatz.",
     "id": "standard.expansion.data.032"
   },
   {
     "subject": "math",
     "rubric": "data",
-    "front": "Was unterscheidet Bestandszahl und Veränderungszahl in einem Diagramm?",
-    "back": "Eine Bestandszahl beschreibt den Stand, eine Veränderungszahl den Zu- oder Rückgang. 20 neue Plätze sind nicht automatisch 20 Plätze insgesamt.",
+    "front": "Was ist der Unterschied zwischen einem Gesamtbestand und einer Veränderung im Diagramm?",
+    "back": "Der Bestand zeigt, wie viel insgesamt vorhanden ist. Die Veränderung zeigt, wie viel hinzugekommen oder weggefallen ist. 20 neue Plätze sind deshalb nicht automatisch 20 Plätze insgesamt.",
     "id": "standard.expansion.data.033"
   },
   {
     "subject": "math",
     "rubric": "data",
     "front": "Wie liest du einen Wert zwischen zwei Markierungen einer gleichmäßigen Achse ab?",
-    "back": "Nutze den Abstand der Markierungen als Maßstab und schätze den Zwischenwert entsprechend. Eine feinere Genauigkeit als die Darstellung erlaubt ist nicht sinnvoll.",
+    "back": "Schau zuerst, welchen Abstand die Markierungen haben. Schätze damit den Wert dazwischen. Lies nicht genauer ab, als es die Zeichnung erlaubt.",
     "id": "standard.expansion.data.034"
   },
   {
@@ -3629,14 +3629,14 @@
     "subject": "math",
     "rubric": "data",
     "front": "Wann ist das Verbinden von Kategorien durch eine Linie irreführend?",
-    "back": "Wenn zwischen ungeordneten Kategorien kein sinnvoller Verlauf besteht, etwa zwischen Berufen. Eine Linie kann dann eine nicht vorhandene Zwischenentwicklung nahelegen.",
+    "back": "Zum Beispiel bei verschiedenen Berufen: Zwischen solchen Kategorien gibt es keine feste Reihenfolge oder Zwischenwerte. Eine verbindende Linie kann trotzdem so wirken, als gäbe es eine Entwicklung.",
     "id": "standard.expansion.data.036"
   },
   {
     "subject": "math",
     "rubric": "data",
     "front": "Was unterscheidet einen Anstieg um 2 Fälle von einem Anstieg um 2 %?",
-    "back": "Die erste Angabe ist absolut, die zweite relativ zu einer Ausgangsmenge. Ohne diese Bezugsmenge sind sie nicht ineinander übersetzbar.",
+    "back": "2 Fälle sind eine feste Anzahl. 2 % beziehen sich dagegen auf eine Ausgangsmenge. Ohne diese Menge kannst du nicht sagen, wie vielen Fällen die 2 % entsprechen.",
     "id": "standard.expansion.data.037"
   },
   {
@@ -3650,7 +3650,7 @@
     "subject": "math",
     "rubric": "data",
     "front": "Was ist bei einem Zufallsversuch eine Ergebnismenge?",
-    "back": "Die Menge aller im Modell möglichen Einzelergebnisse. Beim Würfeln mit einem gewöhnlichen Würfel ist es {1, 2, 3, 4, 5, 6}.",
+    "back": "Das sind alle einzelnen Ergebnisse, die bei einem Zufallsversuch möglich sind. Bei einem gewöhnlichen Würfel ist die Ergebnismenge {1, 2, 3, 4, 5, 6}.",
     "id": "standard.expansion.data.039"
   },
   {
@@ -3685,7 +3685,7 @@
     "subject": "math",
     "rubric": "data",
     "front": "Was ist der Unterschied zwischen einer gemessenen relativen Häufigkeit und einer Modellwahrscheinlichkeit?",
-    "back": "Die Häufigkeit stammt aus Versuchen. Die Modellwahrscheinlichkeit beschreibt eine Annahme; kleine Versuchsreihen müssen sie nicht genau treffen.",
+    "back": "Die relative Häufigkeit zeigt, wie oft etwas bei den durchgeführten Versuchen passiert ist. Die Modellwahrscheinlichkeit ist ein angenommener Wert. Bei wenigen Versuchen können sich beide deutlich unterscheiden.",
     "id": "standard.expansion.data.044"
   },
   {
@@ -3733,8 +3733,8 @@
   {
     "subject": "german",
     "rubric": "word-types",
-    "front": "Was bedeutet es, ein Nomen nach dem Fall zu bestimmen?",
-    "back": "Man untersucht seine Form und Funktion in der Satzumgebung: Nominativ, Genitiv, Dativ oder Akkusativ. Der Artikel kann dabei helfen.",
+    "front": "Wie bestimmst du den Fall eines Nomens?",
+    "back": "Prüfe, welche Aufgabe das Nomen im Satz hat und welche Form es hat. Die vier Fälle heißen Nominativ, Genitiv, Dativ und Akkusativ. Oft hilft dir der Artikel beim Bestimmen.",
     "id": "standard.expansion.word-types.029"
   },
   {
@@ -3776,13 +3776,13 @@
     "subject": "german",
     "rubric": "word-types",
     "front": "Was leisten unbestimmte Pronomen wie „jemand“ und „niemand“?",
-    "back": "Sie bezeichnen Personen ohne genaue Namensangabe. „Niemand“ verneint, dass irgendeine Person die Aussage erfüllt.",
+    "back": "Sie benennen Personen nicht genau. „Jemand“ meint eine nicht näher bestimmte Person. „Niemand“ bedeutet, dass es keine solche Person gibt.",
     "id": "standard.expansion.word-types.035"
   },
   {
     "subject": "german",
     "rubric": "word-types",
-    "front": "Wie verneinst du mit „kein“ statt mit „nicht“ eine unbestimmte Nomengruppe?",
+    "front": "Wie verneinst du „ein Problem“ mit dem Wort „kein“?",
     "back": "Aus „ein Problem“ wird „kein Problem“. „Kein“ begleitet das Nomen und wird passend gebeugt.",
     "id": "standard.expansion.word-types.036"
   },
@@ -3811,7 +3811,7 @@
     "subject": "german",
     "rubric": "word-types",
     "front": "Warum heißt es „auf dem Tisch“, aber „auf den Tisch legen“?",
-    "back": "Bei dieser Wechselpräposition steht der Ort im Dativ, die zielgerichtete Ortsveränderung im Akkusativ. Die Bedeutung der Verbindung entscheidet.",
+    "back": "„Auf dem Tisch“ beantwortet die Frage „Wo?“ und steht im Dativ. „Auf den Tisch legen“ beantwortet „Wohin?“ und steht im Akkusativ. „Auf“ ist hier eine Wechselpräposition.",
     "id": "standard.expansion.word-types.040"
   },
   {
@@ -3846,7 +3846,7 @@
     "subject": "german",
     "rubric": "word-types",
     "front": "Warum ist nicht jedes Adjektiv sinnvoll steigerbar?",
-    "back": "Manche Eigenschaften sind nicht als Grad gemeint, etwa eine dreieckige Form. Sprachliche Wirkung und sachliche Bedeutung müssen unterschieden werden.",
+    "back": "Manche Eigenschaften lassen sich sachlich nicht steigern: Eine Form ist zum Beispiel dreieckig oder nicht dreieckig. Als sprachliches Mittel können ungewöhnliche Steigerungen trotzdem eine Wirkung haben.",
     "id": "standard.expansion.word-types.045"
   },
   {
@@ -3860,7 +3860,7 @@
     "subject": "german",
     "rubric": "word-types",
     "front": "Was verändert die Partikel „doch“ in „Komm doch mit“?",
-    "back": "Sie beeinflusst den Ton und die Haltung der Aufforderung, etwa als Ermunterung. Der beschriebene Grundvorgang bleibt gleich.",
+    "back": "„Doch“ kann die Aufforderung freundlicher oder ermunternd klingen lassen. Die gewünschte Handlung bleibt dieselbe: Die Person soll mitkommen.",
     "id": "standard.expansion.word-types.047"
   },
   {
@@ -3881,7 +3881,7 @@
     "subject": "german",
     "rubric": "word-types",
     "front": "Was kennzeichnet den Indikativ als Verbmodus?",
-    "back": "Er ist die gewöhnliche Form zum Darstellen von Aussagen: „Sie arbeitet“. Er garantiert aber nicht, dass die Aussage wahr ist.",
+    "back": "Der Indikativ ist die übliche Verbform für Aussagen, zum Beispiel „Sie arbeitet“. Die Verbform allein sagt aber nicht, ob die Aussage wirklich stimmt.",
     "id": "standard.expansion.word-types.050"
   },
   {
@@ -3901,14 +3901,14 @@
   {
     "subject": "german",
     "rubric": "word-types",
-    "front": "Warum sind „dass“ und „weil“ trotz gleicher Verbendstellung nicht bedeutungsgleich?",
-    "back": "„Dass“ führt einen Inhalt ein, „weil“ einen Grund. Gleiche Wortklasse und Satzform bedeuten nicht dieselbe Verknüpfung.",
+    "front": "Was ist der Unterschied zwischen „dass“ und „weil“, obwohl bei beiden das Verb am Satzende steht?",
+    "back": "„Dass“ leitet einen Inhalt ein, „weil“ nennt einen Grund. Beide sind Bindewörter, haben aber unterschiedliche Bedeutungen.",
     "id": "standard.expansion.word-types.053"
   },
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Was unterscheidet einen vollständigen Aussagesatz von einer bloßen Wortgruppe?",
+    "front": "Was ist der Unterschied zwischen einem vollständigen Aussagesatz und einer Wortgruppe?",
     "back": "Ein vollständiger Aussagesatz hat gewöhnlich ein gebeugtes Verb mit den nötigen Ergänzungen. „Auf dem Tisch“ allein benennt nur eine Wortgruppe.",
     "id": "standard.expansion.syntax.024"
   },
@@ -3922,7 +3922,7 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Was ist ein Präpositionalobjekt an „Sie wartet auf den Bus“?",
+    "front": "Was ist das Präpositionalobjekt im Satz „Sie wartet auf den Bus“?",
     "back": "„Auf den Bus“ ist eine vom Verb verlangte Ergänzung mit festgelegter Präposition. Gefragt wird „Worauf wartet sie?“.",
     "id": "standard.expansion.syntax.026"
   },
@@ -3936,15 +3936,15 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Wie kann ein ganzer Nebensatz eine Objektfunktion übernehmen?",
-    "back": "In „Ich weiß, dass der Kurs beginnt“ beantwortet der Nebensatz die Frage „Was weiß ich?“. Er vertritt hier einen Inhalt als Ergänzung.",
+    "front": "Wie kann ein Nebensatz die Aufgabe eines Objekts übernehmen?",
+    "back": "In „Ich weiß, dass der Kurs beginnt“ antwortet der Nebensatz auf „Was weiß ich?“. Er ergänzt also das Verb „weiß“ und übernimmt hier die Aufgabe eines Objekts.",
     "id": "standard.expansion.syntax.028"
   },
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Wie kann ein Infinitiv mit Erweiterung als Subjekt gebraucht werden?",
-    "back": "In „Pünktlich zu kommen, ist wichtig“ bezeichnet die Infinitivgruppe das, was wichtig ist. Nicht jedes Subjekt ist ein einzelnes Nomen.",
+    "front": "Wie kann eine Infinitivgruppe die Aufgabe eines Subjekts übernehmen?",
+    "back": "In „Pünktlich zu kommen, ist wichtig“ ist die ganze Gruppe „Pünktlich zu kommen“ das Subjekt. Sie nennt das, was wichtig ist. Ein Subjekt muss also nicht aus einem einzelnen Nomen bestehen.",
     "id": "standard.expansion.syntax.029"
   },
   {
@@ -3964,15 +3964,15 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Wo steht das gebeugte Verb, wenn ein Nebensatz das Vorfeld besetzt?",
+    "front": "Wo steht das gebeugte Verb im Hauptsatz, wenn davor ein Nebensatz steht?",
     "back": "Direkt nach dem vorangestellten Nebensatz: „Wenn es regnet, bleiben wir drinnen.“ Der ganze Nebensatz besetzt die erste Position.",
     "id": "standard.expansion.syntax.032"
   },
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Warum sind in „An einem kalten Montagmorgen begann der Kurs“ mehrere Wörter trotzdem eine erste Position?",
-    "back": "Die ganze Zeitangabe bildet eine zusammengehörige Einheit. Die Verbzweitregel zählt Satzglieder, nicht einzelne Wörter.",
+    "front": "Warum steht „begann“ in „An einem kalten Montagmorgen begann der Kurs“ an zweiter Stelle?",
+    "back": "„An einem kalten Montagmorgen“ ist zusammen eine Zeitangabe und besetzt die erste Stelle. Beim Zählen der Satzglieder zählt diese Gruppe als Einheit, nicht jedes Wort einzeln.",
     "id": "standard.expansion.syntax.033"
   },
   {
@@ -4034,7 +4034,7 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Was unterscheidet „wann“ und „wenn“ in einer Zeitfrage?",
+    "front": "Wie unterscheiden sich „wann“ und „wenn“?",
     "back": "„Wann“ fragt nach einem Zeitpunkt. „Wenn“ kann eine zeitliche Beziehung oder Bedingung herstellen; die Wörter sind nicht beliebig austauschbar.",
     "id": "standard.expansion.syntax.042"
   },
@@ -4083,21 +4083,21 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Warum kann „Ich habe ihn nicht gestern getroffen“ etwas anderes bedeuten als „Ich habe ihn gestern nicht getroffen“?",
-    "back": "Im ersten Satz wird besonders der Zeitpunkt verneint. Die Stellung und Betonung können den Bezug der Verneinung verändern.",
+    "front": "Welche Wirkung hat die Stellung von „nicht“ in „Ich habe ihn nicht gestern getroffen“?",
+    "back": "Hier wird besonders der Zeitpunkt verneint: Das Treffen war nicht gestern. In „Ich habe ihn gestern nicht getroffen“ liegt der Schwerpunkt eher darauf, dass es gestern kein Treffen gab. Auch die Betonung spielt dabei eine Rolle.",
     "id": "standard.expansion.syntax.049"
   },
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Warum ist „Ich danke und besuche dem Kollegen“ grammatisch falsch verknüpft?",
+    "front": "Warum ist der Satz „Ich danke und besuche dem Kollegen“ grammatisch falsch?",
     "back": "„Danken“ verlangt Dativ, „besuchen“ Akkusativ. Richtig wäre etwa „Ich danke dem Kollegen und besuche ihn“.",
     "id": "standard.expansion.syntax.050"
   },
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Was macht einen Satzanschluss mit „deshalb“ grammatisch zum Hauptsatz?",
+    "front": "Warum ist „Deshalb bleibe ich“ ein Hauptsatz?",
     "back": "Das gebeugte Verb folgt auf „deshalb“ an zweiter Stelle: „Deshalb bleibe ich.“ Es steht nicht wie nach „weil“ am Ende.",
     "id": "standard.expansion.syntax.051"
   },
@@ -4118,8 +4118,8 @@
   {
     "subject": "german",
     "rubric": "syntax",
-    "front": "Wie vermeidest du eine missverständliche Aufzählung mit ungleichen Satzformen?",
-    "back": "Verbinde vergleichbar gebaute Teile, etwa „zu planen, zu messen und zu prüfen“. Unterschiedliche Formen erschweren das Erkennen der gemeinsamen Funktion.",
+    "front": "Warum sollten die Teile einer Aufzählung gleich aufgebaut sein?",
+    "back": "Gleich aufgebaute Teile sind leichter zu verstehen, zum Beispiel „zu planen, zu messen und zu prüfen“. Wenn die Formen durcheinandergehen, ist oft unklar, was zusammengehört.",
     "id": "standard.expansion.syntax.054"
   },
   {
@@ -4140,7 +4140,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Warum steht in „Er lernt, um sicher zu arbeiten“ ein Komma?",
-    "back": "Die mit „um“ eingeleitete Infinitivgruppe ist ein abhängiger Satzteil mit Satzwert. Sie wird vom Hauptsatz abgegrenzt.",
+    "back": "Die Infinitivgruppe beginnt mit „um“. Solche Gruppen trennst du mit einem Komma vom Hauptsatz: „Er lernt, um sicher zu arbeiten.“",
     "id": "standard.expansion.spelling.029"
   },
   {
@@ -4167,7 +4167,7 @@
   {
     "subject": "german",
     "rubric": "spelling",
-    "front": "Wie zeichnest du eine wörtliche Frage mit anschließendem Begleitsatz?",
+    "front": "Wie setzt du die Satzzeichen bei einer wörtlichen Frage, wenn der Begleitsatz danach steht?",
     "back": "„Kommst du?“, fragt Lea. Das Fragezeichen bleibt innerhalb der Anführungszeichen; danach folgt das Komma.",
     "id": "standard.expansion.spelling.033"
   },
@@ -4182,7 +4182,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Wann schreibst du nach einem Doppelpunkt groß?",
-    "back": "Wenn ein selbstständiger Satz oder eine entsprechende satzwertige Einheit folgt: „Eines ist sicher: Wir kommen.“ Eine bloße Aufzählung beginnt nicht deshalb groß.",
+    "back": "Wenn danach ein selbstständiger Satz oder eine vergleichbare Aussage folgt, schreibst du groß: „Eines ist sicher: Wir kommen.“ Eine Aufzählung beginnt nicht allein wegen des Doppelpunkts groß.",
     "id": "standard.expansion.spelling.035"
   },
   {
@@ -4203,7 +4203,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Wie schreibst du eine Verbindung aus Ziffer und Nomen wie „3-Tage-Kurs“?",
-    "back": "Die zusammengehörigen Bestandteile werden durch Bindestriche verbunden. Ein bloßes Nebeneinanderschreiben der Wörter zeigt die Zusammensetzung nicht klar.",
+    "back": "Du verbindest alle Teile mit Bindestrichen: „3-Tage-Kurs“. So erkennt man, dass sie zusammen ein Wort bilden.",
     "id": "standard.expansion.spelling.038"
   },
   {
@@ -4217,7 +4217,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Warum schreibt man in „Leas Tasche“ normalerweise keinen Apostroph?",
-    "back": "Das Genitiv-s wird bei diesem Personennamen unmittelbar angehängt. Eine bloße Besitzangabe erhält keinen frei gesetzten Apostroph.",
+    "back": "Bei „Lea“ hängst du das Genitiv-s direkt an den Namen: „Leas Tasche“. Nur weil etwas jemandem gehört, setzt du keinen Apostroph.",
     "id": "standard.expansion.spelling.040"
   },
   {
@@ -4294,7 +4294,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Wie schreibst du „kennenlernen“ und „kennen lernen“ richtig?",
-    "back": "Beide Schreibungen sind zugelassen. Eine Aufgabe muss zulässige Varianten beachten, statt nur die eigene bevorzugte Form als richtig zu behandeln.",
+    "back": "Beide Schreibweisen sind richtig. Bei einer Aufgabe müssen deshalb auch beide als zulässige Antworten berücksichtigt werden.",
     "id": "standard.expansion.spelling.051"
   },
   {
@@ -4315,7 +4315,7 @@
     "subject": "german",
     "rubric": "spelling",
     "front": "Was unterscheidet „schon“ und „schön“?",
-    "back": "„Schon“ bedeutet hier etwa bereits, „schön“ beschreibt eine Eigenschaft. Die Umlautzeichen sind bedeutungsentscheidend.",
+    "back": "„Schon“ kann „bereits“ bedeuten. „Schön“ beschreibt dagegen eine Eigenschaft. Die beiden Punkte über dem o verändern also die Bedeutung.",
     "id": "standard.expansion.spelling.054"
   },
   {
@@ -4419,7 +4419,7 @@
   {
     "subject": "german",
     "rubric": "tenses",
-    "front": "Was leistet „schon“ gegenüber „noch nicht“ bei abgeschlossenen Vorgängen?",
+    "front": "Was sagen „schon“ und „noch nicht“ darüber aus, ob etwas passiert ist?",
     "back": "Die Wörter zeigen, ob etwas bis zum betrachteten Zeitpunkt bereits geschehen ist. Sie ergänzen die Zeitform um eine zeitliche Einordnung.",
     "id": "standard.expansion.tenses.033"
   },
@@ -4455,7 +4455,7 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Was bedeutet Paraphrasieren und worauf musst du achten?",
-    "back": "Einen Inhalt mit eigenen Worten wiedergeben. Bedeutung und Zuordnung zur Quelle müssen erhalten bleiben; bloßer Worttausch reicht nicht.",
+    "back": "Paraphrasieren heißt, einen Inhalt mit eigenen Worten wiederzugeben. Die Bedeutung muss gleich bleiben, und du musst die Quelle nennen. Nur einzelne Wörter auszutauschen reicht nicht.",
     "id": "standard.expansion.texts.027"
   },
   {
@@ -4482,7 +4482,7 @@
   {
     "subject": "german",
     "rubric": "texts",
-    "front": "Wie können äußere Handlung und innere Handlung unterschieden werden?",
+    "front": "Was ist der Unterschied zwischen äußerer und innerer Handlung?",
     "back": "Äußere Handlung umfasst sichtbare Ereignisse. Innere Handlung beschreibt etwa Gedanken, Gefühle und Entscheidungen einer Figur.",
     "id": "standard.expansion.texts.031"
   },
@@ -4511,7 +4511,7 @@
     "subject": "german",
     "rubric": "texts",
     "front": "Warum sollte eine Vorgangsbeschreibung Schritte in nachvollziehbarer Reihenfolge nennen?",
-    "back": "Lesende müssen den Ablauf ausführen können. Fehlende Voraussetzungen oder vertauschte Schritte können das Ergebnis verhindern.",
+    "back": "Die Leser müssen die Schritte in der richtigen Reihenfolge ausführen können. Fehlt etwas Wichtiges oder sind Schritte vertauscht, kann der Vorgang misslingen.",
     "id": "standard.expansion.texts.035"
   },
   {
@@ -4580,8 +4580,8 @@
   {
     "subject": "german",
     "rubric": "texts",
-    "front": "Woran unterscheidest du einen sachlichen Protokollpunkt von einer persönlichen Bewertung?",
-    "back": "Der Protokollpunkt hält etwa Entscheidung, Zuständigkeit und Termin fest. Eine Bewertung wie „Das war lächerlich“ ist kein neutraler Ergebnisnachweis.",
+    "front": "Was ist der Unterschied zwischen einem sachlichen Protokollpunkt und einer persönlichen Bewertung?",
+    "back": "Ein Protokollpunkt hält zum Beispiel fest, was entschieden wurde, wer zuständig ist und bis wann etwas erledigt wird. „Das war lächerlich“ ist dagegen eine persönliche Bewertung.",
     "id": "standard.expansion.texts.045"
   },
   {
@@ -4714,7 +4714,7 @@
     "subject": "social",
     "rubric": "soc-leisure",
     "front": "Wie unterscheidest du eine selbst gewählte Herausforderung von Gruppendruck?",
-    "back": "Bei einer eigenen Entscheidung kannst du ohne Angst vor Abwertung ablehnen. Gruppendruck koppelt Zugehörigkeit an das Mitmachen.",
+    "back": "Bei einer selbst gewählten Herausforderung darfst du auch Nein sagen, ohne dafür abgewertet zu werden. Bei Gruppendruck wird dir dagegen vermittelt, dass du nur beim Mitmachen dazugehörst.",
     "id": "standard.expansion.soc-leisure.030"
   },
   {
@@ -4756,7 +4756,7 @@
     "subject": "social",
     "rubric": "soc-media",
     "front": "Was ist ein personenbezogenes Nutzungsprofil im Internet?",
-    "back": "Es bündelt zuordenbare Informationen über Interessen oder Verhalten. Solche Profile können etwa zur Auswahl von Werbung verwendet werden.",
+    "back": "Es sammelt Informationen über Interessen oder Verhalten, die einer Person zugeordnet werden können. Damit kann eine Plattform zum Beispiel passende Werbung auswählen.",
     "id": "standard.expansion.soc-media.023"
   },
   {
@@ -4769,7 +4769,7 @@
   {
     "subject": "social",
     "rubric": "soc-media",
-    "front": "Warum ist die Weitergabe eines Beitrags auch ohne eigenen Kommentar eine Verantwortung?",
+    "front": "Warum trägst du auch Verantwortung, wenn du einen Beitrag nur weiterleitest?",
     "back": "Du vergrößerst seine Reichweite. Prüfe deshalb vor dem Teilen, ob er zuverlässig ist und Rechte anderer verletzt.",
     "id": "standard.expansion.soc-media.025"
   },
@@ -4847,7 +4847,7 @@
     "subject": "social",
     "rubric": "soc-state",
     "front": "Welche Rolle hat der Bundespräsident bei einem beschlossenen Bundesgesetz?",
-    "back": "Er prüft es im Rahmen seiner verfassungsrechtlichen Aufgaben und fertigt es bei Ausfertigungsreife aus. Anschließend wird es verkündet.",
+    "back": "Er prüft das Gesetz im Rahmen seiner Aufgaben nach dem Grundgesetz. Wenn die Voraussetzungen erfüllt sind, unterzeichnet er es. Danach wird das Gesetz offiziell verkündet.",
     "id": "standard.expansion.soc-state.003"
   },
   {
@@ -4903,7 +4903,7 @@
     "subject": "social",
     "rubric": "soc-state",
     "front": "Was kennzeichnet das Sozialstaatsprinzip?",
-    "back": "Der Staat trägt Verantwortung für soziale Sicherheit und einen sozialen Ausgleich. Wie er dies ausgestaltet, wird durch Gesetze konkretisiert.",
+    "back": "Der Staat soll für soziale Sicherheit sorgen und soziale Unterschiede ausgleichen. Wie das genau geschieht, legen Gesetze fest.",
     "id": "standard.expansion.soc-state.011"
   },
   {
@@ -4924,7 +4924,7 @@
     "subject": "social",
     "rubric": "soc-state",
     "front": "Was bedeutet politischer Pluralismus?",
-    "back": "Unterschiedliche Interessen und Meinungen können sich organisieren und öffentlich miteinander konkurrieren. Dabei gelten die gemeinsamen verfassungsrechtlichen Regeln.",
+    "back": "Menschen mit unterschiedlichen Interessen und Meinungen dürfen sich zusammenschließen und öffentlich für ihre Ziele werben. Dabei müssen sie die Regeln der Verfassung beachten.",
     "id": "standard.expansion.soc-state.014"
   },
   {
@@ -4938,7 +4938,7 @@
     "subject": "social",
     "rubric": "soc-state",
     "front": "Was unterscheidet eine Verordnung von einem Parlamentsgesetz?",
-    "back": "Ein Parlamentsgesetz wird vom Gesetzgeber beschlossen. Eine Rechtsverordnung erlässt ein dazu gesetzlich ermächtigtes staatliches Organ innerhalb der Ermächtigung.",
+    "back": "Ein Parlamentsgesetz wird vom Gesetzgeber beschlossen. Eine Rechtsverordnung erlässt ein staatliches Organ, das dafür durch ein Gesetz ermächtigt wurde. Es muss dabei innerhalb dieser Ermächtigung bleiben.",
     "id": "standard.expansion.soc-state.016"
   },
   {
@@ -4980,7 +4980,7 @@
     "subject": "social",
     "rubric": "soc-elections",
     "front": "Was unterscheidet eine ungültige Stimme von Nichtwählen?",
-    "back": "Eine ungültige Stimme wurde abgegeben, kann aber keinem gültigen Votum zugeordnet werden. Beim Nichtwählen wird keine Stimme abgegeben.",
+    "back": "Eine ungültige Stimme wurde abgegeben, kann aber nicht als gültige Entscheidung gezählt werden. Wer nicht wählt, gibt gar keine Stimme ab.",
     "id": "standard.expansion.soc-elections.018"
   },
   {
@@ -5008,7 +5008,7 @@
     "subject": "social",
     "rubric": "soc-elections",
     "front": "Was bedeutet demokratische Legitimation durch Wahlen?",
-    "back": "Wahlberechtigte übertragen politischen Vertretungen auf Zeit Entscheidungsbefugnisse. Diese müssen innerhalb der verfassungsrechtlichen Regeln handeln.",
+    "back": "Die Wahlberechtigten geben gewählten Vertretungen für eine begrenzte Zeit den Auftrag, politische Entscheidungen zu treffen. Dabei müssen die Vertretungen die Verfassung beachten.",
     "id": "standard.expansion.soc-elections.022"
   },
   {
@@ -5035,8 +5035,8 @@
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Warum liefern Vitamine nicht wie Fett oder Zucker verwertbare Energie?",
-    "back": "Sie werden für bestimmte Körperfunktionen in kleinen Mengen benötigt. Ihre Funktion ist nicht die eines energiereichen Hauptnährstoffs.",
+    "front": "Welche Aufgabe haben Vitamine, wenn sie keine Energie liefern?",
+    "back": "Der Körper braucht sie in kleinen Mengen für bestimmte Funktionen. Anders als Fett oder Zucker dienen sie nicht als Energiequelle.",
     "id": "standard.expansion.bio-metabolism.010"
   },
   {
@@ -5049,8 +5049,8 @@
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Warum ist Wasser trotz fehlender Kalorien ein lebensnotwendiger Nahrungsbestandteil?",
-    "back": "Es dient unter anderem als Lösungs- und Transportmittel sowie zur Temperaturregelung. Energiegehalt ist nicht dasselbe wie biologische Notwendigkeit.",
+    "front": "Warum braucht der Körper Wasser, obwohl es keine Kalorien hat?",
+    "back": "Wasser löst und transportiert Stoffe im Körper und hilft, die Körpertemperatur zu regeln. Ein Stoff kann lebensnotwendig sein, ohne Energie zu liefern.",
     "id": "standard.expansion.bio-metabolism.012"
   },
   {
@@ -5091,15 +5091,15 @@
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Was zeigt eine typische blau-schwarze Färbung bei einer schulischen Iod-Stärke-Probe an?",
-    "back": "Sie weist auf Stärke im untersuchten Material hin. Durchführung und Umgang mit Reagenzien gehören in eine fachlich angeleitete Untersuchung.",
+    "front": "Was bedeutet eine blau-schwarze Färbung bei der Iod-Stärke-Probe im Unterricht?",
+    "back": "Sie zeigt an, dass die untersuchte Probe Stärke enthält. Führe den Versuch nur unter fachlicher Anleitung durch und halte die Regeln zum Umgang mit den Chemikalien ein.",
     "id": "standard.expansion.bio-metabolism.018"
   },
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Was prüft eine Fettfleckprobe grundsätzlich?",
-    "back": "Ob eine Probe einen dauerhaft durchscheinenden Fleck auf geeignetem Papier hinterlässt. Das kann auf Fett hindeuten; Beobachtung und Kontrollprobe sind wichtig.",
+    "front": "Was kannst du mit einer Fettfleckprobe untersuchen?",
+    "back": "Du prüfst, ob auf geeignetem Papier ein dauerhaft durchscheinender Fleck zurückbleibt. Das kann auf Fett hinweisen. Vergleiche deine Beobachtung mit einer Kontrollprobe.",
     "id": "standard.expansion.bio-metabolism.019"
   },
   {
@@ -5120,7 +5120,7 @@
     "subject": "biology",
     "rubric": "bio-metabolism",
     "front": "Welche Hauptaufgabe haben weiße Blutkörperchen?",
-    "back": "Sie sind an der Abwehr beteiligt. Unterschiedliche Zelltypen erkennen, bekämpfen oder koordinieren Reaktionen auf Bedrohungen.",
+    "back": "Sie gehören zur körpereigenen Abwehr. Je nach Zelltyp erkennen und bekämpfen sie zum Beispiel Krankheitserreger oder steuern die Abwehrreaktion.",
     "id": "standard.expansion.bio-metabolism.022"
   },
   {
@@ -5148,14 +5148,14 @@
     "subject": "biology",
     "rubric": "bio-metabolism",
     "front": "Welche Aufgabe haben Herzklappen?",
-    "back": "Sie wirken als Ventile und verhindern bei geordneter Funktion den Rückfluss des Blutes. Dadurch wird die Pumprichtung gesichert.",
+    "back": "Sie arbeiten wie Ventile. Wenn sie richtig funktionieren, lassen sie das Blut in die vorgesehene Richtung fließen und verhindern, dass es zurückfließt.",
     "id": "standard.expansion.bio-metabolism.026"
   },
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
     "front": "Was unterscheidet Puls und Blutdruck?",
-    "back": "Der Puls beschreibt die wiederkehrende Druckwelle beziehungsweise ihre Häufigkeit. Blutdruck bezeichnet den Druck des Blutes an den Gefäßwänden.",
+    "back": "Der Puls ist die Druckwelle, die du zum Beispiel am Handgelenk spürst. Die Pulszahl sagt, wie oft sie auftritt. Der Blutdruck beschreibt dagegen den Druck des Blutes auf die Gefäßwände.",
     "id": "standard.expansion.bio-metabolism.027"
   },
   {
@@ -5231,14 +5231,14 @@
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Welche Wirkung hat Insulin im Grundmodell des Blutzuckerhaushalts?",
+    "front": "Wie beeinflusst Insulin den Blutzuckerspiegel?",
     "back": "Es fördert unter anderem die Aufnahme und Speicherung von Glucose und senkt dadurch den Blutzuckerspiegel. Es wird in der Bauchspeicheldrüse gebildet.",
     "id": "standard.expansion.bio-metabolism.038"
   },
   {
     "subject": "biology",
     "rubric": "bio-metabolism",
-    "front": "Wie wirkt Glucagon im Grundmodell als Gegenspieler von Insulin?",
+    "front": "Wie wirkt Glucagon als Gegenspieler von Insulin?",
     "back": "Es fördert die Bereitstellung von Glucose, besonders durch die Leber, und kann den Blutzuckerspiegel erhöhen.",
     "id": "standard.expansion.bio-metabolism.039"
   },
@@ -5274,7 +5274,7 @@
     "subject": "biology",
     "rubric": "bio-senses",
     "front": "Warum beschleunigt eine Myelinhülle häufig die Erregungsleitung?",
-    "back": "Sie isoliert Abschnitte des Axons. Die Weiterleitung erfolgt dadurch in besonderer Weise zwischen nicht isolierten Abschnitten schneller.",
+    "back": "Die Myelinhülle isoliert Teile des Axons. Zwischen diesen isolierten Abschnitten liegen Lücken. Dadurch können Signale schneller weitergeleitet werden.",
     "id": "standard.expansion.bio-senses.023"
   },
   {
@@ -5315,15 +5315,15 @@
   {
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Warum ist der Hirnstamm für lebenswichtige Funktionen bedeutsam?",
+    "front": "Warum ist der Hirnstamm lebenswichtig?",
     "back": "Dort liegen unter anderem wichtige Regelzentren für Atmung und Kreislauf. Er verbindet außerdem Gehirnbereiche mit dem Rückenmark.",
     "id": "standard.expansion.bio-senses.029"
   },
   {
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Warum ist das Rückenmark mehr als eine reine Leitung zum Gehirn?",
-    "back": "Es leitet Signale, kann aber auch an der Verschaltung bestimmter Reflexe beteiligt sein. Nicht jeder Verarbeitungsschritt muss zuerst das Großhirn erreichen.",
+    "front": "Warum leitet das Rückenmark nicht nur Signale zum Gehirn weiter?",
+    "back": "Es kann auch bestimmte Reflexe verschalten. Die Reaktion muss dann nicht erst im Großhirn verarbeitet werden.",
     "id": "standard.expansion.bio-senses.030"
   },
   {
@@ -5344,7 +5344,7 @@
     "subject": "biology",
     "rubric": "bio-senses",
     "front": "Warum erscheint ein Gegenstand trotz umgekehrter Abbildung auf der Netzhaut für uns aufrecht?",
-    "back": "Das Gehirn verarbeitet die Signale zu einer sinnvollen räumlichen Wahrnehmung. Wahrnehmen ist nicht bloß das Betrachten eines inneren Fotos.",
+    "back": "Das Gehirn verarbeitet die Signale der Netzhaut und ordnet sie räumlich ein. So nehmen wir die Umgebung aufrecht wahr. Wir betrachten im Kopf also kein unverändertes Foto der Netzhaut.",
     "id": "standard.expansion.bio-senses.033"
   },
   {
@@ -5413,8 +5413,8 @@
   {
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Warum übertragen die Gehörknöchelchen Schall nicht nur wie eine beliebige starre Stange?",
-    "back": "Sie helfen, die Schwingung zwischen luftgefülltem Mittelohr und flüssigkeitsgefülltem Innenohr geeignet zu übertragen.",
+    "front": "Welche Aufgabe haben die Gehörknöchelchen zwischen Mittel- und Innenohr?",
+    "back": "Sie übertragen die Schwingungen vom luftgefüllten Mittelohr auf das flüssigkeitsgefüllte Innenohr. Dabei passen sie die Übertragung an die unterschiedlichen Bedingungen an.",
     "id": "standard.expansion.bio-senses.043"
   },
   {
@@ -5456,7 +5456,7 @@
     "subject": "biology",
     "rubric": "bio-senses",
     "front": "Warum ist Ablenkung beim Bedienen einer Maschine ein Sicherheitsproblem?",
-    "back": "Aufmerksamkeit und Verarbeitungskapazität sind begrenzt. Ein übersehener Reiz oder eine verspätete Reaktion kann Folgen haben, auch wenn die Sinne grundsätzlich funktionieren.",
+    "back": "Du kannst nicht auf alles gleichzeitig achten. Durch Ablenkung kannst du wichtige Hinweise übersehen oder zu spät reagieren, obwohl deine Sinnesorgane funktionieren.",
     "id": "standard.expansion.bio-senses.049"
   },
   {
@@ -5469,8 +5469,8 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Welche Aufgabe hat ATP im Grundmodell des Zellstoffwechsels?",
-    "back": "Es dient als kurzfristig nutzbarer chemischer Energieträger. Energie aus Nährstoffen wird dadurch für viele Zellvorgänge zugänglich.",
+    "front": "Welche Aufgabe hat ATP in einer Zelle?",
+    "back": "ATP ist ein chemischer Energieträger, den die Zelle kurzfristig nutzen kann. Es macht Energie aus Nährstoffen für viele Vorgänge in der Zelle verfügbar.",
     "id": "standard.expansion.bio-cells.010"
   },
   {
@@ -5504,7 +5504,7 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Welche Aufgabe hat der Golgi-Apparat im einfachen Zellmodell?",
+    "front": "Welche Aufgabe hat der Golgi-Apparat?",
     "back": "Er verändert, sortiert und verpackt bestimmte Zellprodukte. So können sie an passende Zielorte weitergeleitet werden.",
     "id": "standard.expansion.bio-cells.015"
   },
@@ -5561,7 +5561,7 @@
     "subject": "biology",
     "rubric": "bio-cells",
     "front": "Was unterscheidet aktiven von passivem Stofftransport durch eine Membran?",
-    "back": "Aktiver Transport benötigt direkt oder indirekt Energiezufuhr. Passiver Transport folgt geeigneten physikalischen Gefällen ohne diesen Energieeinsatz der Zelle.",
+    "back": "Aktiver Transport braucht direkt oder indirekt Energie von der Zelle. Passiver Transport nutzt vorhandene Unterschiede, etwa in der Stoffkonzentration, ohne diesen Energieeinsatz.",
     "id": "standard.expansion.bio-cells.023"
   },
   {
@@ -5574,8 +5574,8 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Wie unterscheidest du eine Beschriftung von einer Beobachtung in einer mikroskopischen Zeichnung?",
-    "back": "Die Beobachtung hält erkennbare Strukturen fest. Eine Beschriftung benennt sie anhand begründeter Zuordnung; nicht Gesehenes darf nicht einfach hinzugezeichnet werden.",
+    "front": "Was zeichnest du bei einer mikroskopischen Beobachtung, und was beschriftest du?",
+    "back": "Zeichne nur die Strukturen, die du tatsächlich erkennst. Die Beschriftung benennt diese Strukturen. Ergänze keine Bestandteile, die du nicht gesehen hast.",
     "id": "standard.expansion.bio-cells.025"
   },
   {
@@ -5602,8 +5602,8 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Warum beweist ein ausgebliebener sichtbarer Effekt nicht immer, dass ein Vorgang unmöglich ist?",
-    "back": "Das Verfahren kann zu ungenau, die Zeit zu kurz oder die Bedingungen ungeeignet sein. Ergebnis und Grenzen der Untersuchung müssen getrennt bewertet werden.",
+    "front": "Warum beweist ein Versuch ohne sichtbares Ergebnis nicht, dass der untersuchte Vorgang unmöglich ist?",
+    "back": "Vielleicht war die Messung zu ungenau, die Beobachtungszeit zu kurz oder die Bedingungen ungeeignet. Prüfe deshalb auch, was dein Versuch überhaupt zeigen konnte.",
     "id": "standard.expansion.bio-cells.029"
   },
   {
@@ -5645,7 +5645,7 @@
     "subject": "biology",
     "rubric": "bio-ecology",
     "front": "Was beschreibt die Tragfähigkeit eines Lebensraums?",
-    "back": "Eine durch vorhandene Bedingungen begrenzte, langfristig tragbare Populationsgröße im Modell. Sie ist keine unveränderliche feste Zahl für jede Situation.",
+    "back": "Sie beschreibt im Modell, wie viele Lebewesen einer Population ein Lebensraum auf Dauer versorgen kann. Ändern sich die Bedingungen, kann sich auch diese Zahl ändern.",
     "id": "standard.expansion.bio-ecology.008"
   },
   {
@@ -5680,7 +5680,7 @@
     "subject": "biology",
     "rubric": "bio-ecology",
     "front": "Was unterscheidet eine gebietsfremde von einer invasiven Art?",
-    "back": "Gebietsfremd beschreibt die Herkunft außerhalb des natürlichen Verbreitungsraums. Invasiv wird sie im Naturschutzkontext genannt, wenn sie erhebliche nachteilige Wirkungen hat.",
+    "back": "Eine gebietsfremde Art stammt ursprünglich nicht aus dem Gebiet, in dem sie jetzt lebt. Als invasiv bezeichnet man sie im Naturschutz, wenn sie dort erhebliche Schäden verursacht.",
     "id": "standard.expansion.bio-ecology.013"
   },
   {
@@ -5708,7 +5708,7 @@
     "subject": "biology",
     "rubric": "bio-ecology",
     "front": "Wie planst du einen fairen Vergleich der Artenzahl zweier Wiesen?",
-    "back": "Nutze vergleichbare Flächengröße, Beobachtungszeit und Bestimmungsmethode. Sonst kann ein Methodenunterschied wie ein Naturunterschied aussehen.",
+    "back": "Untersuche auf beiden Wiesen gleich große Flächen, gleich lange und mit derselben Methode. Sonst könnten Unterschiede durch die Untersuchung entstehen und nicht durch die Wiesen selbst.",
     "id": "standard.expansion.bio-ecology.017"
   },
   {
@@ -5728,8 +5728,8 @@
   {
     "subject": "biology",
     "rubric": "bio-ecology",
-    "front": "Warum ist Naturschutz nicht immer mit dem Schutz eines einzelnen auffälligen Tiers erledigt?",
-    "back": "Auch Lebensräume, Beziehungen und vielfältige weniger sichtbare Arten sind wichtig. Maßnahmen müssen das zusammenhängende System betrachten.",
+    "front": "Warum reicht es im Naturschutz nicht, nur eine auffällige Tierart zu schützen?",
+    "back": "Auch die Lebensräume und die Beziehungen zwischen Arten müssen erhalten bleiben. Dazu gehören viele unscheinbare Lebewesen. Naturschutz muss diese Zusammenhänge berücksichtigen.",
     "id": "standard.expansion.bio-ecology.020"
   },
   {
@@ -5764,7 +5764,7 @@
     "subject": "geography",
     "rubric": "geo-disparities",
     "front": "Wie unterscheidest du natürliche von wirtschaftlichen Standortbedingungen?",
-    "back": "Natürliche Bedingungen sind etwa Relief und Klima. Wirtschaftliche Bedingungen sind beispielsweise Absatzmärkte und Verkehrsverbindungen.",
+    "back": "Zur Natur gehören zum Beispiel Gelände und Klima. Wirtschaftliche Bedingungen sind etwa Absatzmärkte und Verkehrsverbindungen. Beides kann die Wahl eines Standorts beeinflussen.",
     "id": "standard.expansion.geo-disparities.005"
   },
   {
@@ -5819,8 +5819,8 @@
   {
     "subject": "geography",
     "rubric": "geo-disparities",
-    "front": "Was unterscheidet ein Entwicklungsgefälle von einer einzelnen benachteiligten Person?",
-    "back": "Ein Entwicklungsgefälle beschreibt Unterschiede zwischen Räumen anhand von Merkmalen. Daraus folgt keine sichere Aussage über jede dort lebende Person.",
+    "front": "Warum sagt ein Entwicklungsgefälle zwischen Regionen nichts Sicheres über eine einzelne Person aus?",
+    "back": "Es vergleicht Regionen anhand bestimmter Merkmale. Innerhalb jeder Region können Menschen aber unter sehr unterschiedlichen Bedingungen leben.",
     "id": "standard.expansion.geo-disparities.013"
   },
   {
@@ -5959,8 +5959,8 @@
   {
     "subject": "geography",
     "rubric": "geo-usa",
-    "front": "Warum kann die mechanisierte Landwirtschaft mit wenigen Arbeitskräften große Flächen bewirtschaften?",
-    "back": "Leistungsfähige Maschinen übernehmen viele Arbeitsschritte. Das erfordert Kapital und geeignete Betriebsbedingungen.",
+    "front": "Wie können wenige Arbeitskräfte in der Landwirtschaft große Flächen bewirtschaften?",
+    "back": "Leistungsfähige Maschinen übernehmen viele Arbeitsschritte. Ein Betrieb braucht dafür Geld und passende Bedingungen, zum Beispiel geeignete Flächen.",
     "id": "standard.expansion.geo-usa.024"
   },
   {
@@ -5987,7 +5987,7 @@
   {
     "subject": "geography",
     "rubric": "geo-usa",
-    "front": "Was bedeutet Standortverlagerung für eine betroffene Herkunftsregion?",
+    "front": "Welche Folgen kann es für eine Region haben, wenn ein Unternehmen seinen Standort verlagert?",
     "back": "Arbeitsplätze und Nachfrage können wegfallen. Die Region braucht Möglichkeiten für neue Tätigkeiten und die Nutzung vorhandener Fähigkeiten.",
     "id": "standard.expansion.geo-usa.028"
   },
@@ -6092,8 +6092,8 @@
   {
     "subject": "geography",
     "rubric": "geo-eu",
-    "front": "Was ist eine Nettozahlung an den EU-Haushalt im vereinfachten Vergleich?",
-    "back": "Ein Staat zahlt mehr in den Haushalt ein, als ihm direkt daraus zufließt. Dieser Saldo erfasst nicht alle wirtschaftlichen Vorteile der Mitgliedschaft.",
+    "front": "Wann ist ein Staat im vereinfachten Vergleich Nettozahler des EU-Haushalts?",
+    "back": "Wenn er mehr Geld in den EU-Haushalt einzahlt, als er direkt daraus erhält. Dieser Vergleich zeigt aber nicht alle wirtschaftlichen Vorteile einer EU-Mitgliedschaft.",
     "id": "standard.expansion.geo-eu.029"
   },
   {
@@ -6134,14 +6134,14 @@
   {
     "subject": "geography",
     "rubric": "geo-eu",
-    "front": "Warum sollte ein EU-Ländervergleich Gesamtbevölkerung und Bevölkerungsentwicklung trennen?",
-    "back": "Die Gesamtzahl beschreibt einen Bestand. Die Entwicklung beschreibt dessen Veränderung; ein großes Land muss nicht wachsen.",
+    "front": "Warum musst du bei einem Ländervergleich die Einwohnerzahl und ihre Entwicklung getrennt betrachten?",
+    "back": "Die Einwohnerzahl zeigt, wie viele Menschen in einem Land leben. Die Entwicklung zeigt, ob die Zahl steigt oder sinkt. Ein großes Land muss deshalb nicht wachsen.",
     "id": "standard.expansion.geo-eu.035"
   },
   {
     "subject": "geography",
     "rubric": "geo-eu",
-    "front": "Warum ist der Austritt eines Landes aus der EU mehr als das Entfernen einer Grenze auf der Karte?",
+    "front": "Warum verändert ein EU-Austritt mehr als nur die Darstellung auf einer Karte?",
     "back": "Er verändert rechtliche und wirtschaftliche Beziehungen. Handel, Aufenthalt und Zusammenarbeit müssen gegebenenfalls neu geregelt werden.",
     "id": "standard.expansion.geo-eu.036"
   },
@@ -6156,7 +6156,7 @@
     "subject": "geography",
     "rubric": "geo-germany",
     "front": "Was unterscheidet ein Mittelgebirge von einem Tiefland im Landschaftsbild?",
-    "back": "Ein Mittelgebirge besitzt deutlich gegliedertes Relief mit Bergen und Tälern. Ein Tiefland liegt niedrig und ist überwiegend flach oder sanft gewellt.",
+    "back": "Ein Mittelgebirge hat Berge und Täler mit deutlichen Höhenunterschieden. Ein Tiefland liegt niedrig und ist meist flach oder nur leicht hügelig.",
     "id": "standard.expansion.geo-germany.010"
   },
   {
@@ -6204,7 +6204,7 @@
   {
     "subject": "geography",
     "rubric": "geo-germany",
-    "front": "Warum stellt eine alternde Bevölkerung manche ländlichen Gemeinden vor Versorgungsaufgaben?",
+    "front": "Welche Versorgungsaufgaben entstehen in ländlichen Gemeinden, wenn die Bevölkerung älter wird?",
     "back": "Bedarf und Erreichbarkeit von Pflege, Gesundheit und Verkehr verändern sich. Zugleich kann die Zahl verfügbarer Arbeitskräfte sinken.",
     "id": "standard.expansion.geo-germany.017"
   },
@@ -6219,7 +6219,7 @@
     "subject": "geography",
     "rubric": "geo-germany",
     "front": "Was unterscheidet intensive von extensiver Landwirtschaft grundsätzlich?",
-    "back": "Intensive Landwirtschaft nutzt je Fläche vergleichsweise viele Betriebsmittel oder hohe Tierbesätze. Extensive nutzt weniger; konkrete Formen unterscheiden sich.",
+    "back": "Bei intensiver Landwirtschaft werden auf derselben Fläche vergleichsweise viele Mittel wie Dünger oder viele Tiere eingesetzt. Extensive Landwirtschaft nutzt weniger davon. Wie das genau aussieht, hängt vom jeweiligen Betrieb ab.",
     "id": "standard.expansion.geo-germany.019"
   },
   {

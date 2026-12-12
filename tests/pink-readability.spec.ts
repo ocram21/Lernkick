@@ -18,7 +18,7 @@ async function checkLightSurfaces(page:Page){
 }
 test('Pink: lesbare Schrift auf hellen Flächen in Navigation, Auswahl und Tafeln',async({page})=>{
  await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();await checkLightSurfaces(page);
+ await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();await checkLightSurfaces(page);
  await page.getByRole('button',{name:'Ausgang',exact:true}).click();await checkLightSurfaces(page);
  await page.getByRole('button',{name:'Training-Hilfe',exact:true}).click();await checkLightSurfaces(page);await page.keyboard.press('Escape');
  await page.getByRole('button',{name:'Lernkasten',exact:true}).click();await checkLightSurfaces(page);

@@ -1,7 +1,7 @@
 import {test,expect} from './appTest';
 for(const pink of [false,true])for(const width of [320,390,1440])test(`Bereichshilfe und zentrierte Fachkacheln ${pink} ${width}`,async({page})=>{
  await page.setViewportSize({width,height:844});await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();await page.getByRole('button',{name:'Training',exact:true}).click();}
+ if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();await page.getByRole('button',{name:'Training',exact:true}).click();}
  const info=page.getByRole('button',{name:'Training-Hilfe',exact:true});const reference=(await info.boundingBox())!;
  const boss=(await page.locator('.boss-switch').boundingBox())!;expect(boss.x+boss.width).toBeLessThan(reference.x);await info.click();
  const dialog=page.getByRole('dialog');await expect(dialog).toContainText('Training und Schwierigkeit');await expect(dialog).toContainText('Games');await expect(dialog).toContainText('Score und Routine');await expect(dialog.locator('details')).toHaveCount(0);await expect(dialog).toContainText('Nach zwei vollständigen Runden');await expect(dialog).not.toContainText('Sicherung importieren');

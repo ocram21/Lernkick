@@ -24,7 +24,7 @@ export const helpSections=[
   'Die große Zahl auf einer Fachkachel zählt abgeschlossene Runden seit Beginn der Erfassung. Daneben stehen gewonnene und verlorene Bosskämpfe. Der Roboter zeigt die Ladung von null bis zwei.',
   'Tippe auf Score oder Routine für die Monatsstatistik. Wähle einen Monat und einen Bereich. Die Tagesbalken zeigen deine erfassten Übungsminuten. Sie stammen aus vollständig abgeschlossenen Runden und beendeten Bosskämpfen. Unvollständige Runden, Pausen, Hintergrund und lange Untätigkeit zählen dort nicht. Frühere Zeiten werden nicht geschätzt.']},
  {title:'Einstellungen und Sicherung',paragraphs:[
-  'Kompakt verringert die Abstände. Mit Pink wechselt die Darstellung. Beide Einstellungen ändern keine Lernstände.',
+  'Kompakt verringert die Abstände. Unter Design auswählen wählst du Klassik, Pink, Aluminium oder Retro. Deine Lernstände bleiben dabei erhalten.',
   'Deine Daten liegen nur auf diesem Gerät. Exportiere regelmäßig eine Sicherung. Importieren übernimmt eine zuvor gespeicherte Sicherung. Es gibt keine automatische Synchronisierung. Daten löschen setzt Lernstände zurück; die Rückfrage zeigt dir, was erhalten bleibt.']},
  {title:'App installieren und offline lernen',details:true,paragraphs:[
   'Öffne die App einmal vollständig online. Android: Browser-Menü, App installieren. iPhone: Safari, Teilen, Zum Home-Bildschirm. Danach kannst du offline üben. App aktualisieren lädt eine neue Version; deine gespeicherten Lernstände bleiben erhalten.']}

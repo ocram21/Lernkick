@@ -1,15 +1,15 @@
 [
   {
     "id": "standard.complex.bio-metabolism.01",
-    "front": "Warum deckt Zucker allein nicht alle Ernährungsbedürfnisse?",
-    "back": "Er liefert Energie, aber nicht alle benötigten Baustoffe, Vitamine, Mineralstoffe und Ballaststoffe. Eine abwechslungsreiche Auswahl ist notwendig.",
+    "front": "Warum reicht es nicht, sich nur von Zucker zu ernähren?",
+    "back": "Zucker liefert Energie. Dem Körper fehlen dann aber andere wichtige Nährstoffe, Vitamine, Mineralstoffe und Ballaststoffe. Deshalb braucht er verschiedene Lebensmittel.",
     "subject": "biology",
     "rubric": "bio-metabolism"
   },
   {
     "id": "standard.complex.bio-metabolism.02",
-    "front": "Beschreibe den Weg eines Bissens vom Mund bis zum Dickdarm.",
-    "back": "Nach dem Mund folgen Speiseröhre, Magen, Dünndarm und Dickdarm. Zerlegung, Transport und Aufnahme geschehen an verschiedenen Abschnitten.",
+    "front": "Welchen Weg nimmt ein Bissen vom Mund bis zum Dickdarm?",
+    "back": "Vom Mund gelangt er durch die Speiseröhre in den Magen, dann in den Dünndarm und schließlich in den Dickdarm. Auf diesem Weg wird die Nahrung transportiert und zerlegt. Nährstoffe werden durch die Darmwand aufgenommen.",
     "subject": "biology",
     "rubric": "bio-metabolism"
   },
@@ -22,7 +22,7 @@
   },
   {
     "id": "standard.complex.bio-metabolism.04",
-    "front": "Warum hilft ein funktionierender Blutkreislauf den Körperzellen beim Atmen?",
+    "front": "Wie versorgt der Blutkreislauf die Körperzellen mit Sauerstoff?",
     "back": "Er transportiert Sauerstoff von der Lunge zu Zellen und Kohlenstoffdioxid zurück. Luft selbst strömt nicht durch die Blutgefäße.",
     "subject": "biology",
     "rubric": "bio-metabolism"
@@ -30,7 +30,7 @@
   {
     "id": "standard.complex.bio-metabolism.05",
     "front": "Warum brauchen Muskelzellen neben Glucose auch Sauerstoff für die aerobe Zellatmung?",
-    "back": "Beide werden bei der Umsetzung benötigt. Dabei entstehen unter anderem Wasser und Kohlenstoffdioxid; Energie wird nutzbar gemacht.",
+    "back": "Bei der Zellatmung mit Sauerstoff wird Glucose abgebaut. Dabei entstehen unter anderem Wasser und Kohlenstoffdioxid. Die frei werdende Energie kann die Muskelzelle nutzen.",
     "subject": "biology",
     "rubric": "bio-metabolism"
   },
@@ -43,7 +43,7 @@
   },
   {
     "id": "standard.complex.bio-metabolism.07",
-    "front": "Warum übernehmen Leber und Bauchspeicheldrüse nicht dieselbe Verdauungsaufgabe?",
+    "front": "Welche unterschiedlichen Aufgaben haben Leber und Bauchspeicheldrüse bei der Verdauung?",
     "back": "Die Leber bildet Galle zur Unterstützung der Fettverdauung. Die Bauchspeicheldrüse liefert unter anderem Verdauungsenzyme; sie bildet auch Hormone wie Insulin.",
     "subject": "biology",
     "rubric": "bio-metabolism"
@@ -51,21 +51,21 @@
   {
     "id": "standard.complex.bio-metabolism.08",
     "front": "Wie kann starkes Schwitzen den Wasser- und Salzhaushalt beeinflussen?",
-    "back": "Mit Schweiß gehen Wasser und Salze verloren. Nieren und weitere Regelvorgänge helfen, den Haushalt anzupassen; starke Verluste belasten den Körper.",
+    "back": "Beim Schwitzen verliert der Körper Wasser und Salze. Unter anderem die Nieren helfen, diese Mengen im Körper zu regeln. Große Verluste können den Körper belasten.",
     "subject": "biology",
     "rubric": "bio-metabolism"
   },
   {
     "id": "standard.complex.bio-senses.01",
-    "front": "Warum ist das Wahrnehmen einer Ampelfarbe mehr als Licht im Auge?",
+    "front": "Wie erkennst du, welche Farbe eine Ampel zeigt?",
     "back": "Sinneszellen müssen Licht in Signale umwandeln. Nerven leiten sie weiter, und das Gehirn verarbeitet sie zu einer Wahrnehmung.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
   {
     "id": "standard.complex.bio-senses.02",
-    "front": "Welche Stationen durchläuft Licht bis zur Signalweitergabe an den Sehnerv?",
-    "back": "Es gelangt durch Hornhaut, Pupille und Linse zur Netzhaut. Dort wandeln Lichtsinneszellen die Information um; der Sehnerv führt Signale weiter.",
+    "front": "Welchen Weg nimmt Licht im Auge, und wie gelangt die Information zum Gehirn?",
+    "back": "Licht fällt durch Hornhaut, Pupille und Linse auf die Netzhaut. Dort wandeln Sinneszellen das Licht in Signale um. Der Sehnerv leitet die Signale weiter.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
@@ -78,36 +78,36 @@
   },
   {
     "id": "standard.complex.bio-senses.04",
-    "front": "Was geschieht zwischen einem schwingenden Trommelfell und einem Hörsignal?",
+    "front": "Wie wird aus der Bewegung des Trommelfells ein Signal für das Gehirn?",
     "back": "Gehörknöchelchen übertragen Bewegungen ins Innenohr. Dort werden Haarzellen angeregt; Signale gelangen über den Hörnerv zum Gehirn.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
   {
     "id": "standard.complex.bio-senses.05",
-    "front": "Warum reicht eine einzelne Nervenzelle nicht aus, um einen ganzen Bewegungsablauf zu erklären?",
-    "back": "Wahrnehmung, Verarbeitung und Muskelsteuerung benötigen viele verbundene Zellen. An ihren Kontaktstellen werden Signale weitergegeben und beeinflusst.",
+    "front": "Warum müssen bei einer Bewegung viele Nervenzellen zusammenarbeiten?",
+    "back": "Informationen müssen aufgenommen und verarbeitet werden. Danach brauchen die Muskeln passende Signale. Dafür arbeiten viele Nervenzellen zusammen und geben Signale an ihren Kontaktstellen weiter.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
   {
     "id": "standard.complex.bio-senses.06",
-    "front": "Was unterscheidet das schnelle Zurückziehen der Hand von der bewussten Entscheidung, weiterzuarbeiten?",
-    "back": "Das Zurückziehen kann als Reflex über kurze Schaltwege erfolgen. Die bewusste Entscheidung erfordert zusätzliche Verarbeitung und Abwägung.",
+    "front": "Wie unterscheidet sich ein Reflex von einer bewussten Entscheidung?",
+    "back": "Die Hand kann bei einem Reflex sehr schnell über kurze Nervenwege zurückgezogen werden. Eine bewusste Entscheidung, etwa weiterzuarbeiten, muss zusätzlich im Gehirn verarbeitet und abgewogen werden.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
   {
     "id": "standard.complex.bio-senses.07",
-    "front": "Warum musst du deinem Herzen nicht jeden einzelnen Schlag bewusst befehlen?",
-    "back": "Seine Aktivität entsteht durch körpereigene Steuerung und wird unter anderem vom vegetativen Nervensystem beeinflusst. Bewusste Einzelbefehle sind nicht nötig.",
+    "front": "Warum schlägt dein Herz auch, ohne dass du daran denkst?",
+    "back": "Das Herz hat eine eigene Steuerung für seinen Rhythmus. Unter anderem das vegetative Nervensystem beeinflusst diese Steuerung. Du musst deshalb nicht jeden Schlag bewusst auslösen.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
   {
     "id": "standard.complex.bio-senses.08",
     "front": "Warum ist eine kurze Lernpause oft besser als stundenlanges unkonzentriertes Wiederlesen?",
-    "back": "Aufmerksamkeit lässt nach und Erholung unterstützt das Weiterlernen. Wiederholungen mit eigenen Abrufen und ausreichender Schlaf helfen dem Gedächtnis.",
+    "back": "Wenn deine Aufmerksamkeit nachlässt, kann eine Pause beim Weiterlernen helfen. Auch ausreichender Schlaf und das Wiederholen aus dem Gedächtnis unterstützen das Lernen.",
     "subject": "biology",
     "rubric": "bio-senses"
   },
@@ -120,7 +120,7 @@
   },
   {
     "id": "standard.complex.bio-cells.02",
-    "front": "Eine Zelle besitzt Zellwand, große Vakuole und Chloroplasten. Welche Einordnung passt?",
+    "front": "Eine Zelle hat eine Zellwand, eine große Vakuole und Chloroplasten. Was für eine Zelle ist das?",
     "back": "Eine grüne Pflanzenzelle. Tierzellen besitzen diese Kombination nicht; Membran und Zellplasma haben beide Zelltypen.",
     "subject": "biology",
     "rubric": "bio-cells"
@@ -128,34 +128,34 @@
   {
     "id": "standard.complex.bio-cells.03",
     "front": "Warum können nicht alle gelösten Stoffe frei durch eine Zellmembran gelangen?",
-    "back": "Die Membran ist selektiv durchlässig. Manche Stoffe brauchen bestimmte Transportwege; für einige Transporte wird Energie benötigt.",
+    "back": "Die Zellmembran lässt nur bestimmte Stoffe hindurch. Andere brauchen besondere Transportwege. Manche Transporte kosten die Zelle Energie.",
     "subject": "biology",
     "rubric": "bio-cells"
   },
   {
     "id": "standard.complex.bio-cells.04",
-    "front": "Eine Zelle baut viele Eiweiße auf. Welche Organellen sind direkt dafür nötig?",
-    "back": "Ribosomen bauen die Eiweiße auf. Mitochondrien übernehmen andere Aufgaben, insbesondere bei der nutzbaren Energieversorgung.",
+    "front": "Welche Zellbestandteile bauen Eiweiße auf?",
+    "back": "Die Ribosomen bauen Eiweiße auf. Mitochondrien haben eine andere Aufgabe: Sie helfen der Zelle vor allem dabei, Energie nutzbar zu machen.",
     "subject": "biology",
     "rubric": "bio-cells"
   },
   {
     "id": "standard.complex.bio-cells.05",
-    "front": "Warum wird vor einer gewöhnlichen Mitose die DNA verdoppelt?",
-    "back": "Damit bei der geordneten Verteilung grundsätzlich jede Tochterzelle einen vollständigen entsprechenden Satz an Erbinformation erhalten kann.",
+    "front": "Warum wird die DNA vor einer normalen Mitose verdoppelt?",
+    "back": "Die Erbinformation wird bei der Teilung auf zwei Tochterzellen verteilt. Durch die vorherige Verdopplung kann jede einen vollständigen Satz erhalten.",
     "subject": "biology",
     "rubric": "bio-cells"
   },
   {
     "id": "standard.complex.bio-cells.06",
-    "front": "Warum ist Wasserbewegung durch eine selektiv durchlässige Membran ein besonderer Diffusionsfall?",
-    "back": "Bei Osmose bewegt sich Wasser durch diese Membran entsprechend den Bedingungen der Lösungen. Nicht beliebige gelöste Teilchen müssen dabei hindurchgehen.",
+    "front": "Was bewegt sich bei der Osmose durch eine teilweise durchlässige Membran?",
+    "back": "Wasser bewegt sich durch die Membran. Wie es sich verteilt, hängt von den Lösungen auf beiden Seiten ab. Die darin gelösten Teilchen können nicht unbedingt ebenfalls durch die Membran gelangen.",
     "subject": "biology",
     "rubric": "bio-cells"
   },
   {
     "id": "standard.complex.bio-cells.07",
-    "front": "Warum können gleichartige Erbinformationen dennoch verschiedene Zellaufgaben ermöglichen?",
+    "front": "Warum können Zellen mit gleicher Erbinformation unterschiedliche Aufgaben haben?",
     "back": "In unterschiedlichen Zelltypen sind verschiedene Gene aktiv. Dadurch entstehen etwa Muskel- und Nervenzellen mit unterschiedlichen Eigenschaften.",
     "subject": "biology",
     "rubric": "bio-cells"
@@ -169,8 +169,8 @@
   },
   {
     "id": "standard.complex.bio-ecology.01",
-    "front": "Warum ist ein Aquarium mehr als eine Sammlung von Fischen?",
-    "back": "Wasser, Licht, Temperatur, Pflanzen, Tiere und Mikroorganismen beeinflussen sich. Zusammen bilden sie ein System aus Lebensraum und Lebensgemeinschaft.",
+    "front": "Was gehört zum Ökosystem eines Aquariums?",
+    "back": "Dazu gehören Wasser, Licht und Temperatur sowie Pflanzen, Tiere und Mikroorganismen. Sie beeinflussen sich gegenseitig. Zusammen bilden sie den Lebensraum und seine Lebensgemeinschaft.",
     "subject": "biology",
     "rubric": "bio-ecology"
   },
@@ -190,15 +190,15 @@
   },
   {
     "id": "standard.complex.bio-ecology.04",
-    "front": "Wie unterscheidest du Symbiose und Parasitismus an der Wirkung auf die Partner?",
+    "front": "Was ist der Unterschied zwischen Symbiose und Parasitismus?",
     "back": "Bei Symbiose profitieren beide Partner. Beim Parasitismus nutzt der Parasit den Wirt und schädigt ihn dabei in unterschiedlichem Ausmaß.",
     "subject": "biology",
     "rubric": "bio-ecology"
   },
   {
     "id": "standard.complex.bio-ecology.05",
-    "front": "Warum bedeutet eine große Zahl einer einzigen Tierart noch keine hohe Artenvielfalt?",
-    "back": "Die Zahl beschreibt viele Individuen, nicht viele verschiedene Arten. Artenvielfalt zählt unterschiedliche Arten eines Raums.",
+    "front": "Warum bedeuten viele Tiere nicht automatisch eine große Artenvielfalt?",
+    "back": "Es können sehr viele Tiere derselben Art sein. Für die Artenvielfalt zählt, wie viele verschiedene Arten in einem Gebiet leben.",
     "subject": "biology",
     "rubric": "bio-ecology"
   },
@@ -225,8 +225,8 @@
   },
   {
     "id": "standard.complex.geo-disparities.01",
-    "front": "Warum kann derselbe Landesdurchschnitt sehr unterschiedliche Regionen verdecken?",
-    "back": "Reiche und ärmere Teilräume werden zusammengefasst. Ein Durchschnitt zeigt ihre räumliche Verteilung und Unterschiede nicht einzeln.",
+    "front": "Warum zeigt ein Landesdurchschnitt nicht, wie es jeder einzelnen Region geht?",
+    "back": "Der Durchschnitt fasst reiche und ärmere Regionen zusammen. Du erkennst daran nicht, wo welche Lebensbedingungen herrschen und wie stark sie sich unterscheiden.",
     "subject": "geography",
     "rubric": "geo-disparities"
   },
@@ -261,14 +261,14 @@
   {
     "id": "standard.complex.geo-disparities.06",
     "front": "Was unterscheidet einen Push- von einem Pull-Faktor bei Migration?",
-    "back": "Push-Faktoren begünstigen das Verlassen eines Herkunftsorts, etwa Unsicherheit. Pull-Faktoren machen einen Zielort attraktiv, etwa konkrete Arbeitsperspektiven.",
+    "back": "Push-Faktoren sind Gründe, den Herkunftsort zu verlassen, zum Beispiel Unsicherheit. Pull-Faktoren ziehen Menschen zu einem Zielort, zum Beispiel die Aussicht auf Arbeit.",
     "subject": "geography",
     "rubric": "geo-disparities"
   },
   {
     "id": "standard.complex.geo-disparities.07",
-    "front": "Warum ist BIP pro Kopf nicht dasselbe wie das persönliche Einkommen einer Bewohnerin?",
-    "back": "Es teilt Wirtschaftsleistung rechnerisch durch die Bevölkerung. Die Leistung wird nicht gleichmäßig als Einkommen an alle ausgezahlt.",
+    "front": "Warum ist das BIP pro Kopf nicht das persönliche Einkommen jedes Menschen?",
+    "back": "Für das BIP pro Kopf wird die Wirtschaftsleistung durch die Einwohnerzahl geteilt. Das ist ein rechnerischer Durchschnitt. Niemand bekommt diesen Betrag automatisch als Einkommen ausgezahlt.",
     "subject": "geography",
     "rubric": "geo-disparities"
   },
@@ -282,7 +282,7 @@
   {
     "id": "standard.complex.geo-americas.01",
     "front": "Welche Ozeane begrenzen den amerikanischen Doppelkontinent im Westen und Osten?",
-    "back": "Im Westen der Pazifik, im Osten der Atlantik. Die Lage hilft, Handelswege und Klimafaktoren räumlich einzuordnen.",
+    "back": "Im Westen liegt der Pazifik, im Osten der Atlantik. Diese Lage hilft dir, Handelswege und Einflüsse auf das Klima zu verstehen.",
     "subject": "geography",
     "rubric": "geo-americas"
   },
@@ -302,8 +302,8 @@
   },
   {
     "id": "standard.complex.geo-americas.04",
-    "front": "Warum betrifft Schutz im Amazonasbecken mehrere Staaten?",
-    "back": "Flussgebiet, Regenwald und ökologische Beziehungen überschreiten Staatsgrenzen. Entscheidungen in einem Teilraum können andere Teile beeinflussen.",
+    "front": "Warum müssen beim Schutz des Amazonasgebiets mehrere Staaten zusammenarbeiten?",
+    "back": "Der Fluss, der Regenwald und die Beziehungen zwischen den Lebewesen enden nicht an Staatsgrenzen. Was in einem Teil des Gebiets geschieht, kann deshalb andere Teile beeinflussen.",
     "subject": "geography",
     "rubric": "geo-americas"
   },
@@ -323,8 +323,8 @@
   },
   {
     "id": "standard.complex.geo-americas.07",
-    "front": "Warum ist „die amerikanische Kultur“ als einzige Beschreibung zu ungenau?",
-    "back": "Indigene Geschichte, Kolonisierung und unterschiedliche Migration haben vielfältige Gesellschaften geprägt. Regionen und Gruppen unterscheiden sich stark.",
+    "front": "Warum ist es zu ungenau, von nur einer amerikanischen Kultur zu sprechen?",
+    "back": "Die Geschichte der indigenen Bevölkerung, die Kolonisierung und verschiedene Einwanderungsbewegungen haben viele unterschiedliche Gesellschaften geprägt. Die Regionen und Bevölkerungsgruppen unterscheiden sich stark.",
     "subject": "geography",
     "rubric": "geo-americas"
   },
@@ -345,7 +345,7 @@
   {
     "id": "standard.complex.geo-usa.02",
     "front": "Wie kann eine stillgelegte Fabrik nach Strukturwandel weitergenutzt werden?",
-    "back": "Zum Beispiel für neue Betriebe, Bildung oder Wohnen, wenn Zustand und Planung passen. Umnutzung benötigt Investitionen und gegebenenfalls Altlastensanierung.",
+    "back": "Zum Beispiel für neue Betriebe, Wohnungen oder Bildungseinrichtungen. Dafür müssen Gebäude und Planung geeignet sein. Die Umnutzung kostet Geld; manchmal müssen auch alte Schadstoffe beseitigt werden.",
     "subject": "geography",
     "rubric": "geo-usa"
   },
@@ -358,7 +358,7 @@
   },
   {
     "id": "standard.complex.geo-usa.04",
-    "front": "Warum hängt die Auswahl einer Feldfrucht auch vom Absatzmarkt ab?",
+    "front": "Warum hängt die Wahl der angebauten Pflanzen auch davon ab, wer sie kauft?",
     "back": "Anbau muss sich wirtschaftlich lohnen. Transport, Verarbeitung und Nachfrage beeinflussen, welche Produkte unter geeigneten Naturbedingungen angebaut werden.",
     "subject": "geography",
     "rubric": "geo-usa"
@@ -380,7 +380,7 @@
   {
     "id": "standard.complex.geo-usa.07",
     "front": "Warum ist für einen Hafen an der Pazifikküste eine gute Bahnverbindung ins Landesinnere wichtig?",
-    "back": "Importierte und exportierte Güter brauchen einen Anschluss an Produktions- und Absatzräume. Die Küstenlage allein reicht nicht.",
+    "back": "Waren müssen vom Hafen zu Betrieben und Käufern im Landesinneren kommen oder von dort zum Hafen gelangen. Eine gute Lage an der Küste allein reicht dafür nicht.",
     "subject": "geography",
     "rubric": "geo-usa"
   },
@@ -407,15 +407,15 @@
   },
   {
     "id": "standard.complex.geo-eu.03",
-    "front": "Warum sind Eurogebiet und Schengen-Raum keine austauschbaren Begriffe?",
-    "back": "Das Eurogebiet betrifft die gemeinsame Währung, Schengen vor allem Grenzkontrollen. Die teilnehmenden Staaten müssen nicht deckungsgleich sein.",
+    "front": "Was ist der Unterschied zwischen Eurogebiet und Schengen-Raum?",
+    "back": "Im Eurogebiet wird der Euro als gemeinsame Währung verwendet. Beim Schengen-Raum geht es vor allem um Grenzkontrollen. Die beiden Gruppen von Staaten sind nicht unbedingt gleich.",
     "subject": "geography",
     "rubric": "geo-eu"
   },
   {
     "id": "standard.complex.geo-eu.04",
-    "front": "Warum arbeiten Parlament, Rat der EU und Kommission bei vielen Gesetzen zusammen?",
-    "back": "Sie haben verschiedene Rollen im Verfahren: Vorschläge, demokratische Vertretung und Vertretung der Mitgliedstaaten. Keine dieser Rollen ersetzt alle anderen.",
+    "front": "Warum arbeiten Europäisches Parlament, Rat der EU und Kommission bei vielen Gesetzen zusammen?",
+    "back": "Sie haben unterschiedliche Aufgaben: Die Kommission macht Vorschläge. Das Parlament vertritt die Bürgerinnen und Bürger, der Rat der EU die Mitgliedstaaten. Keine dieser Aufgaben ersetzt die anderen.",
     "subject": "geography",
     "rubric": "geo-eu"
   },
@@ -436,7 +436,7 @@
   {
     "id": "standard.complex.geo-eu.07",
     "front": "Wie können ein Hafen und ein europäischer Verkehrskorridor gemeinsam wirken?",
-    "back": "Der Hafen verbindet Seeverkehr mit Landwegen. Der Korridor ermöglicht die Weiterverteilung zwischen Produktions- und Absatzräumen.",
+    "back": "Der Hafen verbindet Schiffe mit den Verkehrswegen an Land. Über den Verkehrskorridor gelangen Waren weiter zu den Orten, an denen sie hergestellt oder gebraucht werden.",
     "subject": "geography",
     "rubric": "geo-eu"
   },
@@ -450,7 +450,7 @@
   {
     "id": "standard.complex.geo-germany.01",
     "front": "Warum unterscheidet sich die Landwirtschaft im Alpenraum von der im Norddeutschen Tiefland?",
-    "back": "Relief, Höhenlage, Klima und Böden bieten andere Bedingungen. Steile Hänge erschweren etwa großflächigen Maschineneinsatz.",
+    "back": "Berge und Täler, Höhenlage, Klima und Böden unterscheiden sich. Steile Hänge machen es zum Beispiel schwerer, große Landwirtschaftsmaschinen einzusetzen.",
     "subject": "geography",
     "rubric": "geo-germany"
   },
@@ -471,14 +471,14 @@
   {
     "id": "standard.complex.geo-germany.04",
     "front": "Wie kann eine frühere Zeche zum Bildungs- oder Kulturstandort werden?",
-    "back": "Gebäude und Flächen können nach geeigneter Sicherung und Planung umgenutzt werden. Das schafft neue Funktionen, ersetzt aber nicht automatisch alle früheren Arbeitsplätze.",
+    "back": "Nach einer Prüfung und Sicherung können Gebäude und Flächen zum Beispiel für Bildung oder Kultur genutzt werden. So entstehen neue Aufgaben für den Standort. Nicht alle früheren Arbeitsplätze werden dadurch automatisch ersetzt.",
     "subject": "geography",
     "rubric": "geo-germany"
   },
   {
     "id": "standard.complex.geo-germany.05",
     "front": "Warum kann ein deutsches Exportprodukt zugleich viele importierte Teile enthalten?",
-    "back": "Produktion ist arbeitsteilig organisiert. Bauteile und Rohstoffe werden aus anderen Ländern bezogen und hier weiterverarbeitet.",
+    "back": "Für ein Produkt übernehmen oft Betriebe in mehreren Ländern verschiedene Arbeitsschritte. Bauteile und Rohstoffe werden nach Deutschland geliefert, hier weiterverarbeitet und später als fertiges Produkt exportiert.",
     "subject": "geography",
     "rubric": "geo-germany"
   },
@@ -492,7 +492,7 @@
   {
     "id": "standard.complex.geo-germany.07",
     "front": "Warum braucht der Ausbau erneuerbarer Stromerzeugung auch Leitungen und Abstimmung?",
-    "back": "Erzeugungsorte und Verbrauch liegen oft auseinander. Netze, Flexibilität und Planung müssen schwankende Einspeisung und Bedarf zusammenbringen.",
+    "back": "Strom wird oft weit entfernt von den Orten erzeugt, an denen er gebraucht wird. Außerdem schwanken Wind- und Solarstrom. Deshalb müssen Leitungen und Planung dafür sorgen, dass Erzeugung und Verbrauch zusammenpassen.",
     "subject": "geography",
     "rubric": "geo-germany"
   },
@@ -505,8 +505,8 @@
   },
   {
     "id": "standard.complex.soc-family.01",
-    "front": "Warum lässt sich aus „alleinerziehend“ nicht auf schlechte Fürsorge schließen?",
-    "back": "Eine Familienform sagt allein nichts über Zuwendung oder Verlässlichkeit aus. Entscheidend ist, wie Bedürfnisse und Versorgung der Beteiligten erfüllt werden.",
+    "front": "Warum sagt die Familienform allein nichts darüber aus, wie gut ein Kind versorgt wird?",
+    "back": "Auch eine alleinerziehende Person kann liebevoll und verlässlich für ein Kind sorgen. Entscheidend ist, ob die Menschen füreinander da sind und die nötige Versorgung und Unterstützung erhalten.",
     "subject": "social",
     "rubric": "soc-family"
   },
@@ -526,21 +526,21 @@
   },
   {
     "id": "standard.complex.soc-family.04",
-    "front": "Warum kann ein Haushaltsplan mit nur „Putzen“ unsichtbare Arbeit übersehen?",
-    "back": "Planung, Einkaufen, Termine und Betreuung kosten ebenfalls Zeit. Eine faire Verteilung muss auch diese Organisationsarbeit berücksichtigen.",
+    "front": "Warum gehört zur Hausarbeit mehr als Putzen?",
+    "back": "Auch Einkaufen, Termine planen und Betreuung kosten Zeit. Wenn Aufgaben fair verteilt werden sollen, muss diese Arbeit mitgezählt werden.",
     "subject": "social",
     "rubric": "soc-family"
   },
   {
     "id": "standard.complex.soc-family.05",
-    "front": "Wie erkennst du an einem Haushaltsplan, ob ein neuer Ratenkauf tragbar wäre?",
-    "back": "Vergleiche die zusätzliche regelmäßige Rate mit dem Geld nach notwendigen Ausgaben und Rücklagen. Ein niedriger Einzelbetrag sagt allein wenig über die Tragbarkeit.",
+    "front": "Wie prüfst du mit einem Haushaltsplan, ob du dir einen Ratenkauf leisten kannst?",
+    "back": "Prüfe, wie viel Geld nach notwendigen Ausgaben und Rücklagen übrig bleibt. Reicht es jeden Monat für die zusätzliche Rate? Eine kleine Rate allein bedeutet noch nicht, dass du sie dir leisten kannst.",
     "subject": "social",
     "rubric": "soc-family"
   },
   {
     "id": "standard.complex.soc-family.06",
-    "front": "Eine Person arbeitet und pflegt Angehörige. Was ist ein Rollenkonflikt daran?",
+    "front": "Eine Person arbeitet und pflegt Angehörige. Wie kann daraus ein Rollenkonflikt entstehen?",
     "back": "Beruf und Pflege können gleichzeitig Zeit und Einsatz verlangen. Widersprüchliche Erwartungen lassen sich durch Absprachen und Unterstützung eher bewältigen.",
     "subject": "social",
     "rubric": "soc-family"
@@ -568,36 +568,36 @@
   },
   {
     "id": "standard.complex.soc-leisure.02",
-    "front": "In einer Gruppe heißt es „Alle machen mit“. Warum ist das kein guter Grund für Konsum?",
-    "back": "Die Gruppenerwartung ersetzt keine eigene Entscheidung über Risiken und Grenzen. Ein Nein darf bestehen bleiben, auch wenn andere anders entscheiden.",
+    "front": "Warum musst du bei Alkohol oder anderen Suchtmitteln nicht mitmachen, nur weil die Gruppe es tut?",
+    "back": "Du entscheidest selbst über deine Grenzen. Gruppendruck sagt nichts darüber aus, wie riskant der Konsum ist. Dein Nein gilt auch dann, wenn andere mitmachen.",
     "subject": "social",
     "rubric": "soc-leisure"
   },
   {
     "id": "standard.complex.soc-leisure.03",
-    "front": "Warum schützt der legale Verkauf einer Zigarette nicht vor Gesundheitsschäden?",
-    "back": "Rechtliche Zulassung und gesundheitliche Unbedenklichkeit sind verschieden. Tabakrauch enthält Schadstoffe, Nikotin kann abhängig machen.",
+    "front": "Warum sind Zigaretten gesundheitsschädlich, obwohl sie legal verkauft werden?",
+    "back": "Dass ein Produkt verkauft werden darf, bedeutet nicht, dass es ungefährlich ist. Tabakrauch enthält Schadstoffe, und Nikotin kann abhängig machen.",
     "subject": "social",
     "rubric": "soc-leisure"
   },
   {
     "id": "standard.complex.soc-leisure.04",
-    "front": "Eine Person konsumiert weiter, obwohl Ausbildung und Beziehungen leiden. Welches Warnzeichen ist das?",
-    "back": "Fortsetzung trotz erkennbarer Schäden kann auf eine problematische Entwicklung hinweisen. Eine fachliche Beratung ist sinnvoll; eine Ferndiagnose reicht nicht.",
+    "front": "Jemand konsumiert weiter, obwohl Ausbildung und Beziehungen darunter leiden. Worauf kann das hinweisen?",
+    "back": "Das kann ein Warnzeichen für problematischen Konsum sein. Fachliche Beratung kann helfen. Aus dieser Beobachtung allein lässt sich aber keine Diagnose stellen.",
     "subject": "social",
     "rubric": "soc-leisure"
   },
   {
     "id": "standard.complex.soc-leisure.05",
-    "front": "Warum solltest du bei einem digitalen Spiel auch die Bezahlmechanik prüfen?",
-    "back": "Kostenpflichtige Zufallsangebote oder ständiger Kaufdruck können finanzielle Risiken schaffen. Nicht jedes Spiel ist Glücksspiel, aber Geldmechaniken verdienen Aufmerksamkeit.",
+    "front": "Warum solltest du prüfen, wie ein digitales Spiel Geld verdient?",
+    "back": "Zufallsangebote gegen Geld und ständige Kaufaufforderungen können zu hohen Ausgaben führen. Nicht jedes Spiel ist Glücksspiel. Trotzdem lohnt es sich, auf die Kaufangebote zu achten.",
     "subject": "social",
     "rubric": "soc-leisure"
   },
   {
     "id": "standard.complex.soc-leisure.06",
-    "front": "Warum lässt sich das Risiko zweier gemeinsam genommener Substanzen nicht einfach addieren?",
-    "back": "Stoffe können sich gegenseitig verstärken oder ihre Wirkung verändern. Auch Person und Situation beeinflussen das Risiko; eine sichere Wirkung ist nicht ableitbar.",
+    "front": "Warum kann es besonders riskant sein, zwei Suchtmittel zusammen einzunehmen?",
+    "back": "Die Stoffe können sich gegenseitig verstärken oder anders wirken als einzeln. Wie sie wirken, hängt auch von der Person und der Situation ab. Aus den Einzelwirkungen lässt sich deshalb keine sichere gemeinsame Wirkung ableiten.",
     "subject": "social",
     "rubric": "soc-leisure"
   },
@@ -632,7 +632,7 @@
   {
     "id": "standard.complex.soc-media.03",
     "front": "Ein echtes Foto wird mit falschem Aufnahmeort geteilt. Warum ist der Beitrag irreführend?",
-    "back": "Das Bild kann authentisch sein, der behauptete Zusammenhang aber falsch. Prüfe Ort, Datum und ursprüngliche Veröffentlichung gemeinsam.",
+    "back": "Das Foto selbst kann echt sein, obwohl der behauptete Ort falsch ist. Prüfe deshalb, wo und wann es aufgenommen und zuerst veröffentlicht wurde.",
     "subject": "social",
     "rubric": "soc-media"
   },
@@ -653,7 +653,7 @@
   {
     "id": "standard.complex.soc-media.06",
     "front": "Warum kann dein Nachrichtenfeed andere Themen zeigen als der einer anderen Person?",
-    "back": "Auswahlverfahren berücksichtigen unter anderem Verhalten und Interessen. Ein persönlicher Feed ist deshalb keine vollständige Übersicht der Wirklichkeit.",
+    "back": "Plattformen wählen Beiträge unter anderem nach deinen Interessen und deinem Verhalten aus. Deshalb sieht nicht jeder dieselben Inhalte. Dein Feed zeigt also nur einen Ausschnitt der Wirklichkeit.",
     "subject": "social",
     "rubric": "soc-media"
   },
@@ -694,7 +694,7 @@
   },
   {
     "id": "standard.complex.soc-state.04",
-    "front": "Welche staatliche Ebene ist bei Müllabfuhr und örtlichen Straßen häufig besonders nah am Alltag?",
+    "front": "Welche politische Ebene kümmert sich häufig um Müllabfuhr und örtliche Straßen?",
     "back": "Die kommunale Ebene. Aufgaben und genaue Zuständigkeiten hängen von Gesetzen und der örtlichen Organisation ab.",
     "subject": "social",
     "rubric": "soc-state"
@@ -716,7 +716,7 @@
   {
     "id": "standard.complex.soc-state.07",
     "front": "Warum muss eine staatliche Maßnahme verhältnismäßig sein?",
-    "back": "Sie muss einem legitimen Zweck dienen und dafür geeignet, erforderlich und angemessen sein. Nicht jeder nützliche Eingriff ist dadurch schon zulässig.",
+    "back": "Die Maßnahme muss ein erlaubtes Ziel verfolgen. Sie muss dafür geeignet und nötig sein und darf die Betroffenen nicht unangemessen belasten. Nur weil ein Eingriff nützlich ist, ist er noch nicht erlaubt.",
     "subject": "social",
     "rubric": "soc-state"
   },
@@ -729,7 +729,7 @@
   },
   {
     "id": "standard.complex.soc-elections.01",
-    "front": "Eine Person wird zur Offenlegung ihres Stimmzettels gedrängt. Welcher Wahlgrundsatz ist betroffen?",
+    "front": "Jemand wird gedrängt, seinen ausgefüllten Stimmzettel zu zeigen. Welche Wahlgrundsätze werden verletzt?",
     "back": "Vor allem die geheime Wahl; bei Druck auch die freie Wahl. Die persönliche Entscheidung muss selbstbestimmt und unbeobachtet möglich sein.",
     "subject": "social",
     "rubric": "soc-elections"
@@ -743,7 +743,7 @@
   },
   {
     "id": "standard.complex.soc-elections.03",
-    "front": "Eine Person darf wählen, möchte aber auch kandidieren. Welche zwei Rechte sind zu prüfen?",
+    "front": "Was ist der Unterschied zwischen aktivem und passivem Wahlrecht?",
     "back": "Aktives Wahlrecht bedeutet wählen dürfen, passives Wahlrecht kandidieren dürfen. Die gesetzlichen Voraussetzungen können sich unterscheiden.",
     "subject": "social",
     "rubric": "soc-elections"
@@ -765,7 +765,7 @@
   {
     "id": "standard.complex.soc-elections.06",
     "front": "Warum kann eine Wahlumfrage mit kleinen Abständen keine sichere Siegerprognose liefern?",
-    "back": "Stichproben, Unsicherheit und spätere Entscheidungen begrenzen die Aussage. Eine Umfrage ist keine Auszählung aller Stimmen.",
+    "back": "Eine Umfrage befragt nur einen Teil der Wahlberechtigten. Die Ergebnisse sind deshalb unsicher, und Menschen können ihre Entscheidung noch ändern. Eine Umfrage ersetzt nicht die Auszählung der Stimmen.",
     "subject": "social",
     "rubric": "soc-elections"
   },

@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "origin": "/Users/marco/.codex/generated_images/01a26691-ddee-78c1-bf94-58facfcca16b/exec-f1c46df7-2081-4486-a50a-b39bd1389a20.png",
+  "prompt": "Use case: product-mockup. Asset type: seamless material tile for a photorealistic vintage handheld calculator user interface, to be tinted with CSS. Generate one square 1024x1024 edge-to-edge neutral middle-grey aged ABS plastic surface, realistic extremely fine pebbled moulded plastic grain, a few small hairline scratches and gently polished finger wear. Macro material photograph, perfect orthographic straight-on view. Spatially uniform flat soft illumination, no large directional lighting, no vignette or gradient. Grain should remain legible at UI scale without looking like stone, fabric or concrete. Seamless tileable texture with matching edges. Entire image is just the continuous material, no object, no border, no text, no marks or lettering, no keys, no logos, no frame. Strictly grayscale.",
+  "format": "WebP",
+  "conversion": "cwebp -m 6 -size 145000 -pass 10; conversion only; original dimensions retained",
+  "purpose": "Reusable neutral grayscale material for four LernKick calculator skins"
+}

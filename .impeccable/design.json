@@ -247,6 +247,24 @@
       "background": "src/design/pink-waves.webp",
       "reference": "Nutzerreferenz Abstrakte Magenta-Lichtwellen.png",
       "scope": "Optionales Theme; Standard unverändert; Hauptaktion Orange; Auswahl Magenta; helle Karten, dunkler Pflaumenhintergrund."
+    },
+    "calculatorSkins": {
+      "approvedAt": "2026-12-11",
+      "source": "src/design/themes.css",
+      "selection": "src/design/themes.ts",
+      "ids": [
+        "klassik",
+        "pink",
+        "aluminium",
+        "retro"
+      ],
+      "materials": [
+        "public/design/calculator-plastic.webp",
+        "public/design/calculator-metal.webp",
+        "public/design/calculator-keycap.webp",
+        "public/design/calculator-rim.webp"
+      ],
+      "preserveSemanticFeedback": true
     }
   },
   "components": [

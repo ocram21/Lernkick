@@ -60,7 +60,7 @@ test('Tafelwerk funktioniert offline und erhält Lernstände und gespeicherte Ru
 });
 test('Fertige Addition mit Überträgen bleibt auch in Pink und Kompakt stellenrichtig',async({page})=>{
  await page.setViewportSize({width:320,height:568});await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();await page.getByRole('switch',{name:'Kompakt',exact:true}).click();
+ await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();await page.getByRole('switch',{name:'Kompakt',exact:true}).click();
  await page.getByRole('button',{name:'Ausgang',exact:true}).click();await openMath(page);await page.getByRole('button',{name:'Schriftlich rechnen',exact:true}).click();await page.locator('[data-lesson="schriftlich-addieren"]').click();
  await expect(page.locator('.written-reference text[font-size="15"]')).toHaveCount(2);
  const columns=await page.locator('.written-reference text[data-column="2"]').evaluateAll(els=>els.map(el=>{const r=el.getBoundingClientRect();return r.x+r.width/2;}));
@@ -127,7 +127,7 @@ for(const {width,height} of [{width:320,height:568},{width:390,height:667},{widt
 
 for(const pink of [false,true])test(`Tafelwerk übernimmt Lernkasten-Kacheln und violette Auswahl: Pink ${pink}`,async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();await page.getByRole('button',{name:'Ausgang',exact:true}).click();}
+ if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();await page.getByRole('button',{name:'Ausgang',exact:true}).click();}
  await page.getByRole('button',{name:'Lernkasten',exact:true}).click();
  const dimensions=await page.locator('.box-subjects button').evaluateAll(els=>els.map(el=>{const s=getComputedStyle(el);return [s.aspectRatio,s.borderRadius,s.minHeight];}));
  await page.getByRole('button',{name:'Tafelwerk',exact:true}).click();
@@ -165,7 +165,7 @@ for(const viewport of [{width:320,height:568},{width:844,height:390}])test(`Fäc
 
 for(const pink of [false,true])test(`Winkelmesser und Kreiszeichnungen sind selbsterklärend und passen auf das Handy Pink ${pink}`,async({page})=>{
  await page.setViewportSize({width:320,height:568});await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();}
+ if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();}
  await openMath(page);await page.getByRole('button',{name:'Geometrie',exact:true}).click();
  for(const id of ['winkel-messen','kreis']){
   await page.locator(`[data-lesson="${id}"]`).click();
@@ -178,7 +178,7 @@ for(const pink of [false,true])test(`Winkelmesser und Kreiszeichnungen sind selb
 
 for(const pink of [false,true])test(`Neue Nachschlagezeichnungen und Beispiele aus dem Prüfprotokoll Pink ${pink}`,async({page})=>{
  await page.setViewportSize({width:320,height:568});await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();}
+ if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();}
  await openMath(page);
  for(const [id,step] of [['pythagoras',0],['aehnlichkeit',0],['tafelprojektion',0],['winkelbeziehungen',0],['brueche-ungleich',0]] as const){
   const lesson=data.lessons.find(item=>item.id===id)!,category=data.categories.find(item=>item.id===lesson.category)!;

@@ -9,7 +9,7 @@ function persist(){send({type:'gold-runner:progress',current,completed});}
 // Size both dimensions explicitly: percentage max-height on an intrinsic
 // canvas can otherwise crop original bottom rows in short landscape grids.
 const resize=new ResizeObserver(()=>{const stage=canvas.parentElement,r=stage.getBoundingClientRect(),width=Math.min(r.width,r.height*WIDTH/HEIGHT);canvas.style.width=`${width}px`;canvas.style.height=`${width*HEIGHT/WIDTH}px`;});resize.observe(canvas.parentElement);
-const colors={ground:'#2b2d39',panel:'#494b57',ink:'#ecedf1',accent:'#00789a',gold:'#e79e35',enemy:'#ce4454',teal:'#12a49a',brick:'#86509b'};
+const colors={ground:'#2b2d39',panel:'#494b57',ink:'#ecedf1',accent:'#00789a',gold:'#e79e35',enemy:'#ce4454',teal:'#12a49a',brick:'#86509b',buttonInk:'#ecedf1'};
 function load(n,save=true){current=Math.min(100,Math.max(1,n));engine=new GoldRunner(levels[current-1]);$('level').value=String(current);paused=false;winWait=0;reported=false;keys.clear();touches.clear();dig=0;acc=0;update();draw();if(save)persist();}
 function update(){
  const gold=`Gold: ${engine.remaining}`;if($('gold').value!==gold)$('gold').value=gold;
@@ -68,6 +68,7 @@ window.addEventListener('message',e=>{
  if(e.origin!==location.origin||e.source!==parent)return;const v=e.data;
  if(v?.type==='gold-runner:configure'){
   if(v.colors)for(const k of Object.keys(colors))if(typeof v.colors[k]==='string'&&CSS.supports('color',v.colors[k])){colors[k]=v.colors[k];document.documentElement.style.setProperty(`--${k}`,v.colors[k]);}
+  if(typeof v.material==='string'&&/^url\(["']?\//.test(v.material))document.documentElement.style.setProperty('--keycap-material',v.material);
   if(Number.isInteger(v.current)&&v.current>=1&&v.current<=100&&levels){completed=Array.isArray(v.completed)?v.completed.filter(n=>Number.isInteger(n)&&n>=1&&n<=100):[];load(v.current,false);}
  }
 });

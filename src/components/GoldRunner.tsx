@@ -8,7 +8,7 @@ export function GoldRunner({progress,onProgress,onBack}:{progress?:GoldRunnerPro
    const value=event.data;
    if(value?.type==='gold-runner:ready'){
     const css=getComputedStyle(document.documentElement),token=(name:string)=>css.getPropertyValue(name).trim();
-    frame.current?.contentWindow?.postMessage({type:'gold-runner:configure',...(latest.current.progress??{current:1,completed:[]}),colors:{ground:token('--calc-display'),panel:token('--calc-housing'),ink:token('--calc-ink'),accent:token('--calc-petrol'),gold:token('--calc-orange'),enemy:token('--calc-red'),teal:token('--calc-teal'),brick:token('--calc-violet')}},location.origin);setReady(true);
+    frame.current?.contentWindow?.postMessage({type:'gold-runner:configure',...(latest.current.progress??{current:1,completed:[]}),colors:{ground:token('--calc-display'),panel:token('--surface'),ink:token('--calc-ink'),accent:token('--calc-petrol'),gold:token('--calc-orange'),enemy:token('--calc-red'),teal:token('--calc-teal'),brick:token('--calc-violet'),buttonInk:token('--surface-ink')},material:token('--cap-material')},location.origin);setReady(true);
    }
    if(value?.type==='gold-runner:progress'){const parsed=goldRunnerProgressSchema.safeParse(value);if(parsed.success)latest.current.onProgress(parsed.data);}
    if(value?.type==='gold-runner:back')latest.current.onBack();

@@ -134,7 +134,7 @@
 :root[data-theme] .level-choice input:checked+span{background:var(--calc-violet);border-color:var(--calc-violet);color:var(--calc-ink)}
 :root[data-theme] .level-choice input:disabled+span{opacity:1;background:var(--calc-number);border-color:var(--calc-housing);color:var(--calc-ink);box-shadow:none;cursor:not-allowed}
 :root[data-theme] .level-choice input:focus-visible+span{outline:3px solid var(--calc-orange);outline-offset:3px}
-</style>
+:root[data-theme] button,:root[data-theme] .level-choice span{background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply}:root[data-theme] body{background-blend-mode:soft-light}:root[data-theme] .primary{color:var(--action-main-ink)}:root:is([data-theme=retro],[data-theme=aluminium]){color-scheme:light}</style>
 </head>
 <body>
   <main class="shell">
@@ -189,7 +189,7 @@
     let lastInteraction=0;
     function reportActivity(event){if(!event.isTrusted||document.hidden||!state.running||paused)return;const now=Date.now(),gap=now-lastInteraction;lastInteraction=now;if(gap>0&&gap<=30000&&parent!==window)parent.postMessage({type:'lernkick:activity',id:state.currentRound?.resultId,milliseconds:gap},location.origin);}
     window.addEventListener('pointerdown',reportActivity);window.addEventListener('keydown',reportActivity);document.addEventListener('visibilitychange',()=>lastInteraction=0);
-    window.addEventListener('message',event=>{if(event.origin===location.origin&&event.source===parent&&event.data?.type==='lernkick:theme'){document.documentElement.dataset.theme=event.data.theme;document.documentElement.dataset.compact=String(Boolean(event.data.compact));for(const key of ['--theme-background','--surface-ink','--surface-muted','--theme-selection','--theme-outline','--theme-shadow','--action-main','--action-main-ink','--action-selection','--action-selection-ink','--action-neutral','--action-neutral-ink','--page','--surface','--ink','--muted','--accent','--line','--cell','--stimulus','--calc-housing','--calc-display','--calc-number','--calc-petrol','--calc-teal','--calc-red','--calc-orange','--calc-violet','--calc-ink'])if(typeof event.data.palette?.[key]==='string')document.documentElement.style.setProperty(key,event.data.palette[key]);}});
+    window.addEventListener('message',event=>{if(event.origin===location.origin&&event.source===parent&&event.data?.type==='lernkick:theme'){document.documentElement.dataset.theme=event.data.theme;document.documentElement.dataset.compact=String(Boolean(event.data.compact));for(const key of ['--cap-material','--theme-background','--surface-ink','--surface-muted','--theme-selection','--theme-outline','--theme-shadow','--action-main','--action-main-ink','--action-selection','--action-selection-ink','--action-neutral','--action-neutral-ink','--page','--surface','--ink','--muted','--accent','--line','--cell','--stimulus','--calc-housing','--calc-display','--calc-number','--calc-petrol','--calc-teal','--calc-red','--calc-orange','--calc-violet','--calc-ink'])if(typeof event.data.palette?.[key]==='string')document.documentElement.style.setProperty(key,event.data.palette[key]);}});
     const CONFIG = Object.freeze({
       scoredTrials: 24,
       maxErrorsForPromotion: 2,

@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "origin": "/Users/marco/.codex/generated_images/01a26691-ddee-78c1-bf94-58facfcca16b/exec-9c0a1ada-f95f-4c39-98cf-eb57a940f64a.png",
+  "prompt": "Use case: product-mockup. Asset type: reusable opaque grayscale keycap image for CSS multiply tinting in a photorealistic vintage calculator UI. Generate a single blank square calculator keycap viewed perfectly straight-on, orthographic top view, in a square 1024x1024 image. The key fills the square with only a narrow dark recessed surrounding rim. Strongly sculpted rounded corners, subtly concave bright light-grey top face, rounded bevel rising from the dark rim, realistic worn edges, fine hairline scratches, gently polished finger wear and restrained age patina on ABS plastic. Top and left bevel catch soft light; lower bevel has depth and subtle contact shadow. Center large clear pale-grey face suitable for overlaying live text. Opaque background, strictly neutral grayscale so the whole key can be multiply tinted pink, orange, petrol or ivory. Perfectly centered, symmetrical square footprint. No letters, no numbers, no symbols, no icons, no logo, no other objects, no visible surrounding calculator body, no perspective tilt, no transparency.",
+  "format": "WebP",
+  "conversion": "cwebp -m 6 -size 145000 -pass 10; conversion only; original dimensions retained",
+  "purpose": "Reusable neutral grayscale material for four LernKick calculator skins"
+}

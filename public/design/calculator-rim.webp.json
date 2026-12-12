@@ -1,0 +1,26 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "origin": "/Users/marco/.codex/generated_images/01a26691-ddee-78c1-bf94-58facfcca16b/exec-ad1c31dc-cf20-4d23-bce2-e8ec3a7f639e.png",
+  "prompt": "Use case: product-mockup. Asset type: transparent calculator housing frame for CSS border-image nine-slice use. Generate ONLY an empty neutral grayscale vintage handheld calculator housing rim, portrait 2:3 aspect ratio, 1024x1536 pixels. Perfect orthographic straight-on top view. A tall rounded rectangular frame: thin sides approximately 5 percent of total image width, with top and bottom exactly the same physical thickness as the sides. The large center opening is genuinely fully transparent from x=60 to 964 and y=60 to1476 except the rounded inner corners; no surface or panel whatsoever in the central opening. Transparent outside the rounded outer corners too. The frame is neutral medium-grey aged moulded ABS plastic with softly sculpted beveled edges, slightly dark inner recessed edge, worn polished edges, authentic chipped corners and small aged scratches. Uniform subtle studio shading on the frame ONLY. The open center must be actual alpha transparency, not white/black/checkerboard. No buttons, no keys, no display, no screws, no lettering, no icons, no labels, no text, no calculator interior, no plate behind the hole. Composition: outer rim nearly fills the canvas, small 2px outer clearance, clearly visible 50px thick material strips for nine-slice borders. Only one continuous thin rounded rectangular hollow rim. Maintain the 2:3 overall portrait proportions.",
+  "transparent_background": true,
+  "format": "lossless WebP",
+  "conversion": "cwebp -lossless -m 6; no editing or alpha processing; original dimensions retained",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 474322,
+  "recommended_border_image_slice": 110,
+  "alpha_verification": {
+    "has_alpha": true,
+    "center_alpha": 0,
+    "outside_corner_alpha": 0,
+    "central_opening_region": {
+      "left": 110,
+      "top": 110,
+      "right": 914,
+      "bottom": 1426,
+      "maximum_alpha": 1,
+      "nonzero_alpha_pixels": 304
+    }
+  },
+  "note": "Lossless fidelity and original alpha retained; file exceeds the preferred 180KB target. Frame is roughly 72–85px thick, curved corner extent fits a 110px nine-slice; do not use border-image fill."
+}

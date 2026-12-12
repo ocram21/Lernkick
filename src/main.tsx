@@ -11,8 +11,7 @@ import {AccessGate} from './components/AccessGate';
 import './style.css';
 import './design/palette.css';
 import './design/background.css';
-import './design/pink';
-import './design/pink.css';
+
 import './design/actions.css';
 import './design/tafelwerk.css';
 import './design/compact.css';
@@ -21,4 +20,5 @@ import './design/game-updates.css';
 import './design/complexes.css';
 import './design/play-time.css';
 import './design/section-navigation.css';
+import './design/themes.css';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><LoadBoundary><AccessGate><React.Suspense fallback={<main role="status">LernKick wird geladen …</main>}><App /></React.Suspense></AccessGate></LoadBoundary></React.StrictMode>);

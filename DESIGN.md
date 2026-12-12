@@ -257,3 +257,22 @@ Codeknacker nutzt vier unterschiedliche Positionen aus sechs Standardfarben (`ca
 Lernkasten-Auswahl blendet Lernkarte und Abbruch-/Ergebnisbereich aus, ohne den Stand zu löschen. Bei passender unveränderter Auswahl setzt „Lernen beginnen“ die Karte fort, bei geänderter Auswahl gilt die bestehende neue Rundenauswahl. Einstellungen: Hilfe violett (für weißen Text geringfügig dunkleres `#8152ea` statt `#8B5CF6`), Sicherungen schiefergrau `#64748b`, weiße Schrift; Geometrie unverändert. Hauptstädte werden in drei Spalten dargestellt; Beschriftung und Zuordnung bilden eine mindestens 48 px hohe Touchfläche. Vollständiger Prüfumfang und Datenkompatibilität: `docs/GAMES-UPDATE-2026-10-25.md`.
 
 Die Arcade-Felder werden zusätzlich profilgebunden unter `arcade.current` gesichert; ältere Clients dürfen die neuen Code-/Rundendaten nicht durch Entfernen unbekannter Felder dauerhaft löschen. Aktuelle explizite Änderungen und fremde Profile werden von dieser Kompatibilitätswiederherstellung nicht überschrieben.
+
+## Maßgeblich: vier abgegriffene Taschenrechner-Designs, 11.12.2026
+
+Der Nutzer hat vier fotorealistische Entwürfe als auswählbare Designs freigegeben und die Übertragung auf die gesamte App beauftragt. Diese Freigabe ersetzt die Beschränkung auf die bisherige Einzelpalette und den Schalter „Mit Pink“. Die bisherigen Farb-/Pink-Abschnitte dokumentieren den alten Stand; maßgeblich sind jetzt die Rollen in `src/design/themes.css` und die Auswahl in `src/design/themes.ts`.
+
+| Design | Gehäuse / Text | Fachtasten / Text | Anzeige / Text | Charakter |
+|---|---|---|---|---|
+| Klassik | `#373936` / `#f2e7ce` | `#346477` / `#fff5df` | `#b5bb96` / `#242b1e` | Graphit, blau, orange; alter Schulrechner |
+| Pink | `#2b272d` / `#f8e9e9` | `#3c333c` / `#fff0eb` | `#c4b2bc` / `#302430` | Schwarzes Techno-Gehäuse mit kräftigen pinken Funktionstasten |
+| Aluminium | `#aca99d` / `#242a28` | `#2e676b` / `#fff4dc` | `#a9c1bc` / `#24332f` | Gebürstete Metallplatte, Petrol, warme Beschriftung |
+| Retro | `#d0bc93` / `#30291e` | `#e7d2a4` / `#30291f` | `#b7bc95` / `#292d20` | Vergilbtes Elfenbein, Altrosa, Pflaume |
+
+Pink entspricht auf ausdrücklichen Wunsch der zweiten Vorlage, deren ursprünglich grüne Akzente durch Pink ersetzt werden. Die anderen drei Motive bleiben ihrer jeweiligen Material- und Farbwelt treu. Das gilt auch für Einstellungen, Lernkasten, Fachauswahl, Hilfe, PIN-Einstieg, Tafelwerk und Spieloberflächen. Originale Schautafeln und Bilder werden nicht eingefärbt; funktionales Grün/Rot bleibt zusätzlich zu Text und Symbolen erkennbar.
+
+Die Tasten verwenden eine eigene generierte Rasterplatte mit echter gezeichneter Materialstruktur und Gebrauchsspuren. Gehäuse verwenden Kunststoff- oder Metalltexturen. Dateien und vollständige Herkunft/Prompts: `public/design/calculator-*.webp` und die zugehörigen `.webp.json`. Beschriftung, Zähler, Fokus und Bedienelemente bleiben als zugängliche HTML-Oberfläche lebendig; keine beschrifteten Mockups als Hintergrund. Die alte Schiefer-/Wellenwelt wird nicht mehr geladen.
+
+Die Geometrie bleibt responsiv: neun Haupttasten, sichtbare Navigation, mindestens 44 px große Bedienelemente, lesbare Inhalte und eigenes Scrollen langer Untermenüs. Barlow und Barlow Condensed bleiben lokal erhalten. Gehäuse-Ecken 18 px, große Tasten 12 px, kleine Tasten 9 px, LCD 8 px. Plastizität und Verschleiß dürfen die Lesbarkeit nicht verringern. Die Anzeige erhält in allen vier Varianten dunkle, klare Ziffern auf einer ruhigen LCD-Fläche.
+
+`settings.design` ist optional, damit ältere Sicherungen erhalten bleiben. Fehlt es, wird `settings.pink` in Pink bzw. Klassik übersetzt. Ein Designwechsel verändert keine Lernstände, Karten, Runden oder Spielstände. Der PIN-Einstieg übernimmt das gespeicherte Design, ohne den Zugang zu entsperren. Alle Materialdateien werden offline vorgehalten.

@@ -1,7 +1,7 @@
 import {test,expect} from './appTest';
 for(const pink of [false,true])for(const size of [{width:320,height:568},{width:375,height:667},{width:390,height:844},{width:1440,height:900}])test(`UI-Feinschliff ${size.width} Pink ${pink}`,async({page})=>{
  await page.setViewportSize(size);await page.goto('/');await expect(page.locator('.calculator-grid')).toBeVisible();
- if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('switch',{name:'Mit Pink',exact:true}).click();await page.getByRole('button',{name:'Ausgang',exact:true}).click();}
+ if(pink){await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await page.getByRole('radio',{name:'Pink',exact:true}).check();await page.getByRole('button',{name:'Ausgang',exact:true}).click();}
  const geometry=await page.locator('.home-console').evaluate(el=>{const r=el.getBoundingClientRect(),keys=el.querySelectorAll('.calculator-key'),last=keys[keys.length-1].getBoundingClientRect(),style=getComputedStyle(el);return {gap:parseFloat(style.marginTop),bottom:r.bottom-last.bottom,left:keys[0].getBoundingClientRect().left-r.left,highlight:style.boxShadow,bottomEdge:r.bottom,nav:document.querySelector('.bottom-nav')!.getBoundingClientRect().top};});
  expect(geometry.gap).toBe(size.height<=600?12:24);expect(geometry.bottom).toBeCloseTo(18,1);expect(geometry.left).toBeCloseTo(8,1);expect(geometry.highlight).not.toBe('none');expect(geometry.bottomEdge).toBeLessThanOrEqual(geometry.nav);
  expect(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight+1)).toBe(true);

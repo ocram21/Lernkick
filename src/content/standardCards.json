@@ -69,7 +69,7 @@
       "id": "standard.math.v1.010",
       "subject": "math",
       "front": "Was ist eine Gleichung?",
-      "back": "Eine Aussage, dass zwei Terme gleich sind. Eine Lösung macht diese Aussage wahr.",
+      "back": "Eine Gleichung verbindet zwei Rechenausdrücke mit einem Gleichheitszeichen. Wenn du eine Lösung einsetzt, ist die linke Seite genauso groß wie die rechte.",
       "rubric": "arithmetic"
     },
     {
@@ -188,21 +188,21 @@
       "id": "standard.german.v1.012",
       "subject": "german",
       "front": "Was ist eine Inhaltsangabe?",
-      "back": "Eine kurze sachliche Wiedergabe des Wesentlichen eines Textes, meist im Präsens.",
+      "back": "Eine kurze, sachliche Zusammenfassung der wichtigsten Aussagen eines Textes. Sie wird meistens im Präsens geschrieben.",
       "rubric": "texts"
     },
     {
       "id": "standard.german.v1.013",
       "subject": "german",
       "front": "Was ist ein Argument?",
-      "back": "Eine begründende Aussage, die eine Behauptung oder einen Standpunkt stützt.",
+      "back": "Ein Grund, mit dem du eine Behauptung oder deine Meinung stützt.",
       "rubric": "texts"
     },
     {
       "id": "standard.german.v1.014",
       "subject": "german",
       "front": "Was ist ein direktes Zitat?",
-      "back": "Wörtlich übernommener Text, der als Übernahme gekennzeichnet und mit seiner Quelle angegeben wird.",
+      "back": "Wörter, die du genau aus einem anderen Text übernimmst. Du kennzeichnest sie als Zitat und gibst die Quelle an.",
       "rubric": "texts"
     },
     {
@@ -216,7 +216,7 @@
       "id": "standard.social.v1.001",
       "subject": "social",
       "front": "Was bedeutet Demokratie?",
-      "back": "Politische Macht geht vom Volk aus und wird unter anderem durch freie Wahlen und Beteiligung legitimiert.",
+      "back": "In einer Demokratie geht die politische Macht vom Volk aus. Freie Wahlen und andere Formen der Beteiligung geben den Gewählten den Auftrag, Entscheidungen zu treffen.",
       "rubric": "democracy"
     },
     {
@@ -286,7 +286,7 @@
       "id": "standard.social.v1.011",
       "subject": "social",
       "front": "Was ist die Opposition?",
-      "back": "Die parlamentarischen Kräfte, die nicht die Regierung tragen und Alternativen sowie Kritik vertreten.",
+      "back": "Die Parteien und Abgeordneten im Parlament, die nicht zur Regierungsmehrheit gehören. Sie kritisieren die Regierung und schlagen andere Lösungen vor.",
       "rubric": "elections"
     },
     {
@@ -300,7 +300,7 @@
       "id": "standard.social.v1.013",
       "subject": "social",
       "front": "Was ist Diskriminierung?",
-      "back": "Die Benachteiligung von Menschen wegen zugeschriebener oder tatsächlicher Zugehörigkeiten oder Merkmale.",
+      "back": "Menschen werden wegen bestimmter Merkmale oder ihrer tatsächlichen oder vermuteten Gruppenzugehörigkeit benachteiligt.",
       "rubric": "society"
     },
     {
@@ -363,7 +363,7 @@
       "id": "standard.biology.v1.007",
       "subject": "biology",
       "front": "Was ist ein Ökosystem?",
-      "back": "Ein Ökosystem besteht aus Lebewesen und ihrer unbelebten Umwelt, die miteinander in Wechselwirkung stehen.",
+      "back": "Zu einem Ökosystem gehören Lebewesen und die unbelebte Umwelt in ihrem Lebensraum. Sie beeinflussen sich gegenseitig, zum Beispiel die Fische, Pflanzen, das Wasser und das Licht in einem See.",
       "rubric": "ecosystems"
     },
     {
@@ -377,7 +377,7 @@
       "id": "standard.biology.v1.009",
       "subject": "biology",
       "front": "Was ist eine Population?",
-      "back": "Individuen derselben Art, die zu einer bestimmten Zeit in einem Gebiet leben.",
+      "back": "Alle Lebewesen derselben Art, die zur gleichen Zeit in einem bestimmten Gebiet leben.",
       "rubric": "ecosystems"
     },
     {
@@ -517,7 +517,7 @@
       "id": "standard.geography.v1.014",
       "subject": "geography",
       "front": "Was ist Globalisierung?",
-      "back": "Die zunehmende weltweite Verflechtung, etwa durch Handel, Produktion, Kommunikation und Verkehr.",
+      "back": "Länder und Menschen sind weltweit immer stärker verbunden, zum Beispiel durch Handel, die Herstellung von Waren, Kommunikation und Verkehr.",
       "rubric": "globalization"
     },
     {
@@ -532,7 +532,7 @@
       "subject": "math",
       "rubric": "arithmetic",
       "front": "Was ist ein Term?",
-      "back": "Ein Rechenausdruck aus Zahlen, Zeichen und gegebenenfalls Variablen, zum Beispiel 3 · x + 2. Anders als eine Gleichung enthält er kein Gleichheitszeichen."
+      "back": "Ein Rechenausdruck aus Zahlen, Rechenzeichen und manchmal Buchstaben, zum Beispiel 3 · x + 2. Ein Term enthält kein Gleichheitszeichen."
     },
     {
       "id": "standard.math.v2.002",
@@ -559,15 +559,15 @@
       "id": "standard.math.v2.005",
       "subject": "math",
       "rubric": "fractions",
-      "front": "Was bedeutet einen Bruch kürzen?",
-      "back": "Zähler und Nenner werden durch dieselbe von null verschiedene Zahl geteilt. Der Wert bleibt gleich: 6/8 = 3/4."
+      "front": "Wie kürzt du einen Bruch?",
+      "back": "Teile Zähler und Nenner durch dieselbe Zahl. Diese Zahl darf nicht null sein. Der Wert des Bruchs bleibt gleich: 6/8 = 3/4."
     },
     {
       "id": "standard.math.v2.006",
       "subject": "math",
       "rubric": "fractions",
-      "front": "Was bedeutet einen Bruch erweitern?",
-      "back": "Zähler und Nenner werden mit derselben von null verschiedenen Zahl multipliziert. Der Wert bleibt gleich: 1/2 = 3/6."
+      "front": "Wie erweiterst du einen Bruch?",
+      "back": "Multipliziere Zähler und Nenner mit derselben Zahl. Diese Zahl darf nicht null sein. Der Wert des Bruchs bleibt gleich: 1/2 = 3/6."
     },
     {
       "id": "standard.math.v2.007",
@@ -616,7 +616,7 @@
       "subject": "math",
       "rubric": "units",
       "front": "Was ist eine Maßeinheit?",
-      "back": "Ein festgelegter Vergleichsmaßstab für eine Größe, zum Beispiel Meter für Länge oder Kilogramm für Masse. Zu einem Messwert gehört die Einheit."
+      "back": "Eine festgelegte Einheit zum Messen, zum Beispiel Meter für Längen oder Kilogramm für die Masse. Zu einem Messwert gehört immer die Einheit."
     },
     {
       "id": "standard.math.v2.014",
@@ -672,7 +672,7 @@
       "subject": "german",
       "rubric": "syntax",
       "front": "Was sind die vier Fälle?",
-      "back": "Nominativ, Genitiv, Dativ und Akkusativ. Sie zeigen die Rolle eines Nomens oder Pronomens im Satz und beeinflussen zum Beispiel den Artikel."
+      "back": "Nominativ, Genitiv, Dativ und Akkusativ. Der Fall zeigt, welche Aufgabe ein Nomen oder Pronomen im Satz hat. Er beeinflusst zum Beispiel die Form des Artikels."
     },
     {
       "id": "standard.german.v2.007",
@@ -777,7 +777,7 @@
       "subject": "social",
       "rubric": "democracy",
       "front": "Was ist eine politische Partei?",
-      "back": "Eine Vereinigung von Menschen mit gemeinsamen politischen Vorstellungen. Parteien wirken an der politischen Willensbildung mit und stellen Kandidierende für Wahlen auf."
+      "back": "Eine Gruppe von Menschen mit gemeinsamen politischen Vorstellungen. Parteien bringen ihre Ziele in die Politik ein und stellen Kandidatinnen und Kandidaten für Wahlen auf."
     },
     {
       "id": "standard.social.v2.007",
@@ -931,7 +931,7 @@
       "subject": "social",
       "rubric": "economy",
       "front": "Was ist ein Bedürfnis?",
-      "back": "Der Wunsch, einen empfundenen Mangel zu beseitigen. Dazu gehören grundlegende Dinge wie Nahrung und Sicherheit sowie weitere persönliche Wünsche."
+      "back": "Etwas, das ein Mensch braucht oder sich wünscht, weil es ihm fehlt. Dazu gehören zum Beispiel Nahrung und Sicherheit, aber auch persönliche Wünsche."
     },
     {
       "id": "standard.social.v2.029",
@@ -952,7 +952,7 @@
       "subject": "social",
       "rubric": "society",
       "front": "Was bedeutet Integration?",
-      "back": "Die gleichberechtigte Teilhabe am gesellschaftlichen Leben und das Zusammenleben in Vielfalt. Dazu gehören Chancen auf Bildung, Arbeit und Mitwirkung."
+      "back": "Menschen können gleichberechtigt am gesellschaftlichen Leben teilnehmen. Dazu gehören zum Beispiel der Zugang zu Bildung und Arbeit sowie die Möglichkeit, mitzuentscheiden und in Vielfalt zusammenzuleben."
     },
     {
       "id": "standard.social.v2.032",
@@ -1113,7 +1113,7 @@
       "subject": "biology",
       "rubric": "cells",
       "front": "Welche Aufgabe hat der Zellkern?",
-      "back": "Er enthält bei Zellen mit Zellkern den größten Teil der Erbinformation und ist an der Steuerung vieler Zellvorgänge beteiligt."
+      "back": "Bei Zellen mit Zellkern liegt dort der größte Teil der Erbinformation. Der Zellkern hilft dabei, viele Vorgänge in der Zelle zu steuern."
     },
     {
       "id": "standard.biology.v2.020",
@@ -1134,7 +1134,7 @@
       "subject": "biology",
       "rubric": "cells",
       "front": "Was ist ein Chromosom?",
-      "back": "Eine organisierte Struktur aus DNA und zugehörigen Proteinen. Sie trägt Erbinformation und wird bei der Zellteilung verteilt."
+      "back": "Ein Chromosom besteht aus DNA und Eiweißen. Es trägt Erbinformation. Bei einer Zellteilung werden die Chromosomen auf die neuen Zellen verteilt."
     },
     {
       "id": "standard.biology.v2.023",
@@ -1260,7 +1260,7 @@
       "subject": "geography",
       "rubric": "europe",
       "front": "Was ist ein ländlicher Raum?",
-      "back": "Ein Gebiet außerhalb dichter städtischer Ballungsräume, häufig mit Dörfern, kleineren Orten und größeren Freiflächen. Ländliche Räume können sehr unterschiedlich sein."
+      "back": "Ein Gebiet mit weniger dichter Bebauung als in großen Stadtgebieten. Dort gibt es häufig Dörfer, kleinere Orte und größere freie Flächen. Ländliche Räume können trotzdem sehr unterschiedlich sein."
     },
     {
       "id": "standard.geography.v2.006",
@@ -1295,7 +1295,7 @@
       "subject": "geography",
       "rubric": "orientation",
       "front": "Was ist ein Globus?",
-      "back": "Ein verkleinertes kugelförmiges Modell der Erde. Anders als eine flache Weltkarte kann er die Erdoberfläche ohne flächenbedingte Kartenverzerrung darstellen."
+      "back": "Ein verkleinertes, kugelförmiges Modell der Erde. Eine flache Weltkarte muss die gekrümmte Erdoberfläche verzerrt darstellen. Beim Globus ist diese Verzerrung nicht nötig."
     },
     {
       "id": "standard.geography.v2.011",
@@ -1400,7 +1400,7 @@
       "subject": "geography",
       "rubric": "environment",
       "front": "Was ist ein Naturraum?",
-      "back": "Ein Gebiet, das durch natürliche Merkmale wie Relief, Klima, Böden und Gewässer geprägt ist. Menschen können diesen Raum zusätzlich verändern."
+      "back": "Ein Gebiet mit bestimmten natürlichen Merkmalen, zum Beispiel Bergen und Tälern, Klima, Böden und Gewässern. Menschen können einen solchen Raum zusätzlich verändern."
     },
     {
       "id": "standard.geography.v2.026",
@@ -1421,7 +1421,7 @@
       "subject": "geography",
       "rubric": "globalization",
       "front": "Was ist eine Lieferkette?",
-      "back": "Die Folge von Schritten und Beteiligten vom Rohstoff bis zum fertigen Produkt bei den Nutzenden. Diese Schritte können auf viele Länder verteilt sein."
+      "back": "Alle Schritte vom Rohstoff bis zum fertigen Produkt bei den Menschen, die es nutzen. Dazu gehören die beteiligten Betriebe und Transporte. Diese Schritte können auf viele Länder verteilt sein."
     },
     {
       "id": "standard.geography.v2.029",
