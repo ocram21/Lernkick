@@ -17,7 +17,7 @@ test('Update-Button im Header ist sichtbar und erklärt den Offline-Fall',async(
 
 test('Antwort bleibt zwei Sekunden sichtbar; Automatik lässt sich anhalten und fortsetzen',async({page})=>{
   await page.clock.install();await page.goto('/');await page.getByRole('button',{name:/Mathematik, /}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
-  await page.clock.pauseAt(new Date());
+  await page.clock.pauseAt(new Date((await page.evaluate(()=>Date.now()))+10000));
   const answer=()=>answerCorrect(page);
   await answer();await expect(page.locator('.feedback')).toBeVisible();
   // Re-arm via pause so the paused clock controls both timers.
