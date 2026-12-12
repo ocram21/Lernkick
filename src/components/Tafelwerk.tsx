@@ -4,6 +4,7 @@ import { CircleHelp, ChevronLeft, ChevronRight } from 'lucide-react';
 import lessonData from '../content/tafelwerk/math-lessons.json';
 import { formatFractions, fractionParts, renderVisual } from '../content/tafelwerk/visuals';
 import { germanCategories, germanLessons, type GermanLesson } from '../content/tafelwerk/german-lessons';
+import {subjectDiagrams, SubjectDiagram, type DiagramSubject} from '../content/tafelwerk/subject-diagrams';
 
 type Subject = 'Mathematik' | 'Geographie' | 'Sozialkunde' | 'Biologie' | 'Deutsch';
 type Step = { headline:string; formula:string; explanation:string; visual:any; sub?:string };
@@ -32,12 +33,13 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
  const [stepIndex,setStepIndex]=useState(0);
  const [germanCategory,setGermanCategory]=useState<GermanLesson['category']>('grammatik');
  const [germanLesson,setGermanLesson]=useState<GermanLesson|null>(null);
+ const [subjectDiagram,setSubjectDiagram]=useState<(typeof subjectDiagrams)[number]|null>(null);
  const current=lesson?.steps[stepIndex];
  const sectionRef=useRef<HTMLElement>(null);
  const headingRef=useRef<HTMLHeadingElement>(null);
  const lastLessonId=useRef<string|null>(null);
 
- function showLessons(){setGermanLesson(null);setLesson(null);setStepIndex(0);}
+ function showLessons(){setSubjectDiagram(null);setGermanLesson(null);setLesson(null);setStepIndex(0);}
  function openLesson(item:Lesson){
   lastLessonId.current=item.id;
   setLesson(item);
@@ -45,18 +47,18 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
  }
  function selectSubject(item:Subject){
   if(item!==subject)lastLessonId.current=null;
-  setGermanLesson(null);setLesson(null);setStepIndex(0);setSubject(item);
+  setSubjectDiagram(null);setGermanLesson(null);setLesson(null);setStepIndex(0);setSubject(item);
   if(item==='Mathematik'&&!category)setCategory(categories[0]?.id??null);
  }
 
 
  useEffect(()=>{
-  if(lesson||germanLesson)headingRef.current?.focus();
+  if(lesson||germanLesson||subjectDiagram)headingRef.current?.focus();
   else if(lastLessonId.current){
    sectionRef.current?.querySelector<HTMLButtonElement>(`[data-lesson="${lastLessonId.current}"]`)?.focus();
    lastLessonId.current=null;
   }
- },[lesson,germanLesson]);
+ },[lesson,germanLesson,subjectDiagram]);
 
  useEffect(()=>{
   if(lesson)sectionRef.current?.querySelector('.tafelwerk-detail')?.scrollTo(0,0);
@@ -70,12 +72,17 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
   }
  }}>
   {!headerHelp&&<div className="tafelwerk-intro"><button className="box-help" aria-label="Tafelwerk-Hilfe" title="So nutzt du das Tafelwerk" onClick={()=>setHelp(true)}><CircleHelp size={20}/></button></div>}
-   <div className="box-subjects tafelwerk-subject-grid" aria-label="Fach wählen">{subjects.map(({name,short})=><button className="calculator-key subject-key" key={name} data-subject={name} aria-label={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} title={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} aria-pressed={subject===name} onClick={()=>selectSubject(name)}><span className="key-name">{short}</span>{name!=='Mathematik'&&name!=='Deutsch'&&<small>Folgt</small>}</button>)}</div>
+   <div className="box-subjects tafelwerk-subject-grid" aria-label="Fach wählen">{subjects.map(({name,short})=><button className="calculator-key subject-key" key={name} data-subject={name} aria-label={name} title={name} aria-pressed={subject===name} onClick={()=>selectSubject(name)}><span className="key-name">{short}</span></button>)}</div>
 
-  {subject&&subject!=='Mathematik'&&subject!=='Deutsch'&&<>
-   <div className="tafelwerk-heading"><h1>{subject}</h1></div>
-   <div className="tafelwerk-empty"><span>Noch keine Tafeln</span><p>Für {subject} stehen noch keine Nachschlagetafeln bereit. In Mathematik und Deutsch findest du Regeln und Beispiele.</p></div>
-  </>}
+  {subject!=='Mathematik'&&subject!=='Deutsch'&&!subjectDiagram&&<div className="tafelwerk-catalog">
+   <h1 className="deutsch-category-title">{subject}</h1>
+   <div className="tafelwerk-lesson-grid subject-topic-grid" aria-label={`${subject}themen`}>{subjectDiagrams.filter(item=>item.subject===subject as DiagramSubject).map(item=><button className="tafelwerk-lesson-choice" data-lesson={item.id} key={item.id} onClick={()=>{lastLessonId.current=item.id;setSubjectDiagram(item);}}><span>{item.title}</span><ChevronRight size={18}/></button>)}</div>
+  </div>}
+  {subjectDiagram&&<section className="subject-reference-page" aria-labelledby={`${subjectDiagram.id}-title`}>
+   <h1 ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{subjectDiagram.title}</h1>
+   <SubjectDiagram diagram={subjectDiagram}/>
+   <p>{subjectDiagram.summary}</p>
+  </section>}
 
   {subject==='Deutsch'&&!germanLesson&&<>
    <div className="tafelwerk-catalog">

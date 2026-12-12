@@ -411,3 +411,20 @@
 .tafelwerk-geometry-grid .tafelwerk-lesson-symbol{width:20px;height:20px;flex-basis:20px;font-size:13px}
 .tafelwerk-geometry-grid .tafelwerk-lesson-choice>svg{display:none}
 .tafelwerk-geometry-grid .tafelwerk-lesson-choice>span:nth-child(2){overflow-wrap:normal;hyphens:auto}
+
+/* Beschriftete, offline verfügbare Schaubilder für die Sachfächer. */
+.subject-topic-grid .tafelwerk-lesson-choice>span{flex:1;min-width:0}
+.subject-reference-page{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;color:var(--ink)}
+.subject-reference-page h1{margin:0 0 5px;font:700 23px/1.1 'Barlow Condensed',sans-serif}
+.subject-reference-page h1:focus{outline:none}
+.subject-reference-page p{margin:6px 2px;font-size:14px;line-height:1.3}
+.subject-diagram{display:block;width:min(100%,520px);height:auto;max-height:min(45vh,340px);margin:0 auto;background:#f5efdf;color:#293d3b;border:1px solid #87978c;border-radius:10px;font:600 12px Barlow,sans-serif}
+.subject-diagram .diagram-shape,.subject-diagram .diagram-box{fill:#e2eee8;stroke:#375f58;stroke-width:2}
+.subject-diagram .diagram-line,.subject-diagram .diagram-arrow{fill:none;stroke:#375f58;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.subject-diagram .wide{stroke-width:8}
+.subject-diagram .diagram-fill{fill:#9dbfb0;stroke:#375f58;stroke-width:2}
+.subject-diagram .diagram-accent{fill:#c5ded1;stroke:#375f58;stroke-width:4}
+.subject-diagram .diagram-ray{fill:none;stroke:#9b6100;stroke-width:2;stroke-dasharray:4 3}
+.subject-diagram .diagram-sun{fill:#eabe58;stroke:#9b6100;stroke-width:2}
+.subject-diagram .diagram-water{fill:#9bcad9;stroke:#376c79;stroke-width:2}
+@media(min-width:650px) and (max-height:500px){.tafelwerk>.subject-reference-page{grid-column:1/-1}.subject-reference-page{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:3px 12px}.subject-reference-page h1{grid-column:1/-1}.subject-diagram{max-height:100%}.subject-reference-page p{align-self:start}}
