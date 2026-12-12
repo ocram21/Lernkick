@@ -1,6 +1,6 @@
 import {LearningBoxHelp} from './LearningBoxHelp';
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, Info, ChevronLeft, ChevronRight } from 'lucide-react';
+import { CircleHelp, ChevronLeft, ChevronRight } from 'lucide-react';
 import lessonData from '../content/tafelwerk/math-lessons.json';
 import { formatFractions, fractionParts, renderVisual } from '../content/tafelwerk/visuals';
 import { germanLessons, type GermanLesson } from '../content/tafelwerk/german-lessons';
@@ -23,7 +23,7 @@ function TafelSymbol({value}:{value:string}){
  return parts?<span className="fraction fraction-symbol"><span className="top">{parts[0]}</span><span className="bottom">{parts[1]}</span></span>:value;
 }
 
-export function Tafelwerk({initialLessonId}:{initialLessonId?:string}={}){
+export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:string;headerHelp?:boolean}={}){
  const initialLesson=lessons.find(item=>item.id===initialLessonId);
  const [help,setHelp]=useState(false);
  const [subject,setSubject]=useState<Subject>('Mathematik');
@@ -68,7 +68,7 @@ export function Tafelwerk({initialLessonId}:{initialLessonId?:string}={}){
    setStepIndex(index=>Math.max(0,Math.min(lesson.steps.length-1,index+(event.key==='ArrowRight'?1:-1))));
   }
  }}>
-  <div className="tafelwerk-intro"><span className="section-marker box-section-marker" aria-label="Bereich: Tafelwerk"><BookOpen size={23}/></span>{(lesson||germanLesson)&&<button className="tafelwerk-topic-return" onClick={showLessons}><ChevronLeft size={16}/>Themen</button>}<button className="box-help" aria-label="Tafelwerk-Hilfe" title="So nutzt du das Tafelwerk" onClick={()=>setHelp(true)}><Info size={20}/></button></div>
+  {!headerHelp&&<div className="tafelwerk-intro"><button className="box-help" aria-label="Tafelwerk-Hilfe" title="So nutzt du das Tafelwerk" onClick={()=>setHelp(true)}><CircleHelp size={20}/></button></div>}
    <div className="box-subjects tafelwerk-subject-grid" aria-label="Fach wählen">{subjects.map(({name,short})=><button className="calculator-key subject-key" key={name} data-subject={name} aria-label={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} title={name==='Mathematik'||name==='Deutsch'?name:`${name}: noch keine Tafeln`} aria-pressed={subject===name} onClick={()=>selectSubject(name)}><span className="key-name">{short}</span>{name!=='Mathematik'&&name!=='Deutsch'&&<small>Folgt</small>}</button>)}</div>
 
   {subject&&subject!=='Mathematik'&&subject!=='Deutsch'&&<>

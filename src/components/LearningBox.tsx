@@ -1,15 +1,14 @@
 import {cardSelectionKey} from '../learning/selection';
 import {cardSchedule,cardDeadline,cardDue} from '../study/schedule';
 import {useEffect,useRef,useState} from 'react';
-import {Check,Plus,Info,ArrowLeft,Images} from 'lucide-react';
+import {Check,Plus,ArrowLeft} from 'lucide-react';
 import {CardCreateDialog} from './CardCreateDialog';
-import {LearningBoxHelp} from './LearningBoxHelp';
 import {subjectNames,topicsFor,rubricNames,visibleRubric,selectedTopics} from '../study/topics';
 import {standardCards,isStandardCard,cardQueue,rateCard} from '../study/cards';
 import type {Subject,UserData} from '../lib/schema';
 export function LearningBox({data,onChange,onEditing,onPracticing}:{data:UserData;onChange:(data:UserData)=>Promise<boolean>;onExit:()=>void;onEditing:(active:boolean|null)=>void;onPracticing:(active:boolean)=>void}){
  const [busy,setBusy]=useState(false),[choosing,setChoosing]=useState(!data.cardSession||data.cardSession.done||Boolean(data.cardSession.extra)||data.cardSession.selectionKey!==undefined&&data.cardSession.selectionKey!==cardSelectionKey(data.study.box.subject,selectedTopics(data.study.box.subject,data.study.box.rubrics[data.study.box.subject]))),latest=useRef(data);latest.current=data;
- const [adding,setAdding]=useState(false),[help,setHelp]=useState(false),[now,setNow]=useState(Date.now);
+ const [adding,setAdding]=useState(false),[now,setNow]=useState(Date.now);
  const pane=useRef<HTMLDivElement>(null);
  const config=data.study.box,subject=config.subject,selected:readonly string[]=selectedTopics(subject,config.rubrics[subject]),session=data.cardSession?.returnView==='box'&&!data.cardSession.extra?data.cardSession:null;
  const selectionKey=cardSelectionKey(subject,selected),legacySelection=useRef(selectionKey);
@@ -27,7 +26,7 @@ export function LearningBox({data,onChange,onEditing,onPracticing}:{data:UserDat
  function start(){if(session&&!session.done&&session.subject===subject&&session.cards.every(c=>selected.includes(visibleRubric(c.subject,c.rubric)))&&(session.selectionKey??legacySelection.current)===selectionKey){setChoosing(false);return;}if(!queue.length)return;setChoosing(false);void onChange({...latest.current,cardSession:{id:crypto.randomUUID(),subject,cards:queue,returnView:'box',selectionKey,index:0,flipped:false,known:0,done:false}});}
  async function rate(known:boolean){if(!session||!card||!session.flipped||busy||!cardDue(latest.current.study.reviews[card.id],Date.now()))return;setBusy(true);const ratedAt=Date.now(),next=rateCard(latest.current,card.id,known,ratedAt);setNow(ratedAt);await onChange({...next,cardSession:{...session,index:session.index+1<session.cards.length?session.index+1:session.index,known:session.known+Number(known),flipped:false,done:session.index+1===session.cards.length}});setBusy(false);}
  return <section className={`learning-box ${(choosing||!session)?'box-selecting':''}`} data-subject={subject}>
- <div className="box-heading">{running?<button className="exit-button" onClick={backToSelection}><ArrowLeft size={18}/>Zurück</button>:null}<span className="section-marker box-section-marker" aria-label="Bereich: Lernkasten"><Images size={23}/></span><button className="box-help" aria-label="Lernkasten-Hilfe" title="So lernst du mit den Karten" onClick={()=>setHelp(true)}><Info size={20}/></button></div>
+ {running&&<div className="box-heading"><button className="exit-button" onClick={backToSelection}><ArrowLeft size={18}/>Zurück</button></div>}
  {(choosing||!session)&&<div className="box-subjects" aria-label="Fach wählen">{(Object.entries(subjectNames) as [Subject,string][]).map(([id,name])=><button className="calculator-key subject-key" data-module={id} aria-label={name} key={id} aria-pressed={id===subject} onClick={()=>settings({subject:id})}><span className="key-name">{{math:'MA',german:'D',social:'SK',biology:'Bio',geography:'Geo'}[id]}</span></button>)}</div>}
  <div className="box-options" ref={pane}>
  {!choosing&&session?.done&&<><p role="status">Runde geschafft: {session.known} von {session.cards.length} Karten gewusst.</p>{queue.length>0&&<button className="primary" onClick={start}>Nächste Kartenrunde</button>}</>}
@@ -35,6 +34,6 @@ export function LearningBox({data,onChange,onEditing,onPracticing}:{data:UserDat
  {!selected.length?<p role="status">Wähle mindestens ein Thema.</p>:!pool.length?<p role="status">Hier gibt es noch keine passenden Karten. Füge hier eigene Karten hinzu.</p>:!queue.length?<p role="status">Für heute alles erledigt.{nextDue?` Nächste Wiederholung: ${new Date(nextDue).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}.`:" Alle ausgewählten Karten sind gemeistert."}</p>:null}
  {session&&!session.done&&<span className="sr-only" role="status">Eine passende gespeicherte Kartenrunde wird fortgesetzt.</span>}<div className="box-actions"><button className="profiled-button box-add" disabled={!selected.length} onClick={()=>setAdding(true)}><Plus size={18}/><span>Karten hinzufügen</span></button><button className="primary box-begin" aria-label="Lernen beginnen" disabled={!queue.length} onClick={start}><span>Lernen beginnen</span></button></div></>}
  {!choosing&&session&&!session.done&&card?<article className="box-card" aria-label="Lernkarte"><div className="box-card-content"><small>Karte {session.index+1} von {session.cards.length} · {rubricNames[visibleRubric(card.subject,card.rubric)]} · {isStandardCard(card.id)?'Voreingestellt':'Eigene Karte'}</small><h2>{card.front}</h2>{!ready&&<p>Diese Karte ist noch nicht fällig. Du kannst die Runde später fortsetzen.</p>}{session.flipped?<><p className="box-answer">{card.back}</p><p>Erkläre es mit deinen eigenen Worten. Du schätzt dich selbst ein.</p></>:null}</div>{session.flipped?<div className="box-rating"><button className="profiled-button box-rate-unknown" disabled={busy||!ready} onClick={()=>void rate(false)}>Nicht gewusst</button><button className="primary box-rate-known" data-action="confirm" disabled={busy||!ready} onClick={()=>void rate(true)}>Gewusst<Check size={18}/></button></div>:<button className="primary" onClick={()=>void onChange({...latest.current,cardSession:{...session,flipped:true}})}>Antwort zeigen</button>}</article>:null}
- </div>{adding&&<CardCreateDialog data={data} subject={subject} rubrics={selected} onChange={onChange} onEditing={onEditing} onClose={()=>setAdding(false)}/>}{help&&<LearningBoxHelp onClose={()=>setHelp(false)}/>}
+ </div>{adding&&<CardCreateDialog data={data} subject={subject} rubrics={selected} onChange={onChange} onEditing={onEditing} onClose={()=>setAdding(false)}/>}
  </section>;
 }

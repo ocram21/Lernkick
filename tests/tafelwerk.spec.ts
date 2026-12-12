@@ -150,7 +150,7 @@ for(const viewport of [{width:320,height:568},{width:844,height:390}])test(`Fäc
  const position=()=>page.locator('.tafelwerk-subject-grid').evaluate(el=>{const r=el.getBoundingClientRect();return [r.x,r.y];});
  const original=await position();
  for(const name of ['Mathematik','Deutsch','Sozialkunde','Biologie','Geographie']){
-  await page.getByRole('button',{name,exact:true}).click();expect(await position()).toEqual(original);await expect(page.locator('.tafelwerk-intro')).toBeVisible();
+  await page.locator('.tafelwerk-subject-grid').getByRole('button',{name:new RegExp(`^${name}(?::|$)`)}).click();expect(await position()).toEqual(original);await expect(page.locator('.header').getByRole('button',{name:'Tafelwerk-Hilfe'})).toBeVisible();
  }
  await page.getByRole('button',{name:'Mathematik',exact:true}).click();await page.getByRole('button',{name:'Schriftlich rechnen',exact:true}).click();await page.locator('[data-lesson="schriftlich-mal"]').click();
  expect(await position()).toEqual(original);await page.locator('.tafelwerk-detail').evaluate(el=>{el.scrollTop=el.scrollHeight;});
