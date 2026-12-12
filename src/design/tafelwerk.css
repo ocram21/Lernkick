@@ -404,3 +404,10 @@
 .deutsch-exam-page .deutsch-reference-caption p{font-size:13px;line-height:1.2}
 
 .deutsch-exam-page .deutsch-reference-caption h2{color:var(--ink)}
+
+/* Geometry has many topics; keep the choices compact without shrinking touch targets. */
+.tafelwerk-geometry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.tafelwerk-geometry-grid .tafelwerk-lesson-choice{min-height:44px;padding:4px;gap:4px;font-size:12px;line-height:1.1}
+.tafelwerk-geometry-grid .tafelwerk-lesson-symbol{width:20px;height:20px;flex-basis:20px;font-size:13px}
+.tafelwerk-geometry-grid .tafelwerk-lesson-choice>svg{display:none}
+.tafelwerk-geometry-grid .tafelwerk-lesson-choice>span:nth-child(2){overflow-wrap:normal;hyphens:auto}

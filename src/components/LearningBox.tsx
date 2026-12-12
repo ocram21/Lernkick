@@ -15,7 +15,7 @@ export function LearningBox({data,onChange,onEditing,onPracticing}:{data:UserDat
  const selectionKey=cardSelectionKey(subject,selected),legacySelection=useRef(selectionKey);
  const running=Boolean(!choosing&&session);
  useEffect(()=>{if(!running)return;if(!history.state?.learningBox)history.pushState({...history.state,learningBox:true},'');const back=()=>setChoosing(true);window.addEventListener('popstate',back);return()=>{window.removeEventListener('popstate',back);if(history.state?.learningBox){const {learningBox:_box,...state}=history.state;history.replaceState(state,'');}};},[running]);
- function backToSelection(){if(history.state?.learningBox)history.back();else setChoosing(true);}
+ function backToSelection(){setChoosing(true);if(history.state?.learningBox){const {learningBox:_box,...state}=history.state;history.replaceState(state,'');}}
  const subjectCards=[...standardCards,...data.cards.filter(c=>!isStandardCard(c.id))].filter(c=>c.subject===subject);
  const pool=subjectCards.filter(c=>selected.includes(visibleRubric(c.subject,c.rubric)));
  const boxCounts=Array.from({length:cardIntervals.length},()=>0);for(const item of pool)boxCounts[data.study.reviews[item.id]?.box??0]++;const maxCount=Math.max(1,...boxCounts),meterWidth=Math.max(32,12+String(maxCount).length*8);
