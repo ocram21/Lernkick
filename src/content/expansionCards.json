@@ -437,8 +437,8 @@
     "id": "standard.expansion.percent.017",
     "subject": "math",
     "rubric": "percent",
-    "front": "Warum brauchst du bei „50 % mehr“ eine Bezugsgröße?",
-    "back": "Erst die Ausgangsmenge bestimmt den Zuwachs. 50 % von 20 sind 10, von 100 dagegen 50."
+    "front": "Warum musst du bei „50 % mehr“ wissen, wie viel es vorher war?",
+    "back": "Die ursprüngliche Menge bestimmt, wie viel hinzukommt: 50 % von 20 sind 10, aber 50 % von 100 sind 50."
   },
   {
     "id": "standard.expansion.percent.018",
@@ -3027,8 +3027,8 @@
     "id": "standard.expansion.geo-germany.005",
     "subject": "geography",
     "rubric": "geo-germany",
-    "front": "Warum ist Siedlungsfläche nicht automatisch vollständig versiegelte Fläche?",
-    "back": "Zu Siedlungen gehören auch Grünanlagen und andere unbebaute Flächen. Versiegelung bezeichnet die konkrete Bodenbedeckung, etwa durch Asphalt."
+    "front": "Warum ist nicht jede Fläche in einer Siedlung versiegelt?",
+    "back": "Zu einer Siedlung gehören auch Grünanlagen und unbebaute Flächen. Versiegelt ist Boden zum Beispiel dann, wenn er durch Asphalt oder Gebäude bedeckt ist."
   },
   {
     "id": "standard.expansion.geo-germany.006",
@@ -3572,8 +3572,8 @@
   {
     "subject": "math",
     "rubric": "data",
-    "front": "Warum ist der Mittelwert zweier Gruppenmittelwerte nicht immer der Gesamtmittelwert?",
-    "back": "Unterschiedlich große Gruppen müssen nach ihrer Größe gewichtet werden. Kleine und große Gruppen dürfen nicht automatisch gleich viel zählen.",
+    "front": "Warum kannst du bei zwei unterschiedlich großen Gruppen nicht einfach ihre Durchschnitte mitteln?",
+    "back": "Die größere Gruppe muss stärker berücksichtigt werden. Rechne für den Gesamtdurchschnitt mit der Summe aller Werte und der Gesamtzahl der Personen oder Werte.",
     "id": "standard.expansion.data.028"
   },
   {
@@ -3677,8 +3677,8 @@
   {
     "subject": "math",
     "rubric": "data",
-    "front": "Warum darfst du bei Ziehen ohne Zurücklegen nicht immer dieselbe Einzelwahrscheinlichkeit erneut verwenden?",
-    "back": "Nach dem ersten Zug sind weniger Gegenstände vorhanden. Auch die Zusammensetzung der verbleibenden Menge kann sich ändern.",
+    "front": "Warum ändert sich beim Ziehen ohne Zurücklegen die Wahrscheinlichkeit?",
+    "back": "Nach jedem Zug liegt ein Gegenstand weniger in der Menge. Je nachdem, was gezogen wurde, kann sich auch die Anzahl der einzelnen Sorten ändern.",
     "id": "standard.expansion.data.043"
   },
   {
@@ -4776,8 +4776,8 @@
   {
     "subject": "social",
     "rubric": "soc-media",
-    "front": "Was unterscheidet eine private Nachricht von einem öffentlichen Beitrag hinsichtlich der Reichweite?",
-    "back": "Ein öffentlicher Beitrag ist für einen größeren Kreis erreichbar. Auch private Nachrichten können jedoch kopiert und weitergeleitet werden.",
+    "front": "Wer kann eine private Nachricht und wer einen öffentlichen Beitrag sehen?",
+    "back": "Eine private Nachricht ist zunächst für die ausgewählten Empfänger bestimmt. Ein öffentlicher Beitrag ist für einen größeren Kreis erreichbar. Auch private Nachrichten können kopiert und weitergeleitet werden.",
     "id": "standard.expansion.soc-media.026"
   },
   {
@@ -5336,8 +5336,8 @@
   {
     "subject": "biology",
     "rubric": "bio-senses",
-    "front": "Was ist der gelbe Fleck beziehungsweise die Stelle des schärfsten Sehens?",
-    "back": "Ein Bereich der Netzhaut, dessen Zentrum besonders dicht mit Zapfen besetzt ist. Beim genauen Betrachten wird das Bild darauf ausgerichtet.",
+    "front": "Was ist der gelbe Fleck im Auge?",
+    "back": "Der gelbe Fleck ist ein Bereich der Netzhaut. In seiner Mitte liegen besonders viele Zapfen, mit denen wir scharf sehen. Wenn du etwas genau anschaust, fällt das Bild auf diesen Bereich.",
     "id": "standard.expansion.bio-senses.032"
   },
   {
@@ -5476,8 +5476,8 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Warum sind Mitochondrien nicht einfach kleine Nahrungsspeicher?",
-    "back": "Sie sind an der Umwandlung chemischer Energie beteiligt. Ihre Hauptaufgabe ist nicht, unveränderte Nahrung für später aufzubewahren.",
+    "front": "Welche Aufgabe haben Mitochondrien in der Zelle?",
+    "back": "Mitochondrien helfen dabei, Energie aus energiereichen Stoffen für die Zelle nutzbar zu machen. Sie lagern die Nahrung nicht einfach unverändert für später ein.",
     "id": "standard.expansion.bio-cells.011"
   },
   {
@@ -5497,8 +5497,8 @@
   {
     "subject": "biology",
     "rubric": "bio-cells",
-    "front": "Was leistet das endoplasmatische Retikulum in einer Zelle grundsätzlich?",
-    "back": "Es ist ein inneres Membransystem, das unter anderem an Herstellung und Transport von Stoffen beteiligt ist. Bereiche mit Ribosomen wirken an der Eiweißproduktion mit.",
+    "front": "Welche Aufgabe hat das endoplasmatische Retikulum in einer Zelle?",
+    "back": "Das endoplasmatische Retikulum ist ein Netz aus Membranen innerhalb der Zelle. Es hilft bei der Herstellung und beim Transport von Stoffen. Bereiche mit Ribosomen sind an der Eiweißproduktion beteiligt.",
     "id": "standard.expansion.bio-cells.014"
   },
   {
@@ -5651,15 +5651,15 @@
   {
     "subject": "biology",
     "rubric": "bio-ecology",
-    "front": "Warum sinkt die verfügbare Energie meist zu höheren Stufen einer Nahrungspyramide?",
-    "back": "Lebewesen nutzen Energie für eigene Vorgänge und geben Wärme ab. Nur ein Teil gelangt als Biomasse zur nächsten Stufe.",
+    "front": "Warum wird in einer Nahrungskette nur ein Teil der Energie an die nächste Stufe weitergegeben?",
+    "back": "Zum Beispiel frisst ein Kaninchen Gras. Es verbraucht einen Teil der Energie selbst, etwa für Bewegung und Wärme. Ein Fuchs, der das Kaninchen frisst, erhält deshalb nur einen Teil der Energie weiter.",
     "id": "standard.expansion.bio-ecology.009"
   },
   {
     "subject": "biology",
     "rubric": "bio-ecology",
-    "front": "Was unterscheidet eine Nahrungspyramide nach Individuenzahl von einer nach Biomasse?",
-    "back": "Die erste zählt Lebewesen, die zweite vergleicht ihre gesamte Masse. Ein einzelner Baum und viele Insekten zeigen, warum die Darstellungen verschieden aussehen können.",
+    "front": "Was zeigen die Anzahlpyramide und die Biomassepyramide?",
+    "back": "Die Anzahlpyramide zeigt, wie viele Lebewesen es auf jeder Stufe gibt. Die Biomassepyramide zeigt die gesamte Masse der Lebewesen auf jeder Stufe. Ein Baum und viele Insekten zeigen, warum beide Pyramiden unterschiedlich aussehen können.",
     "id": "standard.expansion.bio-ecology.010"
   },
   {
@@ -5784,8 +5784,8 @@
   {
     "subject": "geography",
     "rubric": "geo-disparities",
-    "front": "Was beschreibt der Human Development Index grundsätzlich?",
-    "back": "Er verbindet Angaben zu Gesundheit, Bildung und Einkommen zu einem Entwicklungsindex. Unterschiede innerhalb eines Landes bleiben dabei nur begrenzt sichtbar.",
+    "front": "Was zeigt der Index der menschlichen Entwicklung (HDI)?",
+    "back": "Der HDI fasst Angaben zu Gesundheit, Bildung und Einkommen eines Landes zusammen. Unterschiede zwischen Menschen innerhalb des Landes zeigt er nur begrenzt.",
     "id": "standard.expansion.geo-disparities.008"
   },
   {
