@@ -16,11 +16,11 @@ test('Update-Button im Header ist sichtbar und erklärt den Offline-Fall',async(
 });
 
 test('Antwort bleibt zwei Sekunden sichtbar; Automatik lässt sich anhalten und fortsetzen',async({page})=>{
-  await page.goto('/');await page.getByRole('button',{name:/Mathematik, /}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+  await page.clock.install();await page.goto('/');await page.getByRole('button',{name:/Mathematik, /}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+  await page.clock.pauseAt(new Date());
   const answer=()=>answerCorrect(page);
   await answer();await expect(page.locator('.feedback')).toBeVisible();
-  await page.clock.install();
-  // Re-arm via pause so the mocked clock owns both timers.
+  // Re-arm via pause so the paused clock controls both timers.
   if(await page.getByRole('button',{name:'Anhalten',exact:true}).isVisible())await page.getByRole('button',{name:'Anhalten',exact:true}).click();
   await page.getByRole('button',{name:'Automatisch weiter',exact:true}).click();
   await page.clock.runFor(1999);await expect(page.getByText('Frage 1 von 10',{exact:true})).toBeVisible();
