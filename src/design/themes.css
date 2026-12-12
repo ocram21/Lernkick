@@ -1,3 +1,5 @@
+/* Keep the keycap edges narrow as wide buttons stretch; small keys retain their proportions. */
+:root{--cap-slices:url('/design/calculator-keycap-left.webp'),url('/design/calculator-keycap-middle.webp'),url('/design/calculator-keycap-right.webp')}
 /* Four physical calculator skins, approved 2026-12-11. Material images carry
    wear/bevel detail; all labels and controls remain real responsive UI. */
 :root,:root[data-design="klassik"]{--housing:#373936;--housing-ink:#f2e7ce;--housing-accent:#edaf52;--surface:#292c29;--surface-ink:#f4ead6;--paper:#ece4d0;--paper-ink:#282a24;--paper-muted:#56574c;--subject-cap:#346477;--subject-ink:#fff5df;--games-cap:#dfd7c3;--games-ink:#282820;--hangman-cap:#913c3c;--country-cap:#d59a3e;--country-ink:#25251e;--nback-cap:#665070;--selection:#745078;--lcd-face:#b5bb96;--lcd-print:#242b1e;--housing-material:url('/design/calculator-plastic.webp');--cap-material:url('/design/calculator-keycap.webp');--calc-housing:#4a4b43;--calc-display:#252923;--calc-number:#2a2c28;--calc-petrol:#315e70;--calc-teal:#416951;--calc-red:#a63f47;--calc-orange:#d9a14b;--calc-violet:#715478;--calc-ink:#fff1d6}
@@ -17,13 +19,13 @@
 :root[data-design] .home-status :is(label,.routine-label,.routine-value){color:var(--lcd-print)}
 :root[data-design] .home-status .counter-digits{color:var(--lcd-print);text-shadow:none}
 :root[data-design] .home-status .counter-window{background:transparent;box-shadow:none;border:0}
-:root[data-design] .calculator-key{--cap:var(--subject-cap);--key-ink:var(--subject-ink);background-color:var(--cap);background-image:var(--cap-material);background-blend-mode:multiply;background-size:100% 100%;color:var(--key-ink);border-radius:12px;padding:14px 13px 15px;box-shadow:0 3px 5px color-mix(in srgb,var(--calc-display) 85%,#000);text-shadow:none}
+:root[data-design] .calculator-key{--cap:var(--subject-cap);--key-ink:var(--subject-ink);background-color:var(--cap);background-image:var(--cap-slices);background-blend-mode:multiply;background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;color:var(--key-ink);border-radius:12px;padding:14px 13px 15px;box-shadow:0 3px 5px color-mix(in srgb,var(--calc-display) 85%,#000);text-shadow:none}
 :root[data-design] .calculator-key[data-module=vocabulary]{--cap:var(--games-cap);--key-ink:var(--games-ink)}
 :root[data-design] .calculator-key[data-module=hangman]{--cap:var(--hangman-cap);--key-ink:var(--calc-ink)}
 :root[data-design] .calculator-key[data-module=germany]{--cap:var(--country-cap);--key-ink:var(--country-ink)}
 :root[data-design] .calculator-key[data-module=nback]{--cap:var(--nback-cap);--key-ink:var(--calc-ink)}
 :root[data-design] .key-name{color:var(--key-ink);text-shadow:none}
-:root[data-design] .app-shell :where(button,.small-button,.import-button){background-image:var(--cap-material);background-blend-mode:multiply;background-size:100% 100%;box-shadow:0 2px 4px color-mix(in srgb,var(--calc-display) 70%,transparent);border-color:color-mix(in srgb,var(--housing-ink) 25%,var(--calc-display))}
+:root[data-design] .app-shell :where(button,.small-button,.import-button){background-image:var(--cap-slices);background-blend-mode:multiply;background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;box-shadow:0 2px 4px color-mix(in srgb,var(--calc-display) 70%,transparent);border-color:color-mix(in srgb,var(--housing-ink) 25%,var(--calc-display))}
 :root[data-design] .app-shell :where(button):active:not(:disabled){transform:translateY(1px)}
 :root[data-design] .app-shell :is(.answer,.box-card,.card-editor,.card-create-dialog,.leave-round-dialog,.tool-panel,.notice,.board-draft,.round-review,.review,.card-solution,.sentence-target,.access-panel,.hangman-help,.boss-challenge,.geometry-figure){--ink:var(--paper-ink);--muted:var(--paper-muted);--accent:var(--selection);background-color:var(--paper);color:var(--paper-ink);border-color:color-mix(in srgb,var(--paper-ink) 40%,var(--paper));text-shadow:none}
 :root[data-design] .app-shell :is(input,select,textarea){background:var(--paper);color:var(--paper-ink);border-color:var(--paper-muted);caret-color:var(--selection)}
@@ -42,7 +44,7 @@
 :root[data-design] .app-shell .wordmark>span{color:var(--housing-ink)}
 :root[data-design] .app-shell .wordmark>span:last-child,:root[data-design] .app-shell .wordmark>svg{color:var(--housing-accent)}
 :root[data-design] .app-shell :is(.box-help,.training-help,.settings-help,.boss-switch){background-color:var(--surface);color:var(--surface-ink)}
-:root[data-design] .app-shell.settings-screen .settings-backup .small-button{background-color:var(--surface);color:var(--surface-ink);background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply}
+:root[data-design] .app-shell.settings-screen .settings-backup .small-button{background-color:var(--surface);color:var(--surface-ink);background-image:var(--cap-slices);background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;background-blend-mode:multiply}
 :root[data-design] .home-screen .home-status{background-color:var(--lcd-face);background-image:var(--housing-material);background-blend-mode:soft-light;color:var(--lcd-print);--lcd-ink:var(--lcd-print);--counter-ink:var(--lcd-print);--counter-face:transparent}
 :root[data-design] .home-status .counter-window{color:var(--lcd-print)}
 :root[data-design] .home-status .skill-instrument{background:transparent;color:var(--lcd-print);--counter-ink:var(--lcd-print)}
@@ -54,15 +56,15 @@
 :root[data-design] .app-shell::after{content:'';position:fixed;inset:0;max-width:1140px;margin:0 auto;border:6px solid transparent;border-image:url('/design/calculator-rim.webp') 110 stretch;pointer-events:none;z-index:40}
 :root[data-design="retro"] .app-shell::after{filter:sepia(.55)}
 @media(min-width:701px){:root[data-design] .app-shell::after{border-width:9px}}
-:root[data-design] .app-shell button:not(.wordmark):not(.practice-switch):not(.capital-target){background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply}
-:root[data-design] .app-shell .bottom-nav.primary-section-nav button[aria-current]{background-color:var(--selection);color:var(--calc-ink);background-image:var(--cap-material)}
+:root[data-design] .app-shell button:not(.wordmark):not(.practice-switch):not(.capital-target){background-image:var(--cap-slices);background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;background-blend-mode:multiply}
+:root[data-design] .app-shell .bottom-nav.primary-section-nav button[aria-current]{background-color:var(--selection);color:var(--calc-ink);background-image:var(--cap-slices)}
 /* Codeknacker's named game colors are semantic, not housing accents.
    Preserve the original palette.json values even in the Pink skin. */
 :root[data-design] .code-peg{--calc-petrol:#00789a;--calc-teal:#12a49a;--calc-red:#ce4454;--calc-orange:#e79e35;--calc-violet:#86509b;--calc-ink:#ecedf1;--calc-number:#2a303c}
 /* PIN and help dialogs also use the selected housing and readable inset panels. */
 :root[data-design] .access-panel,:root[data-design] .app-shell .box-help-dialog{--ink:var(--paper-ink);--muted:var(--paper-muted);background:var(--paper);color:var(--paper-ink);border-color:var(--paper-muted)}
 :root[data-design] .access-screen input{background:var(--paper);color:var(--paper-ink)}
-:root[data-design] .access-screen .pin-keypad button{background-color:var(--surface);background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply;color:var(--surface-ink)}
+:root[data-design] .access-screen .pin-keypad button{background-color:var(--surface);background-image:var(--cap-slices);background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;background-blend-mode:multiply;color:var(--surface-ink)}
 :root[data-design] .access-screen .pin-keypad .pin-confirm{background-color:var(--selection);color:var(--calc-ink)}
 @media(max-width:350px){:root[data-design] .calculator-key{padding-inline:7px}:root[data-design] .calculator-key[data-module=germany] .key-name{font-family:'Barlow Condensed',sans-serif;font-size:12px;line-height:1.05}}
 /* Tafelwerk headings sit on a dark teaching board in every skin. */
@@ -76,7 +78,7 @@
 :root[data-design] .app-shell .difficulty-lamp{background:transparent;background-image:none;box-shadow:none}
 :root[data-design] .app-shell button.home-status:not(.wordmark):not(.practice-switch):not(.capital-target){background-image:var(--housing-material);background-size:380px;background-blend-mode:soft-light}
 .settings-page .settings-backup>summary{min-height:44px;display:flex;align-items:center;font-size:17px;font-weight:700;cursor:pointer}.settings-page .settings-backup>summary::before{content:'▸';margin-right:7px}.settings-page .settings-backup[open]>summary::before{content:'▾'}
-:root[data-design] .app-shell button.difficulty-lamp:not(.wordmark):not(.practice-switch):not(.capital-target){background-color:var(--surface);background-image:var(--cap-material);background-size:100% 100%;background-blend-mode:multiply;color:var(--surface-ink)}
+:root[data-design] .app-shell button.difficulty-lamp:not(.wordmark):not(.practice-switch):not(.capital-target){background-color:var(--surface);background-image:var(--cap-slices);background-size:min(10%, 8px) 100%,max(80%, calc(100% - 16px)) 100%,min(10%, 8px) 100%;background-position:left center,center center,right center;background-repeat:no-repeat;background-blend-mode:multiply;color:var(--surface-ink)}
 
 /* Spielfelder bleiben unabhängig von der Gehäusefarbe gut lesbar. */
 :root[data-design] .app-shell .country-map .map-label,:root[data-design] .app-shell .country-map .inset-name{fill:#fff;stroke:#202820;stroke-width:4;paint-order:stroke;stroke-linejoin:round}
