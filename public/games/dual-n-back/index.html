@@ -292,7 +292,17 @@
       });
     }
 
+    const answerAnimations=new Map();
+    function clearAnswerAnimations(){for(const animation of answerAnimations.values())animation.cancel();answerAnimations.clear();}
+    function moveAnswerButton(button){
+      if(typeof button.animate!=='function'||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;
+      answerAnimations.get(button)?.cancel();
+      const animation=button.animate([{transform:'translateY(0)'},{transform:'translateY(2px)',offset:.35},{transform:'translateY(0)'}],{duration:140,easing:'ease-out'});
+      answerAnimations.set(button,animation);
+      animation.onfinish=()=>{if(answerAnimations.get(button)===animation)answerAnimations.delete(button);};
+    }
     function setAnswerButtons(enabled) {
+      clearAnswerAnimations();
       audioButton.disabled = !enabled;
       positionButton.disabled = !enabled;
     }
@@ -302,6 +312,7 @@
       const round = state.currentRound;
       const trial = round && round.sequence[round.index];
       if (!trial || !trial.scored) return;
+      moveAnswerButton(kind==='audio'?audioButton:positionButton);
       if(trial.answers[kind])return;
       trial.answers[kind] = true;
       saveRound();
@@ -309,7 +320,7 @@
 
     function saveRound(){if(state.running&&state.currentRound)try{localStorage.setItem('lernkick.nback.round.v1',JSON.stringify({...state.currentRound,remaining:pendingWait?Math.max(0,pendingWait.remaining-(paused?0:performance.now()-pendingWait.started)):undefined}));}catch{}}
     window.lernkickSuspendRound=()=>{if(state.running){pauseGame(true);saveRound();}};
-    window.lernkickEndRound=()=>{if(parent!==window&&state.currentRound?.resultId)parent.postMessage({type:'lernkick:nback-abort',id:state.currentRound.resultId},location.origin);state.running=false;state.roundToken++;clearTimeout(pendingWait?.timer);Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();try{localStorage.removeItem('lernkick.nback.round.v1');}catch{}};
+    window.lernkickEndRound=()=>{if(parent!==window&&state.currentRound?.resultId)parent.postMessage({type:'lernkick:nback-abort',id:state.currentRound.resultId},location.origin);clearAnswerAnimations();state.running=false;state.roundToken++;clearTimeout(pendingWait?.timer);Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();try{localStorage.removeItem('lernkick.nback.round.v1');}catch{}};
     window.addEventListener('pagehide',saveRound);
     let paused = false, parentPaused = false, pendingWait = null, pendingLetter = null;
     const pauseOverlay = document.createElement('div');
@@ -323,6 +334,7 @@
       if(value)saveRound();
       paused=value;
       if(paused){
+        clearAnswerAnimations();
         if(pendingWait){clearTimeout(pendingWait.timer);pendingWait.remaining=Math.max(0,pendingWait.remaining-(performance.now()-pendingWait.started));}
         Object.values(letterAudio).forEach(audio=>audio.pause());
         if('speechSynthesis' in window)speechSynthesis.cancel();
@@ -334,7 +346,7 @@
     document.getElementById('pauseButton').addEventListener('click',()=>pauseGame(true));
     document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.running)pauseGame(true);});
     window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin||event.data?.type!=='lernkick:nback-pause')return;const wasParentPaused=parentPaused;parentPaused=Boolean(event.data.paused);if(state.running&&parentPaused)pauseGame(true);else if(state.running&&wasParentPaused&&!document.hidden)pauseGame(false);});
-    window.addEventListener('pagehide',()=>{state.roundToken++;Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();clearTimeout(pendingWait?.timer);});
+    window.addEventListener('pagehide',()=>{clearAnswerAnimations();state.roundToken++;Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();clearTimeout(pendingWait?.timer);});
     document.getElementById('soundTest').addEventListener('click',()=>speakLetter('T'));
     function wait(ms){return new Promise(resolve=>{pendingWait={resolve,remaining:ms,started:performance.now(),timer:null};resumeWait();});}
 
