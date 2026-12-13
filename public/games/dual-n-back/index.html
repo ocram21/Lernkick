@@ -77,7 +77,6 @@
     .level-choice input:disabled+span{opacity:.48;cursor:not-allowed}
     .answers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .answer { min-height:clamp(72px,15vh,140px); font-size:24px; padding: 12px 10px; border: 1px solid var(--line); background: var(--calc-ink); color: var(--ink); }
-    .answer:enabled:hover { border-color: var(--line); background: var(--surface); }
     .answer small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; font-weight: 500; }
     .result-lead { margin-bottom: 24px; color: var(--muted); }
     .score-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 22px; }
@@ -119,7 +118,7 @@
 :root[data-theme="pink"]{color-scheme:light}.primary{margin-top:8px}:root[data-theme="pink"] .primary{color:var(--calc-ink)}:root[data-theme="pink"] .answer{background:var(--surface);color:var(--ink)}
 :root[data-compact=true] .panel{padding:12px}:root[data-compact=true] h1{font-size:1.75rem}:root[data-compact=true] p{margin-block:8px}:root[data-compact=true] button{padding:8px 12px;min-height:44px}
 .primary{background:var(--action-main,var(--accent));color:var(--action-main-ink,var(--ink))}.secondary{background:var(--action-selection,var(--surface));color:var(--action-selection-ink,var(--ink))}#pauseButton{background:var(--action-neutral,var(--surface));color:var(--action-neutral-ink,var(--ink))}
-.answer{appearance:none;-webkit-appearance:none}.answer.input-feedback,.answer.input-feedback:enabled:hover{border-color:var(--calc-orange);box-shadow:inset 0 0 0 2px var(--calc-orange)}
+.answer{appearance:none;-webkit-appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .answer:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 :root:not([data-theme="pink"]) body{background-color:var(--page);background-image:var(--theme-background);background-position:center;background-size:cover;background-attachment:fixed}
 /* Pink values arrive from the same central palette as the host. */
@@ -293,12 +292,7 @@
       });
     }
 
-    const answerFeedbackTimers=new Map();
-    function resetAnswerFeedback(button){clearTimeout(answerFeedbackTimers.get(button));answerFeedbackTimers.delete(button);button.classList.remove('input-feedback');}
-    function clearAnswerFeedback(){for(const button of [audioButton,positionButton])resetAnswerFeedback(button);}
-    function flashAnswer(kind){const button=kind==='audio'?audioButton:positionButton;clearTimeout(answerFeedbackTimers.get(button));button.classList.add('input-feedback');answerFeedbackTimers.set(button,setTimeout(()=>{button.classList.remove('input-feedback');answerFeedbackTimers.delete(button);},200));}
     function setAnswerButtons(enabled) {
-      clearAnswerFeedback();
       audioButton.disabled = !enabled;
       positionButton.disabled = !enabled;
     }
@@ -308,7 +302,6 @@
       const round = state.currentRound;
       const trial = round && round.sequence[round.index];
       if (!trial || !trial.scored) return;
-      flashAnswer(kind);
       if(trial.answers[kind])return;
       trial.answers[kind] = true;
       saveRound();
@@ -316,7 +309,7 @@
 
     function saveRound(){if(state.running&&state.currentRound)try{localStorage.setItem('lernkick.nback.round.v1',JSON.stringify({...state.currentRound,remaining:pendingWait?Math.max(0,pendingWait.remaining-(paused?0:performance.now()-pendingWait.started)):undefined}));}catch{}}
     window.lernkickSuspendRound=()=>{if(state.running){pauseGame(true);saveRound();}};
-    window.lernkickEndRound=()=>{if(parent!==window&&state.currentRound?.resultId)parent.postMessage({type:'lernkick:nback-abort',id:state.currentRound.resultId},location.origin);clearAnswerFeedback();state.running=false;state.roundToken++;clearTimeout(pendingWait?.timer);Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();try{localStorage.removeItem('lernkick.nback.round.v1');}catch{}};
+    window.lernkickEndRound=()=>{if(parent!==window&&state.currentRound?.resultId)parent.postMessage({type:'lernkick:nback-abort',id:state.currentRound.resultId},location.origin);state.running=false;state.roundToken++;clearTimeout(pendingWait?.timer);Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();try{localStorage.removeItem('lernkick.nback.round.v1');}catch{}};
     window.addEventListener('pagehide',saveRound);
     let paused = false, parentPaused = false, pendingWait = null, pendingLetter = null;
     const pauseOverlay = document.createElement('div');
@@ -330,7 +323,6 @@
       if(value)saveRound();
       paused=value;
       if(paused){
-        clearAnswerFeedback();
         if(pendingWait){clearTimeout(pendingWait.timer);pendingWait.remaining=Math.max(0,pendingWait.remaining-(performance.now()-pendingWait.started));}
         Object.values(letterAudio).forEach(audio=>audio.pause());
         if('speechSynthesis' in window)speechSynthesis.cancel();
@@ -342,7 +334,7 @@
     document.getElementById('pauseButton').addEventListener('click',()=>pauseGame(true));
     document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.running)pauseGame(true);});
     window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin||event.data?.type!=='lernkick:nback-pause')return;const wasParentPaused=parentPaused;parentPaused=Boolean(event.data.paused);if(state.running&&parentPaused)pauseGame(true);else if(state.running&&wasParentPaused&&!document.hidden)pauseGame(false);});
-    window.addEventListener('pagehide',()=>{clearAnswerFeedback();state.roundToken++;Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();clearTimeout(pendingWait?.timer);});
+    window.addEventListener('pagehide',()=>{state.roundToken++;Object.values(letterAudio).forEach(audio=>audio.pause());if('speechSynthesis' in window)speechSynthesis.cancel();clearTimeout(pendingWait?.timer);});
     document.getElementById('soundTest').addEventListener('click',()=>speakLetter('T'));
     function wait(ms){return new Promise(resolve=>{pendingWait={resolve,remaining:ms,started:performance.now(),timer:null};resumeWait();});}
 
@@ -464,16 +456,13 @@
       playRound(state.level);
     });
     function bindAnswerButton(button,kind){
-      // Do not require isPrimary: each finger must register its own answer.
+      // Record each finger independently without leaving pointer focus or a pressed state.
       button.addEventListener('pointerdown',event=>{
         if(event.button!==0||button.disabled)return;
-        if(event.pointerType==='touch')event.preventDefault();
-        if(typeof button.setPointerCapture==='function')button.setPointerCapture(event.pointerId);
+        event.preventDefault();
         registerAnswer(kind);
       });
-      for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,()=>resetAnswerFeedback(button));
-      // Keyboard/assistive activation has no pointerdown. Ignore the subsequent
-      // pointer click so releasing a held touch cannot restart its feedback.
+      // Keyboard and assistive activation have no preceding pointerdown.
       button.addEventListener('click',event=>{if(event.detail===0)registerAnswer(kind);});
     }
     bindAnswerButton(audioButton,'audio');
@@ -482,10 +471,6 @@
       if (event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key.toLowerCase() === "a") { event.preventDefault(); registerAnswer("audio"); }
       if (event.key.toLowerCase() === "l") { event.preventDefault(); registerAnswer("position"); }
-    });
-    window.addEventListener('keyup',event=>{
-      if(event.key.toLowerCase()==='a')resetAnswerFeedback(audioButton);
-      if(event.key.toLowerCase()==='l')resetAnswerFeedback(positionButton);
     });
     try {
       const saved=JSON.parse(localStorage.getItem('lernkick.nback.round.v1')||'null');
