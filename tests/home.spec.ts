@@ -12,7 +12,7 @@ test('Hilfe erklärt die Funktionen und führt zurück zur Fächerauswahl',async
 });
 
 for(const exit of ['Pfeil','Logo'])test(`Ausgang über ${exit} erhält die Runde ohne Rückfrage`,async({page})=>{
-  await page.goto('/');await page.getByRole('button',{name:/Mathematik, 1/}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+  await page.goto('/');await page.getByRole('button',{name:/^Mathematik, \d+ abgeschlossene Runden$/}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
   const {answerCorrect,storedAttempts}=await import('./helpers');await answerCorrect(page);
   await page.getByRole('button',{name:exit==='Logo'?'LernKick Startseite':'Ausgang',exact:true}).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);await expect(page.locator('.calculator-grid')).toBeVisible();expect(await storedAttempts(page)).toBe(1);

@@ -66,3 +66,23 @@
 @media(min-width:700px) and (max-height:760px){.home-screen .home-console .calculator-key{height:min(var(--home-key-height),max(96px,calc(126px - (760px - 100dvh) / 3)))}}
 
 /* Stable identities keep code colors distinguishable without color vision. */
+/* Die Startseite berücksichtigt bei mittleren Handyhöhen auch Kamera- und Gestenbereiche. */
+@media (max-width:699px) and (min-height:651px){
+ .home-screen .home-console .calculator-key{height:min(var(--home-key-height),max(64px,calc((100dvh - 337px - var(--home-safe-top) - var(--home-safe-bottom)) / 3)))}
+}
+@media (max-width:699px) and (max-height:650px){
+ :root[data-compact=true] .home-screen{--home-key-height:76px}
+ .home-screen .home-console .calculator-key{height:max(44px,calc(var(--home-key-height) - max(0px,568px - 100dvh) / 3 - (var(--home-safe-top) + var(--home-safe-bottom)) / 3))}
+}
+html:has(.app-shell.home-screen),body:has(.app-shell.home-screen){overscroll-behavior-y:none}
+@media (max-width:699px) and (max-height:650px){
+ :root[data-design] .home-screen .home-console .calculator-key{padding:4px 7px;gap:2px}
+ :root[data-design] .home-screen .home-console .subject-key .key-name{font-size:clamp(20px,6vw,25px)}
+ .home-screen .home-console .key-details{min-height:12px}
+ .home-screen .home-console .key-level{font-size:10px;line-height:1}
+ .home-screen .home-console .boss-unit{flex-direction:row;gap:2px}
+ .home-screen .home-console .boss-record{font-size:9px}
+ .home-screen .home-console .boss-badge svg{width:12px;height:12px}
+ .home-screen .home-console .games-key-heading{min-height:20px}
+ .home-screen .home-console .games-key-heading .game-star{width:20px;height:20px}
+}
