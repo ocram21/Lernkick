@@ -233,6 +233,7 @@ export function renderVisual(v:any) {
   if(!v) return '';
   let html='';
   switch(v.type) {
+    case 'coin-tree': html=svg(`<path d="M30 95 L125 45 M30 95 L125 145 M140 45 L240 20 M140 45 L240 70 M140 145 L240 120 M140 145 L240 170" fill="none" stroke="var(--calc-ink)" stroke-width="2"/>${svgText(20,99,'Start','var(--calc-ink)',12)}${svgText(132,49,'K','var(--calc-orange)',16)}${svgText(132,150,'Z','var(--calc-orange)',16)}${svgText(255,24,'K · K','var(--calc-ink)',14)}${svgText(255,74,'K · Z','var(--calc-ink)',14)}${svgText(255,124,'Z · K','var(--calc-ink)',14)}${svgText(255,174,'Z · Z','var(--calc-ink)',14)}${svgText(77,59,'½','var(--calc-ink)',13)}${svgText(77,142,'½','var(--calc-ink)',13)}${svgText(194,24,'½','var(--calc-ink)',13)}${svgText(194,67,'½','var(--calc-ink)',13)}${svgText(194,119,'½','var(--calc-ink)',13)}${svgText(194,169,'½','var(--calc-ink)',13)}`,'Baumdiagramm: zwei unabhängige Münzwürfe. K bedeutet Kopf, Z Zahl. Jeder Ast hat Wahrscheinlichkeit ein Halb.','0 0 310 190');break;
     case 'exam-steps': html=`<div class="exam-steps" role="group" aria-label="Rechenweg">${v.lines.map((line:string)=>`<div>${svgEsc(line)}</div>`).join('')}</div>`;break;
     case 'reference-panels': html=`<div class="reference-panels">${v.panels.map((panel:any)=>`<section class="reference-panel"><h2>${svgEsc(panel.title)}</h2><div class="math-stack">${panel.rows.map((row:string)=>`<div>${formatFractions(svgEsc(row))}</div>`).join('')}</div></section>`).join('')}</div>`;break;
     case 'angle-overview': html=angleOverview();break;

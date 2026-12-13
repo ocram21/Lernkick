@@ -8,3 +8,7 @@ for(const viewport of [{width:320,height:568},{width:390,height:844},{width:844,
  }
 });
 test('Jede Mathe-Erklärung besteht aus genau einer Tafel',()=>{for(const lesson of data.lessons)expect(lesson.steps,lesson.id).toHaveLength(1);});
+test('Baumdiagramm zeigt beide Münzwürfe und alle vier Ergebnisse',async({page})=>{
+ await page.setViewportSize({width:320,height:568});await page.goto('/');await page.getByRole('button',{name:'Tafelwerk',exact:true}).click();await page.getByRole('button',{name:'Daten & Kombinationen',exact:true}).click();await page.locator('[data-lesson="baumdiagramm"]').click();
+ const chart=page.locator('.tafelwerk-visual svg');await expect(chart).toBeVisible();await expect(chart).toHaveAttribute('aria-label',/zwei unabhängige Münzwürfe/);for(const result of ['K · K','K · Z','Z · K','Z · Z'])await expect(chart.getByText(result,{exact:true})).toBeVisible();await page.screenshot({path:'test-results/baumdiagramm-320.png'});
+});

@@ -133,4 +133,38 @@ export const germanLessons: GermanLesson[] = [
     {term:'Ausdruck',example:'klare, vollständige Sätze',note:'Schreibe passend zur Situation und vermeide unnötige Wiederholungen.'},
     {term:'Sprache',example:'Zeitform · Satzzeichen',note:'Kontrolliere Rechtschreibung, Großschreibung und Kommas.'}
   ]}
+  ,{id:'DEU-22',category:'grammatik',title:'Rechtschreibung prüfen',goal:'Wörter mit Strategien prüfen.',items:[
+    {term:'Verlängern',example:'Hund → Hunde',note:'Die längere Form macht das d hörbar.'},
+    {term:'Ableiten',example:'Häuser → Haus',note:'Verwandte Wörter helfen bei ä und äu.'},
+    {term:'Wortstamm',example:'fahren · fährt',note:'Verwandte Wörter haben oft einen gemeinsamen Stamm.'},
+    {term:'Merken',example:'Vogel · Fahrrad',note:'Nicht jede Schreibweise lässt sich einfach herleiten.'}
+  ]},
+  {id:'DEU-23',category:'grammatik',title:'Wörtliche Rede',goal:'Rede und Begleitsatz richtig setzen.',items:[
+    {term:'Begleitsatz zuerst',example:'Mia sagt: „Ich komme.“',note:'Doppelpunkt vor der wörtlichen Rede.'},
+    {term:'Begleitsatz danach',example:'„Ich komme“, sagt Mia.',note:'Nach der Rede steht ein Komma vor dem Begleitsatz.'},
+    {term:'Frage oder Ausruf',example:'„Kommst du?“, fragt Mia.',note:'Frage- oder Ausrufezeichen bleibt in der Rede stehen.'}
+  ]},
+  {id:'DEU-24',category:'grammatik',title:'Aktiv und Passiv',goal:'Handlung und Vorgang unterscheiden.',items:[
+    {term:'Aktiv',example:'Mia öffnet die Tür.',note:'Der Satz nennt, wer handelt.'},
+    {term:'Vorgangspassiv',example:'Die Tür wird geöffnet.',note:'Der Vorgang steht im Mittelpunkt.'},
+    {term:'Bildung',example:'werden + Partizip II',note:'Präsens: wird geöffnet. Die handelnde Person kann mit „von“ folgen.'}
+  ]},
+  {id:'DEU-25',category:'lesen',title:'Sachtext auswerten',goal:'Informationen und Argumente erfassen.',items:[
+    {term:'Überblick',example:'Titel · Thema · Quelle',note:'Lies Überschrift und Text vollständig.'},
+    {term:'Kernaussage',example:'Was ist die Hauptaussage?',note:'Fasse den wichtigsten Gedanken in eigenen Worten zusammen.'},
+    {term:'Argumente',example:'Behauptung und Begründung',note:'Suche die Gründe und Beispiele, die der Text nennt.'},
+    {term:'Belegen',example:'Passende Textstelle finden',note:'Beantworte die Aufgabe und nenne bei Bedarf Zeilen.'}
+  ]},
+  {id:'DEU-26',category:'schreiben',title:'Mit Gegenargumenten umgehen',goal:'Eine andere Sicht fair einbeziehen.',items:[
+    {term:'Standpunkt',example:'Ich bin für mehr Bäume.',note:'Nenne deine Meinung zur Frage.'},
+    {term:'Andere Sicht',example:'Bäume brauchen Platz.',note:'Stelle ein Gegenargument sachlich dar.'},
+    {term:'Abwägen',example:'Trotzdem spenden sie Schatten.',note:'Erkläre, warum dein Grund für dich stärker wiegt.'},
+    {term:'Schluss',example:'Deshalb bin ich dafür.',note:'Fasse deine begründete Position zusammen.'}
+  ]},
+  {id:'DEU-27',category:'schreiben',title:'Diagramm beschreiben',goal:'Daten geordnet in Worte fassen.',items:[
+    {term:'Einleitung',example:'Das Diagramm zeigt …',note:'Nenne Thema, Quelle und Zeitraum, soweit angegeben.'},
+    {term:'Wichtigste Werte',example:'30 % wählen A, 20 % B.',note:'Nenne Werte mit Einheit und vergleiche sie.'},
+    {term:'Unterschied',example:'A liegt 10 Prozentpunkte vor B.',note:'Vergleiche Prozentwerte mit Prozentpunkten.'},
+    {term:'Deutung',example:'Eine mögliche Ursache ist …',note:'Trenne Daten und Vermutungen klar.'}
+  ]}
 ];

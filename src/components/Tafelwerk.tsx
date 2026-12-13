@@ -82,6 +82,8 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
    <h1 ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{subjectDiagram.title}</h1>
    <SubjectDiagram diagram={subjectDiagram}/>
    <p>{subjectDiagram.summary}</p>
+   {subjectDiagram.items&&<ol className="subject-state-list">{subjectDiagram.items.map(item=><li key={item.name}><strong>{item.name}</strong> · {item.capital}</li>)}</ol>}
+   {subjectDiagram.source&&<a className="subject-source" href={subjectDiagram.source} target="_blank" rel="noreferrer">Karte: © BKG 2026 · dl-de/by-2-0 · vereinfacht</a>}
   </section>}
 
   {subject==='Deutsch'&&!germanLesson&&<>

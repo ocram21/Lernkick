@@ -9,7 +9,7 @@ test('Zurück öffnet die Lernkastenauswahl und erhält die angefangene Runde',a
 });
 for(const viewport of [{width:320,height:568},{width:390,height:844}])test(`Geometrie in drei lesbaren Spalten ${viewport.width}`,async({page})=>{
  await page.setViewportSize(viewport);await page.goto('/');await page.getByRole('button',{name:'Tafelwerk',exact:true}).click();await page.getByRole('button',{name:'Geometrie',exact:true}).click();
- const grid=page.locator('.tafelwerk-geometry-grid'),buttons=grid.locator('button');await expect(buttons).toHaveCount(22);
+ const grid=page.locator('.tafelwerk-geometry-grid'),buttons=grid.locator('button');await expect(buttons).toHaveCount(23);
  expect(await grid.evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length)).toBe(3);
  for(const button of await buttons.all()){expect(await button.evaluate(e=>e.scrollWidth<=e.clientWidth+1&&e.scrollHeight<=e.clientHeight+1)).toBe(true);expect((await button.boundingBox())!.height).toBeGreaterThanOrEqual(44);}
  if(viewport.height===844)expect(await page.locator('.tafelwerk-catalog').evaluate(e=>e.scrollHeight<=e.clientHeight+1)).toBe(true);

@@ -1,12 +1,13 @@
 import type {ReactNode} from 'react';
+import {extraSubjectDiagrams} from './subject-extra';
 
 export type DiagramSubject = 'Biologie' | 'Geographie' | 'Sozialkunde';
-type Diagram = {id:string;subject:DiagramSubject;title:string;summary:string; drawing:ReactNode};
+type Diagram = {id:string;subject:DiagramSubject;title:string;summary:string; drawing:ReactNode;source?:string;items?:{name:string;capital:string}[]};
 const Label=({x,y,children}:{x:number;y:number;children:ReactNode})=><text x={x} y={y}>{children}</text>;
 const Box=({x,y,w=140,h=38,children}:{x:number;y:number;w?:number;h?:number;children:ReactNode})=><g><rect x={x} y={y} width={w} height={h} rx="7" className="diagram-box"/><text x={x+w/2} y={y+h/2+5} textAnchor="middle">{children}</text></g>;
 const Arrow=({x1,y1,x2,y2}:{x1:number;y1:number;x2:number;y2:number})=><line x1={x1} y1={y1} x2={x2} y2={y2} className="diagram-arrow" markerEnd="url(#diagram-arrow)"/>;
 
-export const subjectDiagrams:Diagram[]=[
+const originalSubjectDiagrams:Diagram[]=[
 {id:'bio-auge',subject:'Biologie',title:'Das Auge im Querschnitt',summary:'Die Hornhaut und die Linse brechen das Licht. Die Iris regelt den Lichteinfall. Die Netzhaut wandelt Licht in Signale um, die über den Sehnerv zum Gehirn gelangen.',drawing:<>
  {/* Querschnitt von der Hornhaut links bis zum Sehnerv rechts. */}
  <path className="anatomy-eye" d="M94 111 C112 63 165 51 203 59 C250 68 270 104 269 140 C269 181 241 212 198 220 C156 227 113 210 94 170 Q72 140 94 111Z"/>
@@ -147,4 +148,5 @@ export const subjectDiagrams:Diagram[]=[
  </>},
 ];
 
+export const subjectDiagrams:Diagram[]=[...originalSubjectDiagrams,...extraSubjectDiagrams];
 export function SubjectDiagram({diagram}:{diagram:Diagram}){return <svg className="subject-diagram" viewBox="0 0 360 280" role="img" aria-label={`${diagram.title}: ${diagram.summary}`}><defs><marker id="digest-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#fffaf0"/></marker><marker id="diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="currentColor"/></marker></defs>{diagram.drawing}</svg>}

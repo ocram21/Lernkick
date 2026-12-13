@@ -1935,6 +1935,156 @@
       ],
       "stage": "7-9",
       "sourceNote": "Eigene Beispiele nach Auswertung der besonderen Leistungsfeststellungen Sachsen-Anhalt 2021–2026"
+    },
+    {
+      "id": "sachaufgaben-loesen",
+      "category": "anwendung",
+      "stage": "7-8",
+      "title": "Sachaufgaben lösen",
+      "subtitle": "",
+      "symbol": "?",
+      "steps": [
+        {
+          "headline": "Sachaufgaben lösen",
+          "formula": "",
+          "explanation": "Beispiel: 3 Hefte kosten je 2 €. Rechnung: 3 · 2 € = 6 €. Antwort: Die Hefte kosten 6 €.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "1. Gegebenes und Gesuchtes markieren.",
+              "2. Passende Rechnung aufstellen.",
+              "3. Rechnen und Einheit angeben.",
+              "4. Ergebnis prüfen und Antwort schreiben."
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
+    },
+    {
+      "id": "dezimal-mal",
+      "category": "verfahren",
+      "stage": "7-8",
+      "title": "Dezimalzahlen multiplizieren",
+      "subtitle": "",
+      "symbol": "×",
+      "steps": [
+        {
+          "headline": "Dezimalzahlen multiplizieren",
+          "formula": "",
+          "explanation": "Zähle die Nachkommastellen beider Faktoren zusammen und setze das Komma im Ergebnis.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "2,4 · 1,5",
+              "Ohne Kommas: 24 · 15 = 360",
+              "Zwei Nachkommastellen insgesamt.",
+              "Ergebnis: 3,60 = 3,6"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
+    },
+    {
+      "id": "dezimal-geteilt",
+      "category": "verfahren",
+      "stage": "7-8",
+      "title": "Dezimalzahlen dividieren",
+      "subtitle": "",
+      "symbol": "÷",
+      "steps": [
+        {
+          "headline": "Dezimalzahlen dividieren",
+          "formula": "",
+          "explanation": "Verschiebe das Komma bei beiden Zahlen gleich weit, bis der Divisor ganzzahlig ist.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "7,2 : 0,3",
+              "Beide Zahlen mit 10 multiplizieren:",
+              "72 : 3 = 24",
+              "Probe: 24 · 0,3 = 7,2"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
+    },
+    {
+      "id": "quader-oberflaeche",
+      "category": "geometrie",
+      "stage": "7-8",
+      "title": "Quader: Oberfläche",
+      "subtitle": "",
+      "symbol": "O",
+      "steps": [
+        {
+          "headline": "Quader: Oberfläche",
+          "formula": "",
+          "explanation": "Ein Quader hat je zwei gleich große Flächen jeder Sorte. Addiere alle sechs Flächeninhalte.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "Länge a = 4 cm, Breite b = 3 cm",
+              "Höhe c = 2 cm",
+              "O = 2 · (a·b + a·c + b·c)",
+              "O = 2 · (12 + 8 + 6) = 52 cm²"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
+    },
+    {
+      "id": "einheiten-flaeche-volumen",
+      "category": "anwendung",
+      "stage": "7-8",
+      "title": "Fläche und Volumen umrechnen",
+      "subtitle": "",
+      "symbol": "m²",
+      "steps": [
+        {
+          "headline": "Fläche und Volumen umrechnen",
+          "formula": "",
+          "explanation": "Bei Flächen wird der Längenfaktor quadriert, bei Volumen dreimal multipliziert.",
+          "visual": {
+            "type": "exam-steps",
+            "lines": [
+              "1 m = 100 cm",
+              "1 m² = 100 · 100 cm² = 10 000 cm²",
+              "1 m³ = 100 · 100 · 100 cm³",
+              "1 m³ = 1 000 000 cm³ = 1 000 l"
+            ]
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
+    },
+    {
+      "id": "baumdiagramm",
+      "category": "daten",
+      "stage": "7-8",
+      "title": "Baumdiagramm: Münzwürfe",
+      "subtitle": "",
+      "symbol": "↗",
+      "steps": [
+        {
+          "headline": "Baumdiagramm: Münzwürfe",
+          "formula": "",
+          "explanation": "K = Kopf, Z = Zahl. Für Kopf und Kopf: ½ · ½ = ¼. Entlang eines Pfades multiplizieren; passende Pfade addieren.",
+          "visual": {
+            "type": "coin-tree"
+          },
+          "sub": ""
+        }
+      ],
+      "sourceNote": "Eigenes Nachschlagebeispiel zu den vorhandenen Lerninhalten."
     }
   ]
 }

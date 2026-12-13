@@ -29,6 +29,7 @@ for(const viewport of [{width:320,height:568},{width:844,height:390},{width:1440
     }else expect(overflow.scrollHeight,`${lesson.id}/${i}: vertical`).toBeLessThanOrEqual(overflow.height+1);
     const fits=await page.locator('.tafelwerk-detail').evaluate(el=>el.scrollHeight<=el.clientHeight+1);expect(fits,`${lesson.id}/${i}: Erklärung ohne Scrollen`).toBe(true);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    if(lesson.id==='baumdiagramm')await page.screenshot({path:`test-results/baumdiagramm-${viewport.width}.png`});
     if(i<lesson.steps.length-1)await page.getByRole('button',{name:'Weiter',exact:true}).click();
    }
    await page.getByRole('button',{name:'Mathematik',exact:true}).click();
@@ -87,10 +88,10 @@ for(const {width,height} of [{width:320,height:568},{width:390,height:667},{widt
  await expect(page.locator('.tafelwerk-subject-grid .calculator-key')).toHaveCount(5);
  await page.getByRole('button',{name:'Deutsch',exact:true}).click();
  const topics=page.locator('.deutsch-topic-grid [data-lesson]');
- await expect(topics).toHaveCount(10);await expect(page.locator('.deutsch-reference-page')).toHaveCount(0);
+ await expect(topics).toHaveCount(13);await expect(page.locator('.deutsch-reference-page')).toHaveCount(0);
  expect(await page.locator('.deutsch-topic-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(2);
  await expect(page.locator('.deutsch-category-title')).toHaveText('Grammatik');
- for(const [label,count] of [['Grammatik',10]] as const){
+ for(const [label,count] of [['Grammatik',13]] as const){
   await expect(page.locator('.deutsch-category-title')).toHaveText(label);
   await expect(topics).toHaveCount(count);
 

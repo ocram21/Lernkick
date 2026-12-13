@@ -1,6 +1,6 @@
 # Aktueller Produktstand · 29.11.2026
 
-LernKick ist eine lokal speichernde PWA mit Training, Lernkasten und Tafelwerk. Aktuell: 1.216 Standardkarten, 14 Sachfachkomplexe mit 700 Fragen, Datenformat 7; Mathematik und Deutsch ergänzen weitere Aufgaben. Das Mathe-Tafelwerk enthält 74 Lektionen mit jeweils einer Ansicht. Eigene Karten und Lernstände bleiben auf dem Gerät. Sicherungen bis 50 MB werden unterstützt, die letzten drei Vorher-Sicherungen bleiben erhalten und sind in den Einstellungen exportierbar. Offline und Update werden vor der manuellen Pages-Veröffentlichung gezielt geprüft. Domain: lernkick.eu, BASE_PATH=/.
+LernKick ist eine lokal speichernde PWA mit Training, Lernkasten und Tafelwerk. Aktuell: 1.216 Standardkarten, 14 Sachfachkomplexe mit 700 Fragen, Datenformat 7; Mathematik und Deutsch ergänzen weitere Aufgaben. Das Mathe-Tafelwerk enthält 80 Lektionen mit jeweils einer Ansicht. Eigene Karten und Lernstände bleiben auf dem Gerät. Sicherungen bis 50 MB werden unterstützt, die letzten drei Vorher-Sicherungen bleiben erhalten und sind in den Einstellungen exportierbar. Offline und Update werden vor der manuellen Pages-Veröffentlichung gezielt geprüft. Domain: lernkick.eu, BASE_PATH=/.
 
 Die nachfolgenden Änderungsstände sind historische Dokumentation; für die aktuelle PWA-Überarbeitung siehe [Umsetzungsstand](docs/PWA-UMSETZUNG-2026-11-29.md).
 

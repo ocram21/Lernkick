@@ -484,3 +484,14 @@
 .subject-diagram .human-mito{fill:#e9b37c;stroke:#a6693e;stroke-width:2}
 .subject-diagram .human-mito-folds{fill:none;stroke:#a6693e;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .subject-diagram .human-reticulum{fill:none;stroke:#bb8db0;stroke-width:3;stroke-linecap:round}
+
+.subject-diagram .extra-row-head{font-weight:700;font-size:13px;fill:#21483f}
+.subject-diagram .extra-row-detail{font-weight:600;font-size:12px;fill:#293d3b}
+.subject-source{font-size:12px;color:var(--ink)}
+
+.subject-state-list{margin:8px 0;padding-left:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 16px;font-size:13px;line-height:1.25}
+.subject-state-list li{padding-left:1px}
+@media(min-width:650px) and (max-height:500px){
+ .subject-reference-page:has(.subject-state-list){display:block}
+ .subject-reference-page:has(.subject-state-list) .subject-diagram{max-height:180px}
+}
