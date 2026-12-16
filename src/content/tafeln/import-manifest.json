@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "path": "Tafeln/Bio/58928-08-12_04-23-20_id19546_Document scans.jpg",
+      "sha256": "28f712fa21c9a7112aad1e5e9cd1deea630a9806e171890274d54415cae26714",
+      "boardId": "bio-auge",
+      "status": "imported",
+      "note": "Begriffe und Zielpunkte anhand der Vorlage sowie medizinischer Übersichtsquellen auf Plausibilität geprüft; keine externe fachärztliche Begutachtung.",
+      "title": "Das Auge im Querschnitt",
+      "terms": [
+        "Linse",
+        "Regenbogenhaut",
+        "Hornhaut",
+        "Pupille",
+        "Augenkammern mit Kammerflüssigkeit",
+        "Ziliarmuskel",
+        "Aderhaut",
+        "Glaskörper",
+        "Netzhaut",
+        "Lederhaut",
+        "Sehnerv",
+        "blinder Fleck",
+        "gelber Fleck"
+      ]
+    },
+    {
+      "path": "Tafeln/Bio/58928-08-29_20-33-20_id19547_Document scans.jpg",
+      "sha256": "934e83de36fcebfdd7fbecbd772050268df5efebc88b7fcbc9c9866f853c660d",
+      "boardId": "bio-ohr",
+      "status": "imported",
+      "note": "Begriffe und Zielpunkte anhand der Vorlage sowie medizinischer Übersichtsquellen auf Plausibilität geprüft; keine externe fachärztliche Begutachtung.",
+      "title": "Das Ohr im Querschnitt",
+      "terms": [
+        "Ohrmuschel",
+        "Gehörgang",
+        "Gehörknöchelchen",
+        "Trommelfell",
+        "Bogengänge",
+        "Hörnerv",
+        "Vorhof",
+        "Gehörschnecke",
+        "Ohrtrompete",
+        "Außenohr",
+        "Mittelohr",
+        "Innenohr"
+      ]
+    },
+    {
+      "path": "Tafeln/Bio/58928-08-30_11-11-13_id19548_Camera.jpg",
+      "sha256": "8e9528463c648390d86c3e5f9930bdd4aef25c9ac4fd440e9f297509cfa3983d",
+      "boardId": "bio-verdauung",
+      "status": "imported",
+      "note": "Begriffe und Zielpunkte anhand der Vorlage sowie medizinischer Übersichtsquellen auf Plausibilität geprüft; keine externe fachärztliche Begutachtung.",
+      "title": "Die Verdauungsorgane",
+      "terms": [
+        "Mundhöhle",
+        "Speicheldrüsen",
+        "Speiseröhre",
+        "Magen",
+        "Leber mit Gallenblase",
+        "Bauchspeicheldrüse",
+        "Zwölffingerdarm",
+        "Dünndarm",
+        "Dickdarm",
+        "Blinddarm mit Wurmfortsatz",
+        "Mastdarm mit After"
+      ]
+    }
+  ]
+}

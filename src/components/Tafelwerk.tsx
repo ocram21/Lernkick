@@ -1,3 +1,5 @@
+import {InteractiveDiagram} from './InteractiveDiagram';
+import {biologyBoards} from '../content/tafeln/biology';
 import {LearningBoxHelp} from './LearningBoxHelp';
 import { useEffect, useRef, useState } from 'react';
 import { CircleHelp, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -80,7 +82,7 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
   </div>}
   {subjectDiagram&&<section className="subject-reference-page" aria-labelledby={`${subjectDiagram.id}-title`}>
    <h1 ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{subjectDiagram.title}</h1>
-   <SubjectDiagram diagram={subjectDiagram}/>
+   {biologyBoards[subjectDiagram.id]?<InteractiveDiagram diagram={biologyBoards[subjectDiagram.id]}/>:<SubjectDiagram diagram={subjectDiagram}/>}
    <p>{subjectDiagram.summary}</p>
    {subjectDiagram.items&&<ol className="subject-state-list">{subjectDiagram.items.map(item=><li key={item.name}><strong>{item.name}</strong> · {item.capital}</li>)}</ol>}
    {subjectDiagram.source&&<a className="subject-source" href={subjectDiagram.source} target="_blank" rel="noreferrer">Karte: © BKG 2026 · dl-de/by-2-0 · vereinfacht</a>}
@@ -126,6 +128,6 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
    {lesson.steps.length>1&&<div className="tafelwerk-step-controls"><button className="small-button" disabled={stepIndex===0} onClick={()=>setStepIndex(index=>Math.max(0,index-1))}><ChevronLeft size={18}/>Zurück</button><button className="primary" onClick={()=>stepIndex===lesson.steps.length-1?showLessons():setStepIndex(index=>index+1)}>{stepIndex===lesson.steps.length-1?'Zur Themenliste':'Weiter'}<ChevronRight size={18}/></button></div>}
    </div>
   </>}
- </section>{help&&<LearningBoxHelp onClose={()=>setHelp(false)} title="Das Tafelwerk" label="Tafelwerk-Hilfe schließen" paragraphs={['Wähle oben ein Fach und darunter eine Rubrik. Ein Themenbutton öffnet die zugehörige Nachschlagetafel.','Die Fächer bleiben sichtbar. Tippe erneut auf das aktuelle Fach, um zur Themenauswahl zurückzukehren. Ein anderes Fach wechselst du direkt an.','Die Tafeln erklären Regeln und Beispiele ohne Aufgaben oder Bewertung. Sie verändern deinen Lernstand nicht und sind auch offline verfügbar.']}/>}</>;
+ </section>{help&&<LearningBoxHelp onClose={()=>setHelp(false)} title="Das Tafelwerk" label="Tafelwerk-Hilfe schließen" paragraphs={['Wähle oben ein Fach und darunter eine Rubrik. Ein Themenbutton öffnet die zugehörige Nachschlagetafel.','Die Fächer bleiben sichtbar. Tippe erneut auf das aktuelle Fach, um zur Themenauswahl zurückzukehren. Ein anderes Fach wechselst du direkt an.','Die Tafeln erklären Regeln und Beispiele. Einige Biologietafeln kannst du auch als Zuordnung üben. Sie verändern deinen Lernstand nicht und sind auch offline verfügbar.']}/>}</>;
 }
 
