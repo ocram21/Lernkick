@@ -1,6 +1,13 @@
-import {it,expect} from 'vitest';
+import {describe,it,expect} from 'vitest';
 import {emptyData} from '../src/lib/schema';
-import {rateCard} from '../src/study/cards';
-import {cardDue,cardDay} from '../src/study/schedule';
-for(const date of ['2026-03-28T23:55:00+01:00','2026-10-24T23:55:00+02:00'])it(`Zeitabstände bleiben exakt über Zeitumstellung: ${date}`,()=>{const now=Date.parse(date);let d=rateCard(emptyData(),'x',true,now);expect(d.study.reviews.x.due).toBe(now+600000);d=rateCard(d,'x',true,now+600000);expect(d.study.reviews.x.due).toBe(now+600000+cardDay);expect(cardDue(d.study.reviews.x,d.study.reviews.x.due-1)).toBe(false);expect(cardDue(d.study.reviews.x,d.study.reviews.x.due)).toBe(true);});
-it('Vorhandene genaue Termine werden weder vorgezogen noch umgeschrieben',()=>{const d=emptyData();d.study.reviews.x={box:2,due:100000,attempts:2,known:2,lastRated:0};expect(cardDue(d.study.reviews.x,99999)).toBe(false);expect(rateCard(d,'x',true,99999)).toBe(d);expect(d.study.reviews.x.due).toBe(100000);});
+import {rateCard,cardQueue,standardCards} from '../src/study/cards';
+import {cardDue,cardSchedule,dayStart} from '../src/study/schedule';
+import {migrateData} from '../src/learning/migration';
+const date=(day:number,hour=12)=>new Date(2026,2,day,hour).getTime();
+describe('Vier Lernfächer und lokale Kalendertage',()=>{
+ it('führt bei richtigen Antworten über Tag 1, 2, 6, 20 und 34 und wiederholt Fach 4',()=>{let d=emptyData();for(const [day,box,next] of [[1,1,2],[2,2,6],[6,3,20],[20,3,34],[34,3,48]]){d=rateCard(d,'a',true,date(day));const r=d.study.reviews.a;expect(r.box).toBe(box);expect(r.due).toBe(dayStart(date(next)));expect(cardDue(r,date(day,23))).toBe(false);expect(cardDue(r,date(next,0))).toBe(true);} });
+ it('berechnet lokale Mitternacht auch am Wechsel zur Sommer- und Winterzeit',()=>{for(const t of [new Date(2026,2,28,23,55).getTime(),new Date(2026,9,24,23,55).getTime()]){const d=rateCard(emptyData(),'x',true,t);const expected=new Date(t);expected.setHours(0,0,0,0);expected.setDate(expected.getDate()+1);expect(d.study.reviews.x.due).toBe(expected.getTime());expect(cardDue(d.study.reviews.x,expected.getTime()-1)).toBe(false);expect(cardDue(d.study.reviews.x,expected.getTime())).toBe(true);}});
+ it('setzt bei Fehlern aus jedem Fach zurück und erlaubt wiederholte Versuche',()=>{for(const box of [0,1,2,3]){let d=emptyData();d.study.reviews.a={box,due:0,attempts:5,known:4,lastRated:date(1),scheduleVersion:2};d=rateCard(d,'a',false,date(20));expect(d.study.reviews.a.box).toBe(0);expect(cardDue(d.study.reviews.a,date(20))).toBe(true);d=rateCard(d,'a',false,date(20));d=rateCard(d,'a',true,date(20));expect(d.study.reviews.a.attempts).toBe(8);expect(d.study.reviews.a.box).toBe(1);expect(cardDue(d.study.reviews.a,date(20,23))).toBe(false);}});
+ it('behält überfällige Karten und den themenbezogenen Tagesabschluss',()=>{let d=emptyData();const [a,b]=standardCards;d=rateCard(d,a.id,true,date(1));d=rateCard(d,b.id,true,date(1));expect(cardSchedule(d,[a],date(1)).complete).toBe(true);expect(cardSchedule(d,[a],date(30)).due).toBe(1);expect(cardQueue(d,[a],date(30))).toHaveLength(1);expect(d.study.reviews[a.id].box).toBe(1);});
+ it('migriert alte und gemeisterte Karten idempotent ohne spätere Fälligkeit',()=>{const d=emptyData();d.study.reviews.a={box:5,due:date(4),lastRated:date(34),attempts:9,known:8,stageFiveAt:date(1),masteredAt:date(34)};const next=migrateData(d),r=next.study.reviews.a;expect(r.box).toBe(3);expect(r.due).toBe(dayStart(date(4)));expect(r.attempts).toBe(9);expect(cardDue(r,date(5))).toBe(true);expect(migrateData(next)).toEqual(next);});
+});

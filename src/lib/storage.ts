@@ -28,6 +28,7 @@ export async function loadData(): Promise<UserData> {
     }
     if(value.version!==7&&await tx.store.get('backup.before-v7')===undefined)await tx.store.put(value,'backup.before-v7');
     if(value.version===7&&(!value.puzzle||!value.puzzle.rounds)&&await tx.store.get('backup.before-arcade')===undefined)await tx.store.put(value,'backup.before-arcade');
+    if(Object.values(value.study?.reviews??{}).some((review:any)=>review?.scheduleVersion!==2)&&await tx.store.get('backup.before-four-card-stages')===undefined)await tx.store.put(value,'backup.before-four-card-stages');
     let migrated = migrateData(value);
     if(!value.puzzle?.rounds||!Object.hasOwn(value.puzzle,'code'))migrated=recoverArcade(migrated,await tx.store.get('arcade.current'));
     const sidecar = await tx.store.get('journey.current');

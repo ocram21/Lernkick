@@ -1,3 +1,4 @@
+import {migrateReview} from '../study/schedule';
 import {mergeStatistics} from './statistics';
 import {mergeNBack} from './nback';
 import { moduleIds,upgradeStrength,mergeStrength } from './journey';
@@ -37,6 +38,7 @@ export function prepareImport(current: UserData, incoming: UserData): UserData {
 }
 /** One-time, lossless transition: edited defaults become personal copies. */
 export function migrateActivities(data: UserData): UserData {
+    data={...data,study:{...data.study,reviews:Object.fromEntries(Object.entries(data.study.reviews).map(([id,review])=>[id,migrateReview(review)]))}};
     if(data.cardSession?.extra)data={...data,cardSession:null};
     if(!data.activities.vocabulary.integrated)data={...data,journey:data.journey?{...data.journey,statistics:{...data.journey.statistics,pending:Object.fromEntries(Object.entries(data.journey.statistics.pending).map(([id,run])=>[id,{...run,area:run.area==='vocabulary'?'german':run.area}]))}}:data.journey,activities:{...data.activities,vocabulary:{...data.activities.vocabulary,integrated:true,enabled:{german:true,everyday:true,work:true,sentences:true,grammar:true,spelling:true,proverbs:true}}}};
     if(data.journey)data={...data,journey:upgradeStrength(data.journey)};

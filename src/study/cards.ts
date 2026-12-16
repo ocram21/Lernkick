@@ -1,5 +1,5 @@
 import expansionCards from '../content/expansionCards.json' with {type:'json'};
-import {cardDue,cardIntervals,cardDeadline,cardMastered,compareCardDifficulty} from './schedule';
+import {cardDue,cardIntervals,addCalendarDays,migrateReview,compareCardDifficulty} from './schedule';
 import complexCards from '../content/complexCards.json' with {type:'json'};
 import {visibleRubric} from './topics';
 import {shuffle} from '../lib/engine';
@@ -37,14 +37,12 @@ export function cardQueue(data:UserData,cards:Card[],now=Date.now()):Card[] {
 }
 export function rateCard(data:UserData,id:string,known:boolean,now=Date.now()):UserData {
   const old=data.study.reviews[id];
-  if(old&&!cardDue(old,now)||cardMastered(old))return data;
-  const previous=old??{box:0,due:0,attempts:0,known:0,lastRated:0};
+  if(old&&!cardDue(old,now))return data;
+  const previous=old?migrateReview(old):{box:0,due:0,attempts:0,known:0,lastRated:0,scheduleVersion:2 as const};
   const {masteredAt:_mastered,stageFiveAt:_stageFive,...base}=previous;
-  const mastered=known&&previous.box===5&&(previous.stageFiveAt!==undefined||previous.known>=5);
-  const box=known?Math.min(5,previous.box+1):Math.max(0,previous.box-1);
-  const stageFiveAt=box===5?(mastered?(previous.stageFiveAt??previous.lastRated):now):undefined;
-  const due=mastered?cardDeadline(previous):now+(known?cardIntervals[box]:cardIntervals[0]);
-  const review={...base,box,due,attempts:previous.attempts+1,known:previous.known+Number(known),lastRated:now,...(stageFiveAt!==undefined?{stageFiveAt}:{}),...(mastered?{masteredAt:now}:{})};
+  const box=known?Math.min(3,previous.box+1):0;
+  const due=known?addCalendarDays(now,cardIntervals[box]):0;
+  const review={...base,box,due,attempts:previous.attempts+1,known:previous.known+Number(known),lastRated:now,scheduleVersion:2 as const};
   return {...data,study:{...data.study,reviews:{...data.study.reviews,[id]:review}}};
 }
 export function personalVocabulary(data:UserData):VocabularyEntry[] {
