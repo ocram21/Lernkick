@@ -5,6 +5,7 @@ import { resolve, sep, extname } from 'node:path';
 import { answerCorrect, answerWrong } from './helpers';
 import { emptyData } from '../src/lib/schema';
 import {newJourney} from '../src/learning/journey';
+import {migrateReview} from '../src/study/schedule';
 import subjectSentences from '../src/content/subjectSentences.json' with {type:'json'};
 
 test('Update-Button im Header ist sichtbar und erklärt den Offline-Fall',async({page,context})=>{
@@ -67,6 +68,6 @@ test('echtes PWA-Update mit anschließendem Neuladen erhält lokale Nutzerdaten'
     const currentVersion=()=>page.evaluate(()=>new Promise<number>(resolve=>{const channel=new MessageChannel();channel.port1.onmessage=event=>resolve(event.data);navigator.serviceWorker.controller!.postMessage({type:'TEST_VERSION'},[channel.port2]);}));
     await expect.poll(currentVersion).toBe(2);
     await page.getByRole('button',{name:'Einstellungen',exact:true}).click();await expect(page.getByRole('button',{name:'Karten verwalten',exact:true})).toHaveCount(0);
-    const stored=await page.evaluate(()=>new Promise(resolve=>{const request=indexedDB.open('lernkick',1);request.onsuccess=()=>{const db=request.result;const get=db.transaction('user').objectStore('user').get('data');get.onsuccess=()=>{resolve(get.result);db.close();};};}));expect(stored).toMatchObject(data);expect((stored as any).journey.totalPoints).toBe(1145);
+    const stored=await page.evaluate(()=>new Promise(resolve=>{const request=indexedDB.open('lernkick',1);request.onsuccess=()=>{const db=request.result;const get=db.transaction('user').objectStore('user').get('data');get.onsuccess=()=>{resolve(get.result);db.close();};};}));expect(stored).toMatchObject({...data,study:{...data.study,reviews:{'update-test':migrateReview(data.study.reviews['update-test'])}}});expect((stored as any).study.reviews['update-test'].due).toBeLessThanOrEqual(data.study.reviews['update-test'].due);expect((stored as any).journey.totalPoints).toBe(1145);const backup=await page.evaluate(()=>new Promise<any>(resolve=>{const r=indexedDB.open('lernkick',1);r.onsuccess=()=>{const q=r.result.transaction('user').objectStore('user').get('backup.before-four-card-stages');q.onsuccess=()=>resolve(q.result);};}));expect(backup.study.reviews['update-test']).toEqual(data.study.reviews['update-test']);
   }finally{await new Promise<void>(resolve=>server.close(()=>resolve()));}
 });
