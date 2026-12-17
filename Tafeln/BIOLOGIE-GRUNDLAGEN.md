@@ -1,0 +1,9 @@
+# Biologie-Tafeln: Grundlagen für den Hauptschulabschluss
+
+Die Begriffe orientieren sich am [Fachlehrplan Biologie der Sekundarschule Sachsen-Anhalt](https://www.bildung-lsa.de/files/164f3f97e3adf65ff6f44685dd9e1ced/lp_sks_biologie_01_08_2019.pdf), insbesondere an Zellen und Mikroskop, menschlichen Organsystemen, Reiz und Reaktion sowie Nahrungsbeziehungen. Der Lehrplan beschreibt Kompetenzen und grundlegende Wissensbestände; die Auswahl der konkreten Beschriftungen ist eine didaktische Umsetzung und keine amtliche Liste von Prüfungsbegriffen.
+
+Die 13 ergänzten Tafeln behandeln Pflanzenzelle, menschliche Zelle, Zellvergleich, Nahrungskette, Nahrungsnetz, Blutkreislauf, Blutbestandteile, Fotosynthese, Fotosynthese und Zellatmung, Atmung, Reiz und Reflex, Muskeln und Gelenke sowie das Mikroskop. Die Listen sind kurz gehalten; vertraute deutsche Bezeichnungen stehen im Vordergrund. Bei einigen schulüblichen Begriffen wie Chloroplast, Vakuole und Mitochondrium hilft eine kurze deutsche Erklärung.
+
+Die Grafiken wurden mit dem integrierten OpenAI-Bildgenerierungswerkzeug erstellt, gesichtet und als 800 × 800 Pixel große WebP-Dateien gespeichert. Bei schematischen Abläufen ergänzt die App die Pfeile separat: Sie zeigen zum Beispiel bei Nahrungsketten von der Nahrung zum Lebewesen, das sie frisst, und beim Blutkreislauf die Flussrichtung. Die Bilder sind vereinfachte Modelle; eine unabhängige fachliche Begutachtung durch eine Lehrkraft oder medizinische Fachperson wurde nicht durchgeführt.
+
+Die Tafeln nutzen dieselbe Zuordnungskomponente wie Auge und Ohr. Die ausgewählten Begriffe und Zielpunkte stehen in `src/content/tafeln/biology-additional.ts`, die Bilddateien in `src/assets/tafeln/`. Sie werden über den bestehenden PWA-Cache offline verfügbar gemacht. Laufende Übungen verändern keine gespeicherten Lernstände.

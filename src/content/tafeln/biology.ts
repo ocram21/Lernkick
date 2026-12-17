@@ -1,6 +1,7 @@
 const eye=new URL('../../assets/tafeln/auge.webp',import.meta.url).href;
 const ear=new URL('../../assets/tafeln/ohr.webp',import.meta.url).href;
 const digestion=new URL('../../assets/tafeln/verdauung.webp',import.meta.url).href;
+import {additionalBiologyBoards} from './biology-additional';
 import manifest from './import-manifest.json' with {type:'json'};
 import type {InteractiveDiagramData} from '../../components/InteractiveDiagram';
 const candidates:Record<string,InteractiveDiagramData>={
@@ -49,4 +50,4 @@ const candidates:Record<string,InteractiveDiagramData>={
 };
 
 // Changed or new reference images remain on the existing board until reviewed.
-export const biologyBoards=Object.fromEntries(Object.entries(candidates).filter(([id])=>manifest.sources.some(source=>source.boardId===id&&source.status==='imported')));
+export const biologyBoards={...Object.fromEntries(Object.entries(candidates).filter(([id])=>manifest.sources.some(source=>source.boardId===id&&source.status==='imported'))),...additionalBiologyBoards};

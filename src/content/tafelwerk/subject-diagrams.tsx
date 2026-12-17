@@ -73,7 +73,7 @@ const originalSubjectDiagrams:Diagram[]=[
  <path className="anatomy-leader" d="M76 37 L90 37 L102 75 M271 43 L260 43 L225 91 M72 131 L130 131 M263 205 L239 205 L219 191"/>
  <Label x={8} y={33}>Zellmembran</Label><Label x={269} y={39}>Zellplasma</Label><Label x={7} y={135}>Zellkern</Label><Label x={246} y={223}>Mitochondrium</Label>
  </>},
-{id:'bio-nahrung',subject:'Biologie',title:'Nahrungskette',summary:'Pflanzen bauen Biomasse auf. Tiere nehmen Nahrung auf; Zersetzer bauen Reste ab. Pfeile zeigen, wer von wem Nahrung erhält.',drawing:<>
+{id:'bio-nahrung',subject:'Biologie',title:'Nahrungskette',summary:'Sonnenlicht liefert Energie. Pflanzen bauen daraus Biomasse auf; Tiere fressen Pflanzen oder andere Tiere. Zersetzer bauen tote Reste ab. Die Nahrungspfeile zeigen vom Futter zum Fresser.',drawing:<>
  <Box x={104} y={14} w={150}>Sonne: Energie</Box><Arrow x1={179} y1={53} x2={179} y2={76}/><Box x={104} y={78} w={150}>Gras · Pflanze</Box><Arrow x1={179} y1={116} x2={179} y2={135}/><Box x={104} y={137} w={150}>Hase · Pflanzenfresser</Box><Arrow x1={179} y1={175} x2={179} y2={194}/><Box x={104} y={196} w={150}>Fuchs · Fleischfresser</Box><Label x={65} y={263}>Zersetzer bauen tote Reste ab.</Label>
  </>},
 {id:'geo-wasser',subject:'Geographie',title:'Der Wasserkreislauf',summary:'Sonnenwärme lässt Wasser verdunsten. Wasserdampf kondensiert in Wolken; Niederschlag fällt auf Land oder Meer. Wasser fließt oberirdisch und im Boden zurück ins Meer.',drawing:<>

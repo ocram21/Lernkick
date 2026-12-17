@@ -499,3 +499,5 @@
 .interactive-image .vision-rays{pointer-events:none}.vision-rays path{fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}.vision-rays .vision-light{stroke:#ad6200;stroke-dasharray:3 2;animation:vision-flow 2s linear infinite;animation-play-state:paused}.vision-rays.playing .vision-light{animation-play-state:running}.vision-rays .vision-signal{stroke:#295eaf;stroke-dasharray:2 2}.vision-rays marker path{fill:#295eaf;stroke:none}.vision-rays .vision-object,.vision-rays .vision-image{stroke:#9b2e31;stroke-width:1.5}@keyframes vision-flow{to{stroke-dashoffset:-10}}@media(prefers-reduced-motion:reduce){.vision-rays .vision-light{animation:none}}
 .interactive-image img{position:relative;z-index:0;pointer-events:none}.interactive-image svg{z-index:1}.interactive-image .diagram-marker{z-index:2}
 :root[data-design] .app-shell .interactive-image .diagram-marker:active:not(:disabled){transform:translate(-50%,-50%)}
+
+.interactive-image .diagram-flow{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
