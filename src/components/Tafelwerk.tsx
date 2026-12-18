@@ -1,4 +1,4 @@
-import {InteractiveDiagram} from './InteractiveDiagram';
+import {BiologyHotspots} from './BiologyHotspots';
 import {biologyBoards} from '../content/tafeln/biology';
 import {LearningBoxHelp} from './LearningBoxHelp';
 import { useEffect, useRef, useState } from 'react';
@@ -80,10 +80,10 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
    <h1 className="deutsch-category-title">{subject}</h1>
    <div className="tafelwerk-lesson-grid subject-topic-grid" aria-label={`${subject}themen`}>{subjectDiagrams.filter(item=>item.subject===subject as DiagramSubject).map(item=><button className="tafelwerk-lesson-choice" data-lesson={item.id} key={item.id} onClick={()=>{lastLessonId.current=item.id;setSubjectDiagram(item);}}><span>{item.title}</span><ChevronRight size={18}/></button>)}</div>
   </div>}
-  {subjectDiagram&&<section className="subject-reference-page" aria-labelledby={`${subjectDiagram.id}-title`}>
+  {subjectDiagram&&<section className={`subject-reference-page ${biologyBoards[subjectDiagram.id]?'bio-eye-reference':''}`} aria-labelledby={`${subjectDiagram.id}-title`}>
    <h1 ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{subjectDiagram.title}</h1>
-   {biologyBoards[subjectDiagram.id]?<InteractiveDiagram diagram={biologyBoards[subjectDiagram.id]}/>:<SubjectDiagram diagram={subjectDiagram}/>}
-   <p>{subjectDiagram.summary}</p>
+   {biologyBoards[subjectDiagram.id]?<BiologyHotspots diagram={biologyBoards[subjectDiagram.id]}/>:<SubjectDiagram diagram={subjectDiagram}/>}
+   {!biologyBoards[subjectDiagram.id]&&<p>{subjectDiagram.summary}</p>}
    {subjectDiagram.items&&<ol className="subject-state-list">{subjectDiagram.items.map(item=><li key={item.name}><strong>{item.name}</strong> · {item.capital}</li>)}</ol>}
    {subjectDiagram.source&&<a className="subject-source" href={subjectDiagram.source} target="_blank" rel="noreferrer">Karte: © BKG 2026 · dl-de/by-2-0 · vereinfacht</a>}
   </section>}
