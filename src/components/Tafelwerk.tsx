@@ -83,10 +83,10 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
    <h1 className="deutsch-category-title">{subject}</h1>
    <div className="tafelwerk-lesson-grid subject-topic-grid" aria-label={`${subject}themen`}>{subjectDiagrams.filter(item=>item.subject===subject as DiagramSubject).map(item=><button className="tafelwerk-lesson-choice" data-lesson={item.id} key={item.id} onClick={()=>{lastLessonId.current=item.id;setVisionMode(false);setSubjectDiagram(item);}}><span>{item.title}</span><ChevronRight size={18}/></button>)}{subject==='Biologie'&&<button className="tafelwerk-lesson-choice" data-lesson="bio-sehvorgang" onClick={()=>{setVisionMode(true);setSubjectDiagram(subjectDiagrams.find(item=>item.id==='bio-auge')!);}}><span>Sehvorgang</span><ChevronRight size={18}/></button>}</div>
   </div>}
-  {subjectDiagram&&<section className={`subject-reference-page ${(biologyBoards[subjectDiagram.id]||matchingSubjectBoards[subjectDiagram.id])?'bio-eye-reference':''}`} aria-labelledby={`${subjectDiagram.id}-title`}>
+  {subjectDiagram&&<section className={`subject-reference-page ${subjectDiagram.id==='geo-deutschland'?'germany-reference':''} ${(biologyBoards[subjectDiagram.id]||matchingSubjectBoards[subjectDiagram.id])?'bio-eye-reference':''}`} aria-labelledby={`${subjectDiagram.id}-title`}>
    <h1 ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{visionMode?'Sehvorgang':subjectDiagram.title}</h1>
    {biologyBoards[subjectDiagram.id]||matchingSubjectBoards[subjectDiagram.id]?<BiologyHotspots diagram={biologyBoards[subjectDiagram.id]??matchingSubjectBoards[subjectDiagram.id]} vision={visionMode}/>:<SubjectDiagram diagram={subjectDiagram}/>}
-   {!biologyBoards[subjectDiagram.id]&&!matchingSubjectBoards[subjectDiagram.id]&&<p>{subjectDiagram.summary}</p>}
+   {subjectDiagram.id!=='geo-deutschland'&&!biologyBoards[subjectDiagram.id]&&!matchingSubjectBoards[subjectDiagram.id]&&<p>{subjectDiagram.summary}</p>}
    {subjectDiagram.items&&<ol className="subject-state-list">{subjectDiagram.items.map(item=><li key={item.name}><strong>{item.name}</strong> · {item.capital}</li>)}</ol>}
    {subjectDiagram.source&&<a className="subject-source" href={subjectDiagram.source} target="_blank" rel="noreferrer">Karte: © BKG 2026 · dl-de/by-2-0 · vereinfacht</a>}
   </section>}
@@ -123,7 +123,7 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
    <div className="tafelwerk-board-body">
      {current.formula&&current.visual?.type!=='equation'&&!['long-multiplication','long-multiplication-grid','long-division-grid','long-addition','math-stack'].includes(current.visual?.type)&&<div className={`tafelwerk-formula ${current.formula.replace(/<[^>]+>/g,'').length>28?'tafelwerk-formula-small':''}`} dangerouslySetInnerHTML={{__html:formatFractions(current.formula)}}/>}
      {current.sub&&<p className="tafelwerk-subline">{current.sub}</p>}
-     {current.visual&&<div className="tafelwerk-visual" dangerouslySetInnerHTML={{__html:renderVisual(current.visual)}}/>}
+     {current.visual&&<div className="tafelwerk-visual" dangerouslySetInnerHTML={{__html:renderVisual(current.visual,lesson.id)}}/>}
     </div>
     {lesson.steps.length>1&&<div className="tafelwerk-progress" aria-label="Fortschritt durch die Lektion">{lesson.steps.map((item,index)=><button key={index} className={index===stepIndex?'current':index<stepIndex?'past':''} aria-label={`Schritt ${index+1} von ${lesson.steps.length}`} aria-current={index===stepIndex?'step':undefined} title={item.headline} onClick={()=>setStepIndex(index)}/>)}</div>}
    </section>
