@@ -1,7 +1,7 @@
 export const boxHelpTitle='So lernst du mit den Karten';
 export const boxHelpParagraphs=[
- 'Wähle Fach und Themen. Erkläre die Antwort möglichst laut. Zeige die Musterlösung und bewerte dich mit Gewusst oder Nicht gewusst.',
- 'Fünf Stufen mit Wartezeiten: 10 Minuten, 1 Tag, 3 Tage, 7 Tage und 30 Tage (Tag = 24 Stunden). Erst die richtige Abschlusskontrolle danach macht die Karte geschafft.',
- 'Fehler: eine Stufe zurück, mindestens null; erneut nach 10 Minuten. Der Kreis zählt fällige Karten. Das goldene Häkchen heißt: Alle Karten des Themas sind geschafft.',
- 'Zurück öffnet die Auswahl. Gleiche Auswahl: Runde fortsetzen. Neue Auswahl: neue Runde. Kartenlernstände bleiben gespeichert.'
+ 'Wähle Fach und Themen. Zeige die Antwort und bewerte dich mit Gewusst oder Nicht gewusst.',
+ 'Vier Fächer: sofort, nach 1, 4 und 14 Kalendertagen. Ein gelber Punkt zeigt fällige Karten.',
+ 'Gewusst bringt eine Karte ein Fach weiter; nicht gewusst bringt sie zurück ins erste Fach. Das Häkchen bedeutet: Für dieses Thema ist heute keine Karte fällig.',
+ 'Zurück öffnet die Auswahl. Bei gleicher Auswahl kannst du die Runde fortsetzen. Lernstände bleiben gespeichert.'
 ];
