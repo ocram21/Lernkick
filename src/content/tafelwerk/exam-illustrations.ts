@@ -43,4 +43,4 @@ const diagrams:Record<string,{label:string;body:string}>={
  'einheiten-flaeche-volumen':{label:'Quadratmeter und Kubikmeter als Flächen- und Volumeneinheit',body:'<rect class="fill" x="10" y="40" width="65" height="65"/><path class="fill" d="M105 55 H155 V105 H105Z M155 55 L180 35 V85 L155 105 M105 55 L130 35 H180"/><text x="25" y="125">1 m²</text><text x="120" y="125">1 m³</text>'},
 
 };
-export function examIllustration(id:string){const entry=diagrams[id];if(!entry)return '';return `<svg class="exam-illustration" viewBox="0 0 200 140" role="img" aria-label="${entry.label}"><g class="exam-illustration-shapes">${entry.body}</g></svg>`;}
+export function examIllustration(id:string){const entry=diagrams[id];if(!entry)return '';return `<svg class="exam-illustration" viewBox="-8 -8 216 156" role="img" aria-label="${entry.label}"><g class="exam-illustration-shapes">${entry.body}</g></svg>`;}
