@@ -520,3 +520,6 @@
 @media(min-width:650px) and (max-height:500px){.bio-eye-reference .bio-match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);grid-template-rows:28px minmax(0,1fr);gap:3px 8px}.bio-match .bio-match-tools{grid-column:1/-1;grid-row:1}.bio-match .bio-image-space{grid-column:1;grid-row:2}.bio-match .bio-term-grid{grid-column:2;grid-row:2;grid-template-columns:repeat(3,minmax(0,1fr));align-content:center}.bio-match .bio-vision-controls{grid-column:2;grid-row:2;align-self:center}}
 @media(min-width:650px) and (max-height:500px){.bio-eye-reference .bio-match{grid-template-rows:minmax(0,1fr)}.bio-match .bio-image-space,.bio-match .bio-term-grid,.bio-match .bio-vision-controls{grid-row:1}}
 @media(min-width:650px) and (max-height:500px){.bio-match .bio-term-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bio-match .bio-term-grid button{min-height:30px}}
+
+.bio-vision-image img{position:absolute;left:26%;top:14%;width:72%;height:72%}
+@media(min-width:650px) and (max-height:500px){.bio-match:has(.bio-vision-image) .bio-info{grid-column:2;grid-row:1;align-self:center}}

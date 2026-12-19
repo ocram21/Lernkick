@@ -1,3 +1,4 @@
+import {tafelwerkHelpParagraphs} from './content/tafelwerk/help';
 import {DesignPicker} from './components/DesignPicker';
 import {applyDesign,designSettings,selectedDesign} from './design/themes';
 import release from '../public/release.json';
@@ -294,7 +295,7 @@ export default function App() {
       </>}
       {settingsHelp&&<LearningBoxHelp title="Hilfe zu den Einstellungen" label="Einstellungen-Hilfe schließen" paragraphs={[]} onClose={()=>setSettingsHelp(false)}><HelpContent scope="settings"/></LearningBoxHelp>}
       {boxHelp&&<LearningBoxHelp onClose={()=>setBoxHelp(false)}/>}
-      {tafelwerkHelp&&<LearningBoxHelp onClose={()=>setTafelwerkHelp(false)} title="Das Tafelwerk" label="Tafelwerk-Hilfe schließen" paragraphs={['Wähle oben ein Fach und darunter eine Rubrik. Ein Themenbutton öffnet die zugehörige Nachschlagetafel.','Die Fächer bleiben sichtbar. Tippe erneut auf das aktuelle Fach, um zur Themenauswahl zurückzukehren. Ein anderes Fach wechselst du direkt an.','Die Tafeln erklären Regeln und Beispiele ohne Aufgaben oder Bewertung. Sie verändern deinen Lernstand nicht und sind auch offline verfügbar.']}/>}
+      {tafelwerkHelp&&<LearningBoxHelp onClose={()=>setTafelwerkHelp(false)} title="Das Tafelwerk" label="Tafelwerk-Hilfe schließen" paragraphs={tafelwerkHelpParagraphs}/>}
       {trainingHelp&&<LearningBoxHelp title="Hilfe zum Training" label="Training-Hilfe schließen" paragraphs={[]} onClose={()=>setTrainingHelp(false)}><HelpContent scope="training"/></LearningBoxHelp>}
       {view==='tafelwerk'&&<div className="tafelwerk-main"><Tafelwerk headerHelp/></div>}
       {view==='statistics'&&<Statistics data={data} onExit={()=>setView('home')}/>}

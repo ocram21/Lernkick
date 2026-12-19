@@ -7,9 +7,5 @@ export const matchingSubjectBoards:Record<string,InteractiveDiagramData>={
  'geo-koordinaten':board('geo-koordinaten','Gradnetz der Erde','Geographie','gradnetz',[
   ['nord','Nordpol',[.5,.15]],['sued','Südpol',[.5,.85]],['aequator','Äquator',[.21,.5]],['breite','Breitengrad',[.32,.42]],['laenge','Längengrad',[.38,.29]],['ort','Ort',[.604,.398]]]),
  'geo-platten':board('geo-platten','Plattentektonik','Geographie','platten',[
-  ['kruste','Erdplatten',[.24,.36]],['grenze','Plattengrenze',[.5,.46]],['magma','Aufsteigendes Magma',[.5,.63]],['bewegung','Bewegungsrichtung',[.2,.194]]]),
- 'soc-gewalten':board('soc-gewalten','Gewaltenteilung','Sozialkunde','gewalten',[
-  ['legislative','Legislative (Parlament)',[.225,.53]],['exekutive','Exekutive (Regierung)',[.5,.53]],['judikative','Judikative (Gerichte)',[.81,.53]]]),
- 'soc-sozialversicherung':board('soc-sozialversicherung','Sozialversicherung','Sozialkunde','sozialversicherung',[
-  ['krank','Krankenversicherung',[.2125,.2625]],['pflege','Pflegeversicherung',[.5,.2625]],['rente','Rentenversicherung',[.7875,.2625]],['unfall','Unfallversicherung',[.356,.6875]],['arbeitslos','Arbeitslosenversicherung',[.644,.6875]]])
+  ['kruste','Erdplatte',[.24,.5]],['grenze','Plattengrenze',[.5,.49]],['magma','Aufsteigendes Magma',[.5,.72]],['bewegung','Bewegungsrichtung',[.2,.36]]])
 };

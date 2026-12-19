@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><rect width="800" height="800" fill="#f5f3e8"/><path d="M0 320 H350 L400 400 L450 320 H800 V800 H0Z" fill="#e8b189"/><path d="M0 250 H355 L400 390 L445 250 H800 V330 H455 L400 415 L345 330 H0Z" fill="#8eaa96" stroke="#527365" stroke-width="5"/><path d="M350 450 Q400 375 450 450 L425 450 L425 550 H375 V450Z" fill="#c56549"/><path d="M310 155 H95 M95 155 l35 -25 M95 155 l35 25 M490 155 H705 M705 155 l-35 -25 M705 155 l-35 25" fill="none" stroke="#315c53" stroke-width="12" stroke-linecap="round"/><circle cx="390" cy="365" r="12" fill="#bb5548"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#eef6f4"/>
+<!-- Meeresboden an einer auseinanderdriftenden Plattengrenze (Schnitt). -->
+<path d="M0 220 H800 V390 H0Z" fill="#a8d1df"/>
+<path d="M0 380 Q140 370 280 385 L350 355 L400 400 L450 355 L520 385 Q660 370 800 380 V800 H0Z" fill="#e2aa83"/>
+<path d="M0 380 Q140 370 280 385 L350 355 L392 392 L380 455 L330 418 L275 438 Q140 423 0 440Z" fill="#849e8c" stroke="#4b6c60" stroke-width="5"/>
+<path d="M800 380 Q660 370 520 385 L450 355 L408 392 L420 455 L470 418 L525 438 Q660 423 800 440Z" fill="#849e8c" stroke="#4b6c60" stroke-width="5"/>
+<path d="M350 680 Q365 580 380 520 L390 410 L400 395 L410 410 L420 520 Q435 580 450 680Z" fill="#c66548"/>
+<path d="M400 645 V470 M382 490 L400 470 L418 490" fill="none" stroke="#fff1cc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 290 H100 M100 290 l35 -25 M100 290 l35 25 M490 290 H700 M700 290 l-35 -25 M700 290 l-35 25" fill="none" stroke="#315c53" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 220 Q100 208 200 220 T400 220 T600 220 T800 220" fill="none" stroke="#fff" stroke-width="6" opacity=".8"/>
+</svg>

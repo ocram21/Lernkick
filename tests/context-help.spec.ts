@@ -16,3 +16,4 @@ for(const pink of [false,true])for(const width of [320,390,1440])test(`Bereichsh
  await expect(page.getByRole('dialog')).toContainText('Einstellungen und Sicherung');await expect(page.getByRole('dialog')).not.toContainText('Bosskampf');await expect(page.getByRole('dialog')).not.toContainText('Games');
  await page.keyboard.press('Escape');await expect(settingsInfo).toBeFocused();await page.getByRole('button',{name:'Training',exact:true}).click();if(width===390)await page.screenshot({path:`test-results/training-info-${pink}.png`});
 });
+test('Tafelwerk-Hilfe erklärt die Zuordnung kurz',async({page})=>{await page.goto('/');await page.getByRole('button',{name:'Tafelwerk',exact:true}).click();await page.getByRole('button',{name:'Tafelwerk-Hilfe',exact:true}).click();const dialog=page.getByRole('dialog');await expect(dialog).toContainText('Begriff und Bildpunkt');await expect(dialog).not.toContainText('ohne Aufgaben');});

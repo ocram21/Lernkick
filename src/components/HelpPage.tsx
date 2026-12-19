@@ -30,7 +30,7 @@ export const helpSections=[
   'Öffne die App einmal vollständig online. Android: Browser-Menü, App installieren. iPhone: Safari, Teilen, Zum Home-Bildschirm. Danach kannst du offline üben. App aktualisieren lädt eine neue Version; deine gespeicherten Lernstände bleiben erhalten.']}
 ];
 const trainingNotes=[
- {title:'Training und Schwierigkeit',text:'Fach und Themen wählen. Normal oder Knifflig einstellen. Pause hält die Runde an.'},
+ {title:'Training und Schwierigkeit',text:'Fach und Themen mit den Schaltern wählen. Gleiche Auswahl setzt die Runde fort. Normal oder Knifflig stellt die Schwierigkeit ein.'},
  {title:'Games',text:'Zahlenpuzzle, Bildpuzzle, Codeknacker oder Sokoban wählen. Sokoban: 155 Microban-Level von David W. Skinner, mit Pfeiltasten oder Wischen. 100 Punkte je erstmals gelöstem Level.'},
  {title:'Weitere Spiele',text:'Galgenraten, Deutschlandquiz und Dual N-Back sind direkt wählbar.'},
  {title:'Score und Routine',text:'Score zählt Punkte. Routine misst Zeit, nicht Können: Jede erfasste Übezeit zählt sofort. 30 Minuten ergeben etwa 14,3 Prozentpunkte. Nur Tage ohne Übezeit: 10 % weniger Routine.'},
