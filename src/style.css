@@ -366,3 +366,5 @@ progress{appearance:none;-webkit-appearance:none;border:0;border-radius:3px;over
 .app-shell .practice-switch{min-height:44px}
 .tafelwerk-subject-grid small{font-size:11px}
 @media(max-height:450px){:root .app-shell.home-screen .home-console .calculator-key{height:auto;min-height:80px}}
+
+.math-setup .math-categories{display:block;margin:0;gap:0}.math-setup .math-categories .vocabulary-choice{min-height:44px;padding:2px 0}.math-setup .math-categories .vocabulary-choice h2{font-size:clamp(16px,4.5vw,20px);line-height:1.15}.math-setup .math-categories .practice-switch{min-height:44px;padding:2px;min-width:78px}.math-setup .math-start{flex-shrink:0}

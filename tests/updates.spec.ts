@@ -35,7 +35,7 @@ test('Antwort bleibt zwei Sekunden sichtbar; Automatik lässt sich anhalten und 
 
 
 test('Falsche Antworten bleiben auch bei gewählter Automatik bis zum manuellen Weitergehen',async({page})=>{
- await page.clock.install();await page.goto('/');await page.locator('[data-module="math"]').click();await page.getByRole('button',{name:'Alle',exact:true}).click();await page.getByRole('button',{name:'Grundrechenarten',exact:true}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
+ await page.clock.install();await page.goto('/');await page.locator('[data-module="math"]').click();while(await page.locator('.math-categories [role=switch][aria-checked=true]').count())await page.locator('.math-categories [role=switch][aria-checked=true]').first().click();await page.getByRole('switch',{name:'Grundrechenarten',exact:true}).click();await page.getByRole('button',{name:'Üben',exact:true}).click();
  for(let i=0;i<10;i++){
   await answerWrong(page);await expect(page.locator('.feedback p')).not.toBeEmpty();
   if(i===0)await page.getByRole('button',{name:'Automatisch weiter',exact:true}).click();
