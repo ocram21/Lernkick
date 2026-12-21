@@ -545,3 +545,30 @@
 @media(min-height:700px) and (max-width:649px){.exam-illustrated.has-illustration{flex-direction:column;justify-content:center;gap:8px}.exam-illustrated.has-illustration .exam-steps{flex:none}.exam-illustrated .exam-illustration{width:100%;height:auto;max-height:50%;flex:1 1 0}}
 @media(min-width:650px) and (max-height:500px){.germany-reference .subject-state-list{font-size:11px}}
 @media(max-width:649px){.germany-reference .subject-state-list{column-gap:16px}}
+@font-face{font-family:LernkickCaveat;src:url('../assets/fonts/Caveat.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
+/* Nur die eigentlichen Mathe- und Deutschtafeln erhalten die Schieferfläche. */
+.tafelwerk .tafelwerk-board,.tafelwerk .deutsch-reference-page{--calc-display:#26332f;--calc-ink:#f5f3e8;--calc-number:#374c43;--calc-teal:#a7e4c9;--calc-orange:#e4c989;--ink:#f5f3e8;--muted:#e4ebe4;background-color:#26332f;background-image:radial-gradient(ellipse at 30% 20%,#ffffff0d,transparent 58%),repeating-linear-gradient(163deg,#ffffff06 0 1px,transparent 1px 9px),linear-gradient(130deg,#263630,#1e2c29 55%,#2c3a34);color:#f5f3e8;border:1px solid #87988b;border-radius:8px}
+.tafelwerk .deutsch-reference-page{padding:8px 10px}
+.tafelwerk .tafelwerk-board-head h1,.tafelwerk .deutsch-sheet-head h1,.tafelwerk .deutsch-reference-example{font-family:LernkickCaveat,'Barlow',sans-serif;font-weight:700}
+.tafelwerk .tafelwerk-board-head h1,.tafelwerk .deutsch-sheet-head h1{font-size:clamp(20px,5vw,25px);color:#f5f3e8}
+.tafelwerk .deutsch-reference-example{font-size:clamp(16px,4vw,20px);line-height:1.05;color:#f5f3e8}
+:root[data-pink=true] .tafelwerk .deutsch-reference-item h2,.tafelwerk .deutsch-reference-item h2{color:#a7e4c9}
+.tafelwerk .deutsch-reference-item,.tafelwerk .deutsch-reference-item p{color:#f5f3e8}
+.reference-image-frame{position:relative;flex:1;min-height:0;display:flex;justify-content:center;align-items:center}
+.reference-image-frame>img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.subject-reference-page:has(.reference-image-frame){display:flex;flex-direction:column;overflow:visible}
+.reference-zoom-open{position:absolute;z-index:4;right:4px;top:4px;display:grid;place-items:center;min-width:44px;min-height:44px;padding:4px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--surface-ink)}
+.reference-zoom-dialog{width:min(100vw,1100px);height:100dvh;max-width:none;max-height:none;box-sizing:border-box;margin:auto;padding:calc(6px + env(safe-area-inset-top,0px)) 8px calc(6px + env(safe-area-inset-bottom,0px));border:0;background:#222e2b;color:#fff}
+.reference-zoom-dialog[open]{display:flex;flex-direction:column;gap:6px}.reference-zoom-dialog::backdrop{background:#000c}
+.reference-zoom-toolbar{display:flex;justify-content:flex-end;gap:6px;flex:none}.reference-zoom-toolbar button{min-width:44px;min-height:44px;display:grid;place-items:center;border:1px solid #bac7bd;border-radius:7px;background:#34443e;color:#fff}
+.reference-zoom-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y}.reference-zoom-scroll img{display:block;height:auto;max-width:none;margin:0 auto}
+
+.bio-eye-reference:has(> .reference-zoom-open){position:relative}.bio-eye-reference:has(> .reference-zoom-open) h1{min-height:44px;padding-right:48px;display:flex;align-items:center}.bio-eye-reference>.reference-zoom-open{top:0;right:0}
+@media(max-height:650px){.tafelwerk .deutsch-reference-page{padding:3px 4px}.tafelwerk .deutsch-sheet-head h1{font-size:20px;margin-bottom:3px}.tafelwerk .deutsch-reference-example{font-size:14px;line-height:1}}
+@media(min-width:650px) and (max-height:500px){.bio-eye-reference:has(> .reference-zoom-open) .bio-match .bio-term-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:650px) and (max-height:500px){.bio-eye-reference:has(> .reference-zoom-open) .bio-match .bio-term-grid button{font-size:10px;line-height:1;min-height:25px;padding:1px 2px}}
+.tafelwerk .deutsch-reference-page .deutsch-reference-item .deutsch-reference-example{font-family:LernkickCaveat,'Barlow',sans-serif;font-weight:700;color:#f5f3e8}
+@media(min-width:650px) and (max-height:500px){.tafelwerk-detail .tafelwerk-board-head{min-height:30px;padding-block:3px}.tafelwerk .tafelwerk-detail .tafelwerk-board-head h1{font-size:18px}}
+.subject-reference-page:has(> .reference-image-frame){position:relative}
+.subject-reference-page:has(> .reference-image-frame) h1{min-height:44px;padding-right:48px;display:flex;align-items:center;margin:0}
+.subject-reference-page:has(> .reference-image-frame)>.reference-zoom-open{top:0;right:0}
