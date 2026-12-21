@@ -120,7 +120,10 @@
 .box-meter-fill{position:absolute;inset:auto 0 0;background:var(--calc-orange);opacity:.28;pointer-events:none}
 .box-meter-count{position:relative}
 .box-card-flight{overflow:hidden;display:flex;flex-direction:column}
-.box-meter-due{position:absolute;top:3px;right:3px;width:5px;height:5px;border-radius:50%;background:var(--calc-orange)}
+.box-meter-segment:nth-child(1){background:#34483e}
+.box-meter-segment:nth-child(2){background:#314553}
+.box-meter-segment:nth-child(3){background:#4a3c4d}
+.box-meter-segment:nth-child(4){background:#514332}
 
 .box-meter-label{position:absolute;top:4px;left:3px;z-index:1;font:600 10px/1 Barlow,sans-serif;white-space:nowrap}
 /* Größere Startflächen in der Fachauswahl. */
