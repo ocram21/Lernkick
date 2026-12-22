@@ -1,5 +1,5 @@
 import {subjectImages} from '../content/tafelwerk/subject-images';
-import {ReferenceImage,ReferenceImageZoom} from './ReferenceImage';
+import {ReferenceImage} from './ReferenceImage';
 import {tafelwerkHelpParagraphs} from '../content/tafelwerk/help';
 import {BiologyHotspots} from './BiologyHotspots';
 import {biologyBoards} from '../content/tafeln/biology';
@@ -86,7 +86,6 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
   </div>}
   {subjectDiagram&&<section className={`subject-reference-page ${biologyBoards[subjectDiagram.id]?'bio-eye-reference':''}`} aria-labelledby={`${subjectDiagram.id}-title`}>
    <h1 className={subjectImages[subjectDiagram.id]?"reference-image-title":undefined} ref={headingRef} tabIndex={-1} id={`${subjectDiagram.id}-title`}>{visionMode?'Sehvorgang':subjectDiagram.title}</h1>
-   {biologyBoards[subjectDiagram.id]&&!visionMode&&<ReferenceImageZoom src={biologyBoards[subjectDiagram.id].image} title={subjectDiagram.title}/>}
    {subjectDiagram.subject==='Biologie'?(biologyBoards[subjectDiagram.id]?<BiologyHotspots diagram={biologyBoards[subjectDiagram.id]} vision={visionMode}/>:<><SubjectDiagram diagram={subjectDiagram}/><p>{subjectDiagram.summary}</p></>):subjectImages[subjectDiagram.id]?<ReferenceImage src={subjectImages[subjectDiagram.id]} title={subjectDiagram.title}/>:<p>Für dieses Thema liegt noch keine passende Tafel vor.</p>}
   </section>}
 

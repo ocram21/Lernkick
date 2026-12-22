@@ -4,7 +4,7 @@ for(const viewport of [{width:320,height:568},{width:844,height:390}]) test(`All
  test.setTimeout(120000);await page.setViewportSize(viewport);await page.goto('/');await page.getByRole('button',{name:'Tafelwerk',exact:true}).click();await page.getByRole('button',{name:'Biologie',exact:true}).click();await page.locator('[data-lesson="bio-auge"]').click();
  for(const [id,board] of Object.entries(biologyBoards)){
   await page.getByRole('button',{name:'Biologie',exact:true}).click();await page.locator(`[data-lesson="${id}"]`).click();
-  await expect(page.locator('.bio-term-grid button')).toHaveCount(board.points.length);
+  await expect(page.locator('.bio-term-grid button')).toHaveCount(board.points.length);await expect(page.locator('.bio-eye-reference .reference-zoom-open')).toHaveCount(0);
   const metrics=await page.locator('.bio-eye-reference').evaluate(el=>({h:el.clientHeight,s:el.scrollHeight,terms:[...el.querySelectorAll('.bio-term-grid button')].map(b=>({h:b.clientHeight,s:b.scrollHeight}))}));
   expect(metrics.s,id).toBeLessThanOrEqual(metrics.h+1);for(const term of metrics.terms)expect(term.s,id).toBeLessThanOrEqual(term.h+1);
   const image=await page.locator('.bio-image').boundingBox(),nav=await page.locator('.bottom-nav').boundingBox();expect(image!.width,id).toBeGreaterThan(60);expect(image!.y+image!.height,id).toBeLessThanOrEqual(nav!.y+1);
