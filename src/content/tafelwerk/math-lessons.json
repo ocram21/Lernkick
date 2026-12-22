@@ -123,11 +123,14 @@
       "steps": [
         {
           "headline": "Quadrieren und Wurzelziehen",
-          "formula": "6² = 6 · 6 = 36   ↔   √36 = 6",
-          "explanation": "Quadrieren heißt, eine Zahl mit sich selbst zu multiplizieren. Die Quadratwurzel ist die nichtnegative Zahl, deren Quadrat 36 ergibt: √36 = 6.",
+          "formula": "",
+          "explanation": "Die Quadratwurzel ist nichtnegativ. Bei x² = 4 gibt es zwei Lösungen, bei x² = 0 nur 0. Negative Zahlen haben keine reelle Quadratwurzel.",
           "visual": {
-            "type": "grid",
-            "n": 6
+            "type": "reference-panels",
+            "panels": [
+              {"title": "Quadrieren", "rows": ["6² = 6 · 6 = 36", "2 · 2 = 4", "(−2) · (−2) = 4"]},
+              {"title": "Wurzel und Gleichung", "rows": ["√36 = 6", "√4 = 2", "x² = 4 → x = ±2", "x² = 0 → x = 0", "√(−4) ∉ ℝ"]}
+            ]
           },
           "sub": ""
         }

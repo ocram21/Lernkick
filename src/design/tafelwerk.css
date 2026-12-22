@@ -547,7 +547,7 @@
 @media(max-width:649px){.germany-reference .subject-state-list{column-gap:16px}}
 @font-face{font-family:LernkickCaveat;src:url('../assets/fonts/Caveat.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
 /* Nur die eigentlichen Mathe- und Deutschtafeln erhalten die Schieferfläche. */
-.tafelwerk .tafelwerk-board,.tafelwerk .deutsch-reference-page{--calc-display:#26332f;--calc-ink:#f5f3e8;--calc-number:#374c43;--calc-teal:#a7e4c9;--calc-orange:#e4c989;--ink:#f5f3e8;--muted:#e4ebe4;background-color:#26332f;background-image:radial-gradient(ellipse at 30% 20%,#ffffff0d,transparent 58%),repeating-linear-gradient(163deg,#ffffff06 0 1px,transparent 1px 9px),linear-gradient(130deg,#263630,#1e2c29 55%,#2c3a34);color:#f5f3e8;border:1px solid #87988b;border-radius:8px}
+.tafelwerk .tafelwerk-board,.tafelwerk .deutsch-reference-page{--calc-display:#26332f;--calc-ink:#f5f3e8;--calc-number:#374c43;--calc-teal:#a7e4c9;--calc-orange:#e4c989;--ink:#f5f3e8;--muted:#e4ebe4;background-color:#26332f;background-image:none;color:#f5f3e8;border:1px solid #87988b;border-radius:8px}
 .tafelwerk .deutsch-reference-page{padding:8px 10px}
 .tafelwerk .deutsch-reference-example{font-family:LernkickCaveat,'Barlow',sans-serif;font-weight:700}
 .tafelwerk .tafelwerk-board-head h1,.tafelwerk .deutsch-sheet-head h1{font-size:clamp(20px,5vw,25px);color:#f5f3e8}
@@ -576,3 +576,18 @@
 .tafelwerk-detail .tafelwerk-board,.tafelwerk-detail .tafelwerk-board:has(.arithmetic-visual){height:100%;max-height:none}
 .tafelwerk .deutsch-reference-page{display:flex;flex-direction:column}
 .tafelwerk .deutsch-reference-list{flex:1 0 auto;align-content:space-between}
+
+/* Gleichmäßige Tafelfläche und größere Schrift, wenn die Ansicht Platz bietet. */
+.tafelwerk .tafelwerk-board{box-shadow:none}
+@media (min-width:375px) and (min-height:700px){
+ .tafelwerk .deutsch-exam-page .deutsch-reference-item .deutsch-reference-example{font-size:clamp(20px,5.5vw,26px);line-height:1.15}
+ .tafelwerk .deutsch-exam-page .deutsch-reference-caption h2{font-size:17px}
+ .tafelwerk .deutsch-exam-page .deutsch-reference-caption p{font-size:16px;line-height:1.2}
+ .tafelwerk-detail .exam-steps{font-size:clamp(18px,4.8vw,23px)}
+}
+@media (min-width:650px) and (max-height:500px){
+ .tafelwerk .quadrat-detail .reference-panels{gap:4px}
+ .tafelwerk .quadrat-detail .reference-panel{padding:0}
+ .tafelwerk .quadrat-detail .reference-panel h2{font-size:14px;margin-bottom:2px}
+ .tafelwerk .quadrat-detail .reference-panel .math-stack{font-size:14px;line-height:1.05;gap:1px}
+}

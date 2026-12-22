@@ -116,7 +116,7 @@ export function Tafelwerk({initialLessonId,headerHelp=false}:{initialLessonId?:s
   </>}
 
   {lesson&&current&&<>
-   <div className="tafelwerk-detail">
+   <div className={`tafelwerk-detail ${lesson.id==='quadrat'?'quadrat-detail':''}`}>
    <section className="tafelwerk-board" aria-label="Mathematische Tafel" aria-live="polite">
     <div className="tafelwerk-board-head"><h1 ref={headingRef} tabIndex={-1}>{current.headline}</h1>{lesson.steps.length>1&&<span className="tafelwerk-step-count">{stepIndex+1} / {lesson.steps.length}</span>}</div>
    <div className="tafelwerk-board-body">
