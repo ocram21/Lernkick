@@ -111,3 +111,5 @@
 /* Sentence tiles remain readable both while arranging and after checking. */
 :root[data-design] .app-shell .sentence-target .sentence-token{background:var(--paper);color:var(--paper-ink);border-color:var(--paper-muted);opacity:1;text-shadow:none}
 :root[data-design] .app-shell .sentence-target .sentence-token[aria-pressed=true]:not(:disabled){background:var(--selection);color:var(--calc-ink)}
+/* Das antippbare Bild erhält keine Tastenkappen und keinen Schatten. */
+:root[data-design] .app-shell .tafelwerk button.reference-image-trigger:not(.wordmark):not(.practice-switch):not(.capital-target){background-image:none;background-color:transparent;border:0;border-radius:0;box-shadow:none}

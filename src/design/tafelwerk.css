@@ -591,3 +591,7 @@
  .tafelwerk .quadrat-detail .reference-panel h2{font-size:14px;margin-bottom:2px}
  .tafelwerk .quadrat-detail .reference-panel .math-stack{font-size:14px;line-height:1.05;gap:1px}
 }
+/* Wimmelbilder nutzen die verfügbare Breite; die Fachleiste bleibt an ihrem Platz. */
+.tafelwerk>.subject-reference-page:has(>.reference-image-frame){width:calc(100% + 24px);margin-inline:-12px}
+@media(max-width:370px){.tafelwerk>.subject-reference-page:has(>.reference-image-frame){width:calc(100% + 16px);margin-inline:-8px}}
+.app-shell.tafelwerk-screen:has(.reference-image-frame){padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
